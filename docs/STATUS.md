@@ -1,0 +1,12 @@
+# Status | Exoplanet Finder v0.1
+
+**Verified:** A complete local run from public Kepler Quarter 14 FITS and NASA archive labels through quality filtering, folding, training, held-out evaluation, and single-target scoring. No simulated observations were used in model training or evaluation.
+
+- Initial eligible table: 3,152 catalog rows. Pilot attempted 240 period-bucket-matched stellar targets; 208 met availability and coverage checks (113 confirmed planets, 95 stellar-eclipse false positives).
+- 124 training, 42 validation, 42 held-out targets; no KepID overlap. One signal each. Kepler-10 and Kepler-90 systems excluded from all three.
+- CNN at 0.50: **34/42 right**. 22/23 confirmed planets recovered; 12/19 eclipses rejected. One missed planet and seven false alerts. This is 81.0% accuracy on this sample only.
+- Comparison: regularized logistic regression gets 33/42 right at the same cutoff but ranks the set better (ROC-AUC **0.860** vs. **0.831** for the CNN; AP **0.883** vs. **0.838**). The always-planet accuracy baseline is 23/42. These differences on 42 stars do not establish a superior model.
+- Showcase scores (not test-set statistics): Kepler-10 b 0.615; Kepler-90 i 0.744. Known catalog period/epoch supplied. Not probabilities or discoveries.
+- Five unit tests passed, including finite-difference checks of filter and classifier gradients. The two direct example FITS and exact binned training snapshot are bundled to support local reproduction.
+
+**Not implemented:** blind transit search, multi-quarter stacking, calibration, TESS transfer, an interactive dashboard. Expanded evaluation and a review of the seven eclipse errors are next. Keep this project separate from ORION.

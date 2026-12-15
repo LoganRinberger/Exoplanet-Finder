@@ -1,0 +1,8 @@
+# Assets and sources
+
+- Logan's Instagram screenshot is the project inspiration, not source data or an instruction to claim discoveries.
+- Public catalog: NASA Exoplanet Archive DR25 and cumulative KOI tables; joined by candidate ID. The archive query is in prepare.py; its source responses used for the pilot are in cache/catalog.csv and cache/showcase.csv in the ZIP.
+- Observations: MAST long-cadence Kepler Q14 PDCSAP FITS. Every accepted file URL is in results/split_manifest.csv. The two raw FITS bundled with the starter are KIC 11904151 (Kepler-10 b) and KIC 3547091 (KOI K01177.01, a catalog eclipse false positive).
+- The ZIP contains results/pilot.npz (exact 208-target vetted inputs), showcase.npz, transit_cnn.npz (model weights), metrics.json, test_predictions.csv and exclusions.csv. An unavailable file or a low-coverage candidate is excluded, not imputed as an observation.
+- Kepler-Planet-vs-Eclipse.png shows two labeled observed curves; Kepler-Pilot-Test.png shows every held-out prediction. Kepler-10b-Pilot-Score.png shows the separately reserved showcase example.
+- Kepler-90 i showcase catalog ephemeris: NASA Planetary Systems table, Shallue & Vanderburg 2018 solution (period 14.44912 d, epoch BJD-TDB 2455644.3488, duration 2.8 h). Not included as an evaluated test target.

@@ -1,0 +1,10 @@
+test_gradients (test_pipeline.CNNTests.test_gradients) ... ok
+test_binning_rejects_missing_coverage (test_pipeline.PipelineTests.test_binning_rejects_missing_coverage) ... ok
+test_fold_repeats_and_centers (test_pipeline.PipelineTests.test_fold_repeats_and_centers) ... ok
+test_reserve_and_dedupe_hosts (test_pipeline.PipelineTests.test_reserve_and_dedupe_hosts) ... ok
+test_windows_preserve_a_centered_dip (test_pipeline.PipelineTests.test_windows_preserve_a_centered_dip) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.053s
+
+OK
