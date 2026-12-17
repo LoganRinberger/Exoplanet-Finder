@@ -10,3 +10,6 @@
 - Five unit tests passed, including finite-difference checks of filter and classifier gradients. The two direct example FITS and exact binned training snapshot are bundled to support local reproduction.
 
 **Not implemented:** blind transit search, multi-quarter stacking, calibration, TESS transfer, an interactive dashboard. Expanded evaluation and a review of the seven eclipse errors are next. Keep this project separate from ORION.
+
+## Agent foundation branch (December 17)
+The offline catalog-to-evidence baseline is implemented and verified on the two bundled FITS observations, a recorded cache miss, and an ambiguous catalog host. Eleven tests passed (five original and six workflow tests). No changes to the CNN, datasets, or metrics. LLM routing remains proposed. See [replay and limits](AGENT-FOUNDATION.md).

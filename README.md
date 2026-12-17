@@ -43,3 +43,7 @@ On 42 untouched stars: 34/42 correct at a 0.50 cutoff (22/23 confirmed planets c
 - [NASA: Kepler-90 system and planets](https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-90)
 
 This is a one-quarter pilot for a restricted sample of known short-period signals and one false-positive category. Scores are uncalibrated; performance on noise, background contamination, unseen duration/period regimes, TESS or new targets is not established. Catalog ephemerides are assumed to be given. The split does not make the catalog ephemeris a blind discovery. An astronomy-grade evaluation should rerun on a larger multi-quarter dataset with new stellar and target-disjoint checks and broader negatives. See docs/ for the record of what's done and what remains proposed.
+
+## Agent foundation preview
+
+After installing dependencies, run `python vet_signal.py "Kepler-10 b"` for a known-event evidence report. This offline baseline does not use an LLM. See [the agent foundation replay](docs/AGENT-FOUNDATION.md) for the eclipse, cache-miss and ambiguous-host examples.
