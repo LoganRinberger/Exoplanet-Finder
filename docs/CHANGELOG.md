@@ -4,3 +4,7 @@
 ## December 17, 2026 — agent foundation branch
 - Added offline catalog resolution, known-event evidence/scoring, trace and explicit stop states.
 - Tested two observed light curves, a cache miss, an ambiguous host, a missing model and an unknown target. All 11 tests passed.
+
+## December 20, 2026 — tool-selection review branch
+- Added optional OpenAI function routing for lookup, known-event vetting or no action. Kept stage traces and exact evidence in Python output.
+- Added nine offline tests (20 total passed). The live model was not called; training, weights and baseline CLI were not changed.

@@ -19,4 +19,4 @@ python -m unittest -v
 
 The eclipse scores higher than the confirmed planet. These two scores make the distinction between archive evidence and a model guess visible, and are not a fresh scientific benchmark. No local file does not imply no MAST observation exists. The replay uses actual bundled Kepler data, and does not search blindly or confirm a planet.
 
-**Proposed, not implemented:** Let an LLM select the lookup/inspection tools or ask a clarifying question. Compare its choices with this fixed route on the same examples, and verify that it does not invent conclusions or data. Add live archive lookup and an evidence plot later.
+**Successor:** The [optional LLM router](AGENT-ROUTER.md) keeps this command as its baseline. Live archive lookup and evidence plots are separate proposals.

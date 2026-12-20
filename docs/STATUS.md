@@ -13,3 +13,6 @@
 
 ## Agent foundation branch (December 17)
 The offline catalog-to-evidence baseline is implemented and verified on the two bundled FITS observations, a recorded cache miss, and an ambiguous catalog host. Eleven tests passed (five original and six workflow tests). No changes to the CNN, datasets, or metrics. LLM routing remains proposed. See [replay and limits](AGENT-FOUNDATION.md).
+
+## LLM tool-selection review branch (December 20)
+**Implemented:** optional one-call Responses API router with read-only catalog lookup, known-event vetting and no-action outcomes. **Tested:** all 20 tests pass; the provider is mocked in the router tests, with real saved catalog and FITS replays for tool execution. **Not yet verified:** live LLM tool selection (no API key in the test environment). The fixed CLI, datasets, classifier and scores are unchanged. See [router checks](AGENT-ROUTER.md).

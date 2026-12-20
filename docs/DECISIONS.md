@@ -4,3 +4,4 @@
 - EXO-003 — The proposed next stage adds a blind period search, multi-quarter preprocessing and a broader test population. No discovery or planet-confirmation claim has been approved.
 
 - EXO-005 — Logan asked to resume Exoplanet Finder on December 17. First working branch uses an offline evidence-first baseline around the existing classifier. Engineering choice: keep archive disposition separate from scores, stop on ambiguous inputs or missing local data, and leave main unchanged. LLM routing and scientific expansion are proposed, not implemented.
+- EXO-006 — Logan approved the tool-selection example on December 20. Engineering choice: one call, read-only tools, deterministic reports, and an explicit lookup-only override; keep the original vetting workflow and main intact. No blind search or classifier change in this scope.

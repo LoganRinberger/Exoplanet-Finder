@@ -4,4 +4,4 @@
 3. Proposed: Add Box Least Squares or a comparable periodic transit search upstream of the classifier, then test it on unseen light curves end to end. Report recovery of known injected/known catalog events and false triggers separately from the real-data-only vetter. Ask before introducing injected data into training or changing the real-data constraint.
 4. Proposed: Build a visual review interface with period, global/local curve, archive label, score and links. Keep the optional interface separate from ORION unless requested.
 
-Agent track (in parallel): the offline router is implemented and tested. Proposed next: put a small LLM router over read-only tools, compare against the fixed route, and show the trace alongside the transit plot. Keep blind search separate.
+Agent track (in parallel): the offline baseline and optional LLM tool-selection interface are implemented. Next: run the live model cases in [the router walkthrough](AGENT-ROUTER.md), measure correct and unnecessary tool calls, and compare against the fixed CLI on the same saved data. An evidence plot is still proposed. Keep blind search separate.

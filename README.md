@@ -47,3 +47,7 @@ This is a one-quarter pilot for a restricted sample of known short-period signal
 ## Agent foundation preview
 
 After installing dependencies, run `python vet_signal.py "Kepler-10 b"` for a known-event evidence report. This offline baseline does not use an LLM. See [the agent foundation replay](docs/AGENT-FOUNDATION.md) for the eclipse, cache-miss and ambiguous-host examples.
+
+## Optional LLM tool-selection preview
+
+The [router walkthrough](docs/AGENT-ROUTER.md) shows how to list known signals or ask for vetting in plain English. The live router needs an OpenAI API key; the original offline commands and automated tests still do not.
