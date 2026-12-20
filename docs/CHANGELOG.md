@@ -8,3 +8,7 @@
 ## December 20, 2026 — tool-selection review branch
 - Added optional OpenAI function routing for lookup, known-event vetting or no action. Kept stage traces and exact evidence in Python output.
 - Added nine offline tests (20 total passed). The live model was not called; training, weights and baseline CLI were not changed.
+
+## December 20, 2026 — Ollama review branch
+- Added an optional no-key local Ollama backend for the same read-only tools.
+- Added five tests and verified two CLI paths against a loopback fixture. Live inference not yet verified.

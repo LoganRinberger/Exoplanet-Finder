@@ -16,3 +16,6 @@ The offline catalog-to-evidence baseline is implemented and verified on the two 
 
 ## LLM tool-selection review branch (December 20)
 **Implemented:** optional one-call Responses API router with read-only catalog lookup, known-event vetting and no-action outcomes. **Tested:** all 20 tests pass; the provider is mocked in the router tests, with real saved catalog and FITS replays for tool execution. **Not yet verified:** live LLM tool selection (no API key in the test environment). The fixed CLI, datasets, classifier and scores are unchanged. See [router checks](AGENT-ROUTER.md).
+
+## Ollama review branch (December 20)
+**Implemented:** optional Ollama provider over localhost, no OpenAI key or fallback, no classifier changes. **Tested:** all 25 tests passed, and two CLI cases passed over real loopback HTTP with a fixture server and the actual saved catalog. **Pending:** a real Ollama model run; the tagged Linux release download was too slow to complete in the cloud test. No model behavior is inferred from fixture results.

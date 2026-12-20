@@ -5,3 +5,5 @@
 4. Proposed: Build a visual review interface with period, global/local curve, archive label, score and links. Keep the optional interface separate from ORION unless requested.
 
 Agent track (in parallel): the offline baseline and optional LLM tool-selection interface are implemented. Next: run the live model cases in [the router walkthrough](AGENT-ROUTER.md), measure correct and unnecessary tool calls, and compare against the fixed CLI on the same saved data. An evidence plot is still proposed. Keep blind search separate.
+
+Local provider: implemented and fixture-tested. Next, run the [two local model cases](OLLAMA.md) before building conversational follow-ups.

@@ -51,3 +51,5 @@ After installing dependencies, run `python vet_signal.py "Kepler-10 b"` for a kn
 ## Optional LLM tool-selection preview
 
 The [router walkthrough](docs/AGENT-ROUTER.md) shows how to list known signals or ask for vetting in plain English. The live router needs an OpenAI API key; the original offline commands and automated tests still do not.
+
+For a no-key alternative, install Ollama and use `--provider ollama`. See [local setup and verification](docs/OLLAMA.md).

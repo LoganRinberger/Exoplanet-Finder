@@ -32,3 +32,5 @@ For lookup with a hard no-scoring boundary, add `--lookup-only` to the list comm
 | Fixed CLI on KIC 4852528 | `ambiguous`, five matches, null score; CLI does not distinguish lookup intent |
 
 **Verified offline:** 20 tests passed (nine router tests plus eleven baseline tests). Mocked function calls exercise the actual Python tools and bundled data, including the original eclipse score. The API adapter was tested against mocked HTTP responses through the CLI; the five live model choices above have not been measured. These are routing examples, not a new scientific benchmark. The tool's score remains uncalibrated.
+
+An optional [Ollama backend](OLLAMA.md) uses the same read-only dispatcher without an OpenAI key.
