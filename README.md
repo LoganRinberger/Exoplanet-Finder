@@ -97,5 +97,15 @@ before interpreting the search or scores. All six new evaluation targets were se
 before the search and excluded from the existing CNN splits. The old known-signal
 dashboard and optional agent router continue to work; the search does not call an LLM.
 
-Download the portable offline replay from [examples/Exoplanet-Finder-Blind-Search-Replay.html](examples/Exoplanet-Finder-Blind-Search-Replay.html).
+The earlier portable replay is preserved in the private blind-search checkpoint; the updated Transit Lab replay is in `examples/Exoplanet-Finder-Transit-Lab-Replay.html`.
 The branch preserves the complete source and observations; use GitHub's Download ZIP or clone this branch.
+
+## Transit Lab dashboard
+
+The approved design opens in Discovery with an eight-star library, a selectable
+candidate table, and a signal inspector. Known signals and Evaluation are separate
+tabs. For a no-install demo, open `examples/Exoplanet-Finder-Transit-Lab-Replay.html`
+in a browser. The live local Python dashboard is still launched with `python dashboard.py`.
+See [Transit Lab](docs/TRANSIT-LAB.md) for scope, approval and verification.
+
+Current development checkpoint: `feature/transit-lab`, extending `ac65ab9` without changes to main, the science pipeline, or model weights.

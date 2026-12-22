@@ -4,28 +4,43 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exoplanet Finder</title>
 <style>
-:root{color-scheme:dark;--bg:#0a1420;--panel:#122131;--line:#34485c;--ink:#f2f7fb;--muted:#b9cbd8;--mint:#a6f7de;--amber:#ffd694}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif}main{width:min(100% - 2rem,950px);margin:2rem auto 4rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.2rem,5.6vw,3.7rem);letter-spacing:-.055em;line-height:1.08;margin:.5rem 0}.lead{font-size:1.12rem;color:var(--muted);max-width:57ch}.tag,.eyebrow{color:var(--mint);font-size:.79rem;font-weight:760;letter-spacing:.095em;text-transform:uppercase}.tag{display:inline-block;background:#143538;padding:.3rem .62rem;border-radius:999px}.card{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(.9rem,3vw,1.5rem);margin-top:1.2rem}.row,.quick,.select{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.row{margin-top:.35rem}.quick{margin-top:.9rem}.quick button,.select button{font-size:.91rem}.help,small{display:block;color:var(--muted);font-size:.94rem;margin-top:.4rem}button,input{font:inherit;border:1px solid #577084;border-radius:.55rem;background:#192c3c;color:var(--ink);padding:.55rem .8rem;min-height:44px}input{background:#081725;flex:1;min-width:12rem;max-width:100%}button{cursor:pointer;font-weight:680}button.primary{background:var(--mint);color:#082823;border-color:var(--mint)}button:hover{border-color:var(--mint)}button:disabled{opacity:.65;cursor:wait}button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}:focus-visible{outline:3px solid #fff;outline-offset:3px}h2{font-size:1.55rem;line-height:1.2}.stats{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-top:1rem}.stat{padding:.8rem;background:#0c1926;border-radius:.6rem;min-width:0}.stat strong{display:block;font-size:1.27rem}.warn{border-left:3px solid var(--amber);background:#30271e;color:#ffe9cb;padding:.65rem .8rem;margin-top:.85rem;border-radius:.3rem}.chart{margin-top:1.15rem}.chart p{color:var(--muted)}svg{width:100%;display:block;max-height:340px;margin:.45rem 0;color:var(--muted)}svg text{fill:currentColor;font-size:13px}.axis{stroke:#8ba6b9}.grid{stroke:#374d60}.trace{stroke:var(--mint);stroke-width:2;fill:none;stroke-linejoin:round}.point{fill:var(--mint)}.band{fill:#a6f7de;opacity:.14}details{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem}summary{cursor:pointer;font-weight:700}li{margin:.25rem 0}.details{color:var(--muted);overflow-wrap:anywhere}a{color:var(--mint)}.small{font-size:.88rem}.stack{margin-top:.9rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.two .card{margin-top:.8rem}.two .stats{grid-template-columns:1fr}.two svg{max-height:none}footer{color:var(--muted);margin:1.25rem 0}.busy{margin-top:1rem}.subtle{color:var(--muted)}[hidden]{display:none!important}
-@media(max-width:620px){main{margin-top:1.3rem}.row input{flex-basis:100%}.row button{flex:1}.stats,.two{grid-template-columns:1fr}svg text{font-size:17px}.card{border-radius:.8rem}}
+:root{color-scheme:dark;--bg:#18171b;--panel:#222126;--line:#3b3940;--ink:#f0edec;--muted:#aaa4ab;--amber:#ffb064;--violet:#b8a5fd;--active:#332920;--quiet:#1d1c20;--warn:#362922}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(100% - 48px,1560px);margin:24px auto 32px}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.8rem,3vw,2.55rem);letter-spacing:-.035em;line-height:1.15}h2{font-size:1.35rem;line-height:1.25}h3{font-size:1.08rem}.lead,.help,small,.subtle{color:var(--muted);font-size:.93rem}.lead,.help,small{margin-top:.35rem}small{display:block}.tag,.eyebrow{color:var(--amber);font:700 .76rem/1.35 ui-monospace,monospace;letter-spacing:.02em;text-transform:uppercase}.tag{color:var(--violet);text-transform:none}.topbar{background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:clamp(12px,3vw,44px);padding:0 26px;min-height:70px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:1.3rem;font-weight:730;white-space:nowrap}.orbit-mark{width:28px;height:28px;border:2px solid var(--amber);border-radius:50%;position:relative;display:inline-block;flex:none}.orbit-mark:before{content:"";position:absolute;inset:6px;border:1px solid var(--amber);border-radius:50%}.orbit-mark:after{content:"";position:absolute;top:-1px;right:2px;width:7px;height:7px;background:var(--amber);border-radius:50%}.nav{display:flex;align-items:stretch;gap:18px;flex-wrap:wrap}.nav button{font-size:1rem;border:0;border-radius:0;background:none;color:var(--muted);min-height:70px;border-bottom:3px solid transparent;font-weight:500;padding:0 6px}.nav button[aria-pressed="true"]{border-bottom-color:var(--amber);color:var(--amber);font-weight:700}.meta{margin-left:auto;font: .75rem ui-monospace,monospace;color:var(--muted);white-space:nowrap}
+.pagehead{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-bottom:22px}.pagehead .lead{max-width:54ch}.searchbox{display:flex;gap:8px;align-items:center}.searchbox input{width:220px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}.card{margin-top:16px}.row,.quick,.select{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row{margin-top:5px}.quick{margin-top:12px}.quick button,.select button{font-size:.88rem}.row input{flex:1;min-width:0}button,input{font:inherit;border:1px solid #514d57;border-radius:7px;background:#2b2930;color:var(--ink);padding:.54rem .75rem;min-height:44px}input{background:var(--quiet);font-family:ui-monospace,monospace;max-width:100%;min-width:0}button{cursor:pointer;font-weight:660}button.primary{background:var(--amber);color:#211810;border-color:var(--amber)}button:hover{border-color:var(--amber)}button:disabled{opacity:.65;cursor:wait}button[aria-pressed=true]{border-color:var(--amber);color:var(--amber);background:var(--active)}:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.workspace{display:grid;grid-template-columns:minmax(196px,.85fr) minmax(350px,2.2fr) minmax(248px,1.02fr);gap:15px;align-items:stretch}.library h2{margin-bottom:.4rem}.starlist{display:grid;gap:5px;margin:22px -5px 16px}.starlist button{display:block;text-align:left;background:transparent;border:1px solid transparent;padding:.65rem .7rem;border-radius:8px;font: .92rem ui-monospace,monospace;min-height:48px}.starlist button small{font: .77rem/1.3 system-ui,sans-serif;color:var(--muted);margin-top:4px}.starlist button[aria-pressed=true]{color:var(--amber);background:var(--active);border-color:transparent}.starlist button:hover{border-color:var(--amber)}.library-footer{border-top:1px solid var(--line);padding-top:14px;margin-top:22px}.library-footer .tag{font:650 .86rem system-ui,sans-serif}.library-footer small{font-size:.8rem}
+.center-column h2{font-size:1.43rem}.center-column .chart-plot{margin:16px 0 4px}.center-column hr,.inspector hr{border:0;border-top:1px solid var(--line);margin:18px 0}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0}.candidate-table{width:100%;border-spacing:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:.85rem}.candidate-table thead{background:var(--quiet);color:var(--muted);font-size:.75rem}.candidate-table th,.candidate-table td{padding:9px 6px;text-align:left;white-space:nowrap}.candidate-table tbody tr{border-top:1px solid var(--line);cursor:pointer}.candidate-table tbody tr.selected{color:var(--amber);background:var(--active)}.candidate-table tbody td:not(:last-child){font-family:ui-monospace,monospace}.candidate-table td button{min-height:36px;border:0;background:transparent;padding:5px 4px;font:inherit;font-weight:650;color:inherit}.candidate-table td button[aria-pressed=true]{color:var(--amber);background:transparent}.candidate-table td:last-child{text-align:right}.evidence{margin-top:18px}.evidence .help{font-size:.86rem}.benchmark-mini{padding:10px 12px;background:var(--warn);border-radius:7px;color:var(--amber);font-size:.82rem;font-weight:650;line-height:1.45;margin-top:14px}.inspector .big-period{color:var(--amber);font-size:clamp(1.8rem,2.6vw,2.6rem);font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em;line-height:1.1;margin:18px 0 4px}.big-period span{font-size:.9rem;color:var(--muted);font-weight:400;letter-spacing:0}.metric-list{margin:0;display:grid;gap:15px}.metric-list div{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.metric-list dt{font-size:.9rem;color:var(--muted)}.metric-list dd{font:600 .95rem ui-monospace,monospace;margin:0;text-align:right;overflow-wrap:anywhere}.inspector .select{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.inspector .select button{padding:6px 4px;min-height:40px;font-size:.82rem}.inspector .select button[aria-pressed=true]{background:var(--active);border-color:transparent}.inspector .chart p{font-size:.8rem}.inspector svg text{font-size:19px}.inspector svg .trace{stroke-width:2.5}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.stat{padding:13px;background:var(--quiet);border-radius:6px;min-width:0}.stat strong{display:block;font-size:1.23rem}.warn{border-left:3px solid var(--amber);background:var(--warn);color:#ffe4ca;padding:10px 12px;margin-top:12px;border-radius:4px;font-size:.91rem}.chart{margin-top:15px}.chart p{color:var(--muted)}svg{width:100%;display:block;max-height:340px;margin:6px 0;color:var(--muted)}svg text{fill:currentColor;font-size:13px}.axis{stroke:#706975}.grid{stroke:#48444e}.trace{stroke:var(--violet);stroke-width:2;fill:none;stroke-linejoin:round}.point{fill:var(--violet)}.band{fill:#b8a5fd;opacity:.18}details{margin-top:13px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;color:var(--ink)}li{margin:.25rem 0}.details{color:var(--muted);overflow-wrap:anywhere}a{color:var(--violet)}.small{font-size:.82rem;color:var(--muted)}.stack{margin-top:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin-top:12px}.two .stats{grid-template-columns:1fr}.two svg{max-height:none}footer{color:var(--muted);margin:1.25rem 0;font-size:.82rem}.busy{margin:0 0 10px;color:var(--violet);font-size:.85rem}.busy:empty{display:none}[hidden]{display:none!important}.vet-wrap,.eval-wrap{max-width:1140px;margin:0 auto}.evaluation-panel{margin-top:18px}.evaluation-panel .stats{grid-template-columns:repeat(3,1fr)}.sr-only{position:absolute;clip:rect(0,0,0,0);clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:1170px){.workspace{grid-template-columns:180px minmax(0,1fr) minmax(228px,.8fr);gap:10px}.panel{padding:14px}.candidate-table th,.candidate-table td{padding:7px 4px;font-size:.76rem}.candidate-table td button{font-size:.76rem}.pagehead{gap:10px}.searchbox input{width:172px}.meta{display:none}}
+@media(max-width:920px){.workspace{grid-template-columns:minmax(0,1fr) minmax(230px,.72fr)}.library{grid-column:1/-1}.starlist{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}.starlist button{flex:none;border-color:var(--line);padding:6px 10px;min-height:44px}.starlist small{display:none!important}.library-footer{display:none}}
+@media(max-width:660px){main{width:calc(100% - 24px);margin:14px auto 26px}.topbar{padding:12px;gap:4px;display:block}.brand{font-size:1.12rem}.nav{gap:13px;margin-top:7px}.nav button{min-height:42px;padding:0 2px;font-size:.9rem}.pagehead{display:block;margin-bottom:12px}.searchbox{margin-top:14px;width:100%}.searchbox input{flex:1;width:auto}.workspace{grid-template-columns:minmax(0,1fr)}.library{grid-column:auto}.panel,.card{padding:12px;border-radius:9px}.starlist{gap:5px}.starlist button{font-size:.78rem;padding:5px 8px}.starlist button small{display:none}.stats,.two,.evaluation-panel .stats{grid-template-columns:1fr}.candidate-table th,.candidate-table td{font-size:.73rem;padding:6px 3px}.candidate-table td button{font-size:.73rem;min-height:36px}.candidate-table td:last-child{white-space:normal}.candidate-table th:nth-child(3),.candidate-table td:nth-child(3){display:none}.inspector{scroll-margin-top:12px}.inspector .select{display:flex}.inspector .select button{flex:1}.row input{flex-basis:100%}.row button{flex:1}svg text{font-size:17px}.center-column .chart-plot{margin:10px 0}.metric-list{gap:12px}}
 </style>
 </head>
-<body><main>
-<header><span class="tag" id="mode"></span><h1>Exoplanet Finder</h1><p class="lead">Search a Kepler star for repeating brightness dips, or vet a known signal. Compare evidence and model scores without treating a candidate as a confirmed planet.</p></header>
-<div class="quick" role="group" aria-label="Analysis mode"><button id="mode-vet" aria-pressed="true">Vet known signal</button><button id="mode-blind" aria-pressed="false">Search a star</button></div>
-<div id="vet-panel"><section class="card" aria-labelledby="controls"><h2 id="controls">Choose a target</h2>
+<body>
+<header class="topbar"><div class="brand"><span class="orbit-mark" aria-hidden="true"></span>Exoplanet Finder</div><nav class="nav" aria-label="Analysis mode"><button id="mode-blind" aria-pressed="true">Discovery</button><button id="mode-vet" aria-pressed="false">Known signals</button><button id="mode-eval" aria-pressed="false">Evaluation</button></nav><span class="meta">TRANSIT LAB / KEPLER Q14</span></header>
+<main><div id="vet-panel" class="vet-wrap" hidden><div class="pagehead"><div><h1>Known signals</h1><p class="lead">Check NASA’s catalog and vet an identified transit.</p></div><span class="tag" id="vet-mode-label"></span></div><section class="card" aria-labelledby="controls"><h2 id="controls">Choose a target</h2>
 <form id="search"><label for="q" class="help">Kepler name, KOI signal ID, or KIC star ID</label><div class="row"><input id="q" name="q" required maxlength="100" value="Kepler-10 b" autocomplete="off" spellcheck="false"><button type="submit" value="vet" class="primary" id="vet">Vet signal</button><button type="submit" value="list" id="list">List signals</button></div></form>
 <p class="help" id="input-help">List signals checks the saved catalog only. Vet signal reads the saved observation and scores one signal.</p>
 <div class="quick"><button type="button" data-example="Kepler-10 b">Known planet</button><button type="button" data-example="K01177.01">Known eclipse</button><button type="button" data-example="KIC 4852528">Star with five signals</button><button type="button" id="compare">Compare planet and eclipse</button></div></section>
 <p role="status" class="busy" id="progress"></p><section id="result" aria-label="Results"></section>
 </div>
-<div id="blind-panel" hidden>
-<section class="card"><p class="eyebrow">Timing-blind search</p><h2>Look for repeating dips</h2>
-<p class="help">Enter the host star’s KIC ID. This search does not use a catalog period, transit midpoint, duration, or planet label.</p>
-<form id="blind-form"><label class="help" for="blind-q">Kepler star ID (KIC)</label><div class="row"><input id="blind-q" required value="11904151" maxlength="20" autocomplete="off"><button class="primary" type="submit">Search brightness data</button></div></form>
-<p class="help" id="blind-help"></p>
-<div class="quick" role="group" aria-label="Example stars"><button type="button" data-star="11904151">KIC 11904151</button><button type="button" data-star="3547091">KIC 3547091</button><button type="button" data-star="5773121">KIC 5773121</button><button type="button" data-star="11754553">KIC 11754553</button><button type="button" data-star="7097965">KIC 7097965</button><button type="button" data-star="3337351">KIC 3337351</button><button type="button" data-star="9049673">KIC 9049673</button><button type="button" data-star="10232123">KIC 10232123</button></div>
-</section><p class="busy" role="status" id="blind-progress"></p><section id="blind-result" aria-label="Candidate search results"></section>
-<article class="card"><p class="eyebrow">Frozen engineering benchmark</p><h2>How did it perform?</h2><div class="stats"><div class="stat"><span class="eyebrow">New planet hosts recovered</span><strong>1 / 3</strong><small>Two known signals missed.</small></div><div class="stat"><span class="eyebrow">New eclipse hosts recovered</span><strong>3 / 3</strong><small>All three correctly matched eclipse signals scored below 0.50.</small></div></div><p class="warn">The search also returned unmatched high-score dips. These may be noise, alias periods, or other signals; they are not confirmed new planets. Six selected stars are not a representative survey benchmark.</p><details><summary>Test criteria and details</summary><p class="help">All six hosts were absent from CNN training, validation, test and showcase sets. Search timing was compared with NASA’s saved period and center only after the search. Top-ranked recovery was 4/6 with period within 1% and center within half the larger duration; checking three candidates did not add recoveries. The original pilot recovered Kepler-10 b but missed the known eclipse’s period.</p></details></article>
+<div id="blind-panel">
+<div class="pagehead"><div><h1>Discovery workspace</h1><p class="lead">Inspect a star without looking up its transit timing.</p></div><form class="searchbox" id="blind-form"><label for="blind-q" class="sr-only">Kepler star ID (KIC)</label><input id="blind-q" required value="11904151" maxlength="20" autocomplete="off" placeholder="KIC star ID"><button class="primary" type="submit">Run search</button></form></div>
+<p class="busy" role="status" id="blind-progress"></p>
+<div class="workspace">
+<aside class="panel library" aria-label="Star library"><h2>Star library</h2><p class="help">8 Kepler Q14 observations</p><div class="starlist" role="group" aria-label="Example stars">
+<button type="button" data-star="11904151" aria-pressed="true">KIC 11904151<small>Saved observation</small></button><button type="button" data-star="3547091" aria-pressed="false">KIC 3547091<small>Saved observation</small></button><button type="button" data-star="5773121" aria-pressed="false">KIC 5773121<small>Saved observation</small></button><button type="button" data-star="11754553" aria-pressed="false">KIC 11754553<small>Saved observation</small></button><button type="button" data-star="7097965" aria-pressed="false">KIC 7097965<small>Saved observation</small></button><button type="button" data-star="3337351" aria-pressed="false">KIC 3337351<small>Saved observation</small></button><button type="button" data-star="9049673" aria-pressed="false">KIC 9049673<small>Saved observation</small></button><button type="button" data-star="10232123" aria-pressed="false">KIC 10232123<small>Saved observation</small></button>
+</div><div class="library-footer"><span class="tag" id="mode"></span><small id="blind-help"></small></div></aside>
+<section class="panel center-column" id="blind-result" aria-label="Candidate search results"></section>
+<aside class="panel inspector" id="inspector" aria-label="Signal inspector"><h2>Signal inspector</h2><p class="help">Choose a candidate to review the shape and score.</p></aside>
+</div><p class="help small" id="blind-compact-help"></p>
+</div>
+<div id="eval-panel" class="eval-wrap" hidden><div class="pagehead"><div><h1>Evaluation</h1><p class="lead">Search recovery and known-event classification are different measurements.</p></div></div>
+<section class="panel evaluation-panel"><p class="eyebrow">Frozen timing-blind benchmark</p><h2>Six unseen host stars</h2>
+<div class="stats"><div class="stat"><span class="eyebrow">Planet signals recovered</span><strong>1 / 3</strong><small>Two known signals missed.</small></div><div class="stat"><span class="eyebrow">Eclipse signals recovered</span><strong>3 / 3</strong><small>All matched eclipses scored below 0.50.</small></div><div class="stat"><span class="eyebrow">Total timing matches</span><strong>4 / 6</strong><small>Top 1 and top 3: same count.</small></div></div>
+<p class="warn">The search also returned unmatched high-score dips. These may be noise, aliases or other signals; they are not confirmed new planets. Six selected stars are not a representative survey benchmark.</p>
+<details open><summary>Timing benchmark criteria</summary><p class="help">Six hosts absent from all CNN training, validation, test and showcase sets. Compare timings against catalog only after search: period within 1% and center within half the larger duration. Original pilot recovered Kepler-10 b but missed the known eclipse’s period. Searching is not confirming.</p></details>
+</section>
+<section class="panel evaluation-panel"><p class="eyebrow">Original known-signal CNN benchmark</p><h2>42 held-out stars</h2><div class="stats"><div class="stat"><span class="eyebrow">Correct classifications</span><strong>34 / 42</strong><small>81% in this pilot only.</small></div><div class="stat"><span class="eyebrow">Confirmed planets labeled correctly</span><strong>22 / 23</strong><small>One missed planet.</small></div><div class="stat"><span class="eyebrow">Eclipses labeled incorrectly</span><strong>7 / 19</strong><small>False-positive classifications.</small></div></div><p class="help">These observations were scored at known catalog timings. This is not blind-search accuracy or a probability calibration.</p></section>
 </div>
 <template id="result-card"><article class="card"><p class="eyebrow">Kepler observation</p><h2 data-name></h2><p class="help" data-id></p><div class="stats"><div class="stat"><span class="eyebrow">Archive label</span><strong data-label></strong></div><div class="stat"><span class="eyebrow">Model score</span><strong data-score></strong><small>Not a planet probability.</small></div></div><p class="warn" data-warning hidden></p><section class="chart" data-chart hidden><div class="select"><button data-view="local" aria-pressed="true">Transit close-up</button><button data-view="global" aria-pressed="false">Full orbit</button></div><p class="small">Brightness change (ppm) relative to the star’s usual level</p><div data-plot></div><p class="small" data-caption></p></section><details><summary>Data and run details</summary><div data-details class="details"></div></details></article></template>
 <footer class="small">Experimental candidate search and known-signal vetting. This tool does not confirm planets. No observation is downloaded during a dashboard run.</footer>
@@ -35,7 +50,8 @@
 const snapshot=JSON.parse(document.querySelector("#replay").textContent);
 const q=document.querySelector("#q"), result=document.querySelector("#result"), progress=document.querySelector("#progress");
 const form=document.querySelector("#search");
-document.querySelector("#mode").textContent=snapshot?"Offline replay · Kepler Q14":"Offline analysis · Kepler Q14";
+document.querySelector("#mode").textContent=snapshot?"Offline replay":"Offline analysis";
+document.querySelector("#vet-mode-label").textContent=snapshot?"Offline replay · Kepler Q14":"Offline analysis · Kepler Q14";
 if(snapshot) document.querySelector("#input-help").textContent="This portable replay shows saved runs only. It does not run Python or recalculate a score.";
 const human={
   missing_local_fits:"No observation saved locally",
@@ -59,12 +75,12 @@ function chart(card,r,view){
   const local=view==="local", d=r.evidence.duration_hours, lo=local?-2.5*d:-.5, hi=-lo;
   const data=r.curves[view].map(v=>1e6*v), low=Math.min(0,...data), high=Math.max(0,...data), padding=(high-low||1)*.12;
   const ymin=low-padding,ymax=high+padding;
-  const x=v=>70+(v-lo)/(hi-lo)*354, y=v=>148-(v-ymin)/(ymax-ymin)*121;
+  const x=v=>90+(v-lo)/(hi-lo)*334, y=v=>148-(v-ymin)/(ymax-ymin)*121;
   const s=svg("svg",{viewBox:"0 0 450 184",role:"img","aria-label":local?"Folded brightness near expected transit":"Folded brightness over a full orbit"});
   const half=local?d/2:d/48/r.evidence.period_days;
   s.append(svg("rect",{x:x(-half),y:27,width:x(half)-x(-half),height:121,class:"band"}));
-  for(const n of [0,.5,1]){const v=ymin+n*(ymax-ymin);s.append(svg("line",{x1:70,x2:424,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:63,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
-  s.append(svg("line",{x1:70,x2:424,y1:y(0),y2:y(0),class:"axis"}));
+  for(const n of [0,.5,1]){const v=ymin+n*(ymax-ymin);s.append(svg("line",{x1:90,x2:424,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:84,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
+  s.append(svg("line",{x1:90,x2:424,y1:y(0),y2:y(0),class:"axis"}));
   for(const v of [lo,0,hi])s.append(svg("text",{x:x(v),y:170,"text-anchor":"middle"},Number(v.toFixed(2)).toString()));
   const xy=data.map((v,i)=>[x(lo+(i+.5)/data.length*(hi-lo)),y(v)]);
   s.append(svg("polyline",{class:"trace",points:xy.map(p=>p.join(",")).join(" ")}));
@@ -147,81 +163,113 @@ document.querySelector("#compare").onclick=async()=>{
     const box=element("div","","stack"), pair=element("div","","two");
     box.append(element("h2","One planet. One eclipse."));
     const statement=runs.every(r=>r.status==="scored")&&runs[1].score>runs[0].score?
-      "The eclipse scored higher in this replay. A higher score is not proof of a planet.":
+      "The eclipse scored higher in this replay. A higher score is not proof of a planet. The plots use independent vertical scales.":
       "Compare the archive labels with the model results.";
     box.append(element("p",statement,"warn"),pair);
     for(const r of runs)pair.append(r.archive?observation(r):element("p",human[r.status]||"No result","card"));
     result.replaceChildren(box);progress.textContent="Comparison ready.";
   }catch{if(id===request)progress.textContent="Could not load the comparison. Try again.";}
 };
-run("vet");
 const blindQ=document.querySelector("#blind-q"), blindResult=document.querySelector("#blind-result"), blindProgress=document.querySelector("#blind-progress");
 document.querySelector("#blind-help").textContent=snapshot?"Saved search runs only. Select any of the eight example stars.":"Search scans saved observations; it does not download a missing FITS file. A run may take several seconds.";
-let blindRequest=0, loadedBlind=false;
-function switchMode(blind){
-  document.querySelector("#blind-panel").hidden=!blind;
-  document.querySelector("#vet-panel").hidden=blind;
-  document.querySelector("#mode-blind").setAttribute("aria-pressed",blind);
-  document.querySelector("#mode-vet").setAttribute("aria-pressed",!blind);
-  if(blind&&!loadedBlind){loadedBlind=true;runBlind();}
+let blindRequest=0, loadedBlind=false, loadedVet=false;
+function switchMode(mode){
+  for(const [name,button,panel] of [["blind","#mode-blind","#blind-panel"],["vet","#mode-vet","#vet-panel"],["eval","#mode-eval","#eval-panel"]]){
+    document.querySelector(panel).hidden=mode!==name;
+    document.querySelector(button).setAttribute("aria-pressed",mode===name);
+  }
+  if(mode==="blind"&&!loadedBlind){loadedBlind=true;runBlind();}
+  if(mode==="vet"&&!loadedVet){loadedVet=true;run("vet");}
 }
-document.querySelector("#mode-vet").onclick=()=>switchMode(false);
-document.querySelector("#mode-blind").onclick=()=>switchMode(true);
+document.querySelector("#mode-vet").onclick=()=>switchMode("vet");
+document.querySelector("#mode-blind").onclick=()=>switchMode("blind");
+document.querySelector("#mode-eval").onclick=()=>switchMode("eval");
+const inspector=document.querySelector("#inspector");
+document.querySelector("#blind-compact-help").textContent=snapshot?"Saved search runs only; scores are not recalculated.":"Searches use saved observations only. No data is downloaded during a run.";
 function timePlot(series,candidate){
  const times=series.time_bkjd,flux=series.flux_ppm;
  const lo=times[0],hi=times[times.length-1], ymin=Math.min(...flux),ymax=Math.max(...flux);
- const x=t=>78+(t-lo)/(hi-lo)*348, y=v=>149-(v-ymin)/(ymax-ymin||1)*121;
+ const x=t=>92+(t-lo)/(hi-lo)*334, y=v=>149-(v-ymin)/(ymax-ymin||1)*121;
  const chart=svg("svg",{viewBox:"0 0 450 184",role:"img","aria-label":"Full observed Kepler brightness time series"});
- for(const p of [0,.5,1]){const v=ymin+p*(ymax-ymin);chart.append(svg("line",{x1:78,x2:426,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:73,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
+ for(const p of [0,.5,1]){const v=ymin+p*(ymax-ymin);chart.append(svg("line",{x1:92,x2:426,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:86,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
  const points=times.map((t,i)=>{const near=candidate&&Math.abs(((t-candidate.epoch_bkjd+candidate.period_days/2)%candidate.period_days+candidate.period_days)%candidate.period_days-candidate.period_days/2)<=candidate.duration_hours/48;return [x(t),y(flux[i]),near];});
- for(const [cx,cy,near] of points)chart.append(svg("circle",{cx,cy,r:near?1.4:.65,fill:near?"#ffd694":"#a6f7de",opacity:near?1:.65}));
+ for(const [cx,cy,near] of points)chart.append(svg("circle",{cx,cy,r:near?1.4:.65,fill:near?"#ffb064":"#8a80b0",opacity:near?1:.65}));
  for(const t of [lo,(lo+hi)/2,hi])chart.append(svg("text",{x:x(t),y:170,"text-anchor":"middle"},(t-lo).toFixed(0)));
  return chart;
 }
 function stat(label,value,detail){const box=element("div","","stat");box.append(element("span",label,"eyebrow"),element("strong",value));if(detail)box.append(element("small",detail));return box;}
+function noteInspector(text){inspector.replaceChildren(element("h2","Signal inspector"),element("p",text,"help"));}
+function metric(label,value){const item=element("div","");item.append(element("dt",label),element("dd",value));return item;}
 function renderBlind(r){
-  if(r.status!=="searched"){const box=element("article","","card");box.append(element("h2","Search not run"),element("p",r.detail||"No saved replay for that star.","help"));blindResult.replaceChildren(box);return;}
-  const box=element("article","","card");box.append(element("p","Stage 1 · Actual observations","eyebrow"),element("h2","KIC "+r.kic),element("p",r.samples.toLocaleString("en-US")+" valid observations over "+r.baseline_days.toFixed(1)+" days. Search range: 0.4–16 days.","help"));
-  const first=r.candidates.find(c=>c.screen_status==="screened_in");
-  box.append(element("p","Relative brightness (ppm), corrected Kepler PDCSAP flux, before search detrending.","small"));
-  const plot=element("div","");plot.append(timePlot(r.series,first));box.append(plot,element("p","Days from start. Amber points mark the currently selected candidate’s fitted transit windows; these are not validated planets.","small"));
-  const source=element("a","MAST observation source (opens online)");source.href=r.source;box.append(source);
-  const list=element("section","","stack");list.append(element("h2","Stage 2 · Periodic dip candidates"),element("p","Ranked iteratively by BLS strength. A screening cutoff of 7 is exploratory; later peaks may be aliases or secondary eclipses. No catalog classification was used.","help"));
+  if(r.status!=="searched"){blindResult.replaceChildren(element("h2","Search not run"),element("p",r.detail||"No saved replay for that star.","warn"));noteInspector("No candidate to inspect.");return;}
+  const selectedStar=String(r.kic),starButtons=[...document.querySelectorAll("[data-star]")];
+  for(const b of starButtons){const active=b.dataset.star===selectedStar;b.setAttribute("aria-pressed",String(active));b.querySelector("small").textContent=active?"Selected host":"Saved observation";}
+  const heading=element("h2","Observed light curve");const meta=element("p","KIC "+r.kic+" · "+r.samples.toLocaleString("en-US")+" usable cadences · "+r.baseline_days.toFixed(1)+" days · ppm","help");
+  const plot=element("div","","chart-plot");const plotHelp=element("p","Days from start; relative Kepler brightness (ppm) before detrending. Amber points mark fitted transit windows, not validated planets.","small");
+  const section=element("div","","sectionhead");
+  section.append(element("h2","Candidate signals"),element("span",r.candidates.length+" results","small"));
+  const table=element("table","","candidate-table");table.setAttribute("aria-label","Ranked candidate signals");
+  const head=document.createElement("thead"),headingRow=document.createElement("tr");
+  for(const label of ["#","Period (d)","BLS","CNN","Status"]){const th=element("th",label);th.scope="col";headingRow.append(th);}
+  head.append(headingRow);table.append(head);
+  const body=document.createElement("tbody");table.append(body);
   const count=r.candidates.filter(c=>c.screen_status==="screened_in").length;
-  if(!count)list.append(element("p","No candidate passed the experimental screen. This does not rule out planets.","warn"));
-  for(const c of r.candidates){
-    const card=element("article","","card");card.append(element("p","Candidate "+c.rank,"eyebrow"),element("h2",c.period_days.toFixed(5)+" day period"),element("p",c.screen_status==="screened_in"?"Passed experimental dip screen":"Did not pass dip screening","help"));
-    const stats=element("div","","stats");stats.append(stat("Estimated dip depth",Math.round(c.depth_ppm).toLocaleString("en-US")+" ppm"),stat("BLS strength",c.bls_depth_snr.toFixed(1),"Not a calibrated significance"),stat("Expected duration",c.duration_hours.toFixed(2)+" hours"),stat("Observed windows",String(c.observed_events)),stat("CNN score",c.cnn_score===null?"Not scored":c.cnn_score.toFixed(3),"Not a planet probability; exploratory on search-picked timing"));
-    card.append(stats);
-    if(r.candidates.some(previous=>previous.rank<c.rank && [0.5,1,2].some(ratio=>Math.abs(c.period_days/previous.period_days/ratio-1)<.01)))card.append(element("p","Period is close to a previous peak or its half/double alias. Do not count this as an independent planet.","warn"));
-    if(c.screen_reasons.length)card.append(element("p",c.screen_reasons.join("; "),"warn"));
-    if(c.cnn_status==="unusable_fold"||c.cnn_status==="model_unavailable")card.append(element("p","CNN unavailable for this candidate.","warn"));
+  const evidence=element("div","","evidence");evidence.append(element("h3","Search evidence"),element("p","Period and transit center inferred from the light curve, not the catalog. BLS screen ≥7 is exploratory. CNN scores are not planet probabilities; aliases and eclipses may be returned.","help"));
+  const info=element("p","Search range: 0.4–16 days. "+r.scope,"small");const source=element("a","MAST observation source (opens online)");source.href=r.source;
+  const details=document.createElement("details");details.append(element("summary","Data and method details"),info,source);evidence.append(details);
+  const mini=element("div","Frozen check: 1/3 planet signals recovered · 3/3 eclipse signals recovered","benchmark-mini");evidence.append(mini);
+  const rows=[];
+  function choose(c,viaUser=false){
+    for(const row of rows){const active=row.c.rank===c.rank;row.tr.classList.toggle("selected",active);row.select.setAttribute("aria-pressed",String(active));row.select.textContent=active?"Selected":row.c.screen_status==="screened_in"?"Review":"Below screen";}
+    plot.replaceChildren(timePlot(r.series,c));
+    inspector.replaceChildren(element("p","Candidate "+String(c.rank).padStart(2,"0"),"eyebrow"),element("h2","Signal inspector"));
+    const big=element("div",c.period_days.toFixed(5)+" ","big-period");big.append(element("span","days"));inspector.append(big,element("p","PERIOD ESTIMATE","eyebrow"),document.createElement("hr"));
+    const dl=element("dl","","metric-list");dl.append(metric("CNN score",c.cnn_score===null?"Not scored":c.cnn_score.toFixed(3)),metric("Dip depth",Math.round(c.depth_ppm).toLocaleString("en-US")+" ppm"),metric("Duration",c.duration_hours.toFixed(2)+" h"),metric("Fitted windows",String(c.observed_events)),metric("BLS strength",c.bls_depth_snr.toFixed(1)));inspector.append(dl);
+    const alias=r.candidates.some(previous=>previous.rank<c.rank&&[.5,1,2].some(ratio=>Math.abs(c.period_days/previous.period_days/ratio-1)<.01));
+    if(alias)inspector.append(element("p","Period is close to a previous peak or its half/double alias. Do not count this as an independent planet.","warn"));
+    if(c.screen_reasons?.length)inspector.append(element("p",c.screen_reasons.join("; "),"warn"));
+    if(c.cnn_status==="unusable_fold"||c.cnn_status==="model_unavailable")inspector.append(element("p","CNN unavailable for this candidate.","warn"));
+    inspector.append(document.createElement("hr"));
     if(c.curves){
-      const controls=element("div","","select");const close=element("button","Transit close-up"),full=element("button","Full orbit");
-      const detail=element("div","","chart");const chartBox=element("div","");chartBox.dataset.plot="";const caption=element("p","","small");caption.dataset.caption="";
-      detail.append(controls,element("p","Folded relative brightness (ppm)","small"),chartBox,caption);
-      controls.append(close,full);
-      const selected=element("button","Highlight windows above");selected.onclick=()=>{plot.replaceChildren(timePlot(r.series,c));box.scrollIntoView({behavior:"smooth",block:"start"});};controls.append(selected);
+      inspector.append(element("h3","Transit close-up"));
+      const controls=element("div","","select"),close=element("button","Close-up"),full=element("button","Full orbit");
+      close.setAttribute("aria-label","Transit close-up");controls.append(close,full);
+      const detail=element("div","","chart"),chartBox=element("div",""),caption=element("p","","small");chartBox.dataset.plot="";caption.dataset.caption="";
+      detail.append(controls,chartBox,caption);inspector.append(detail);
       const shaped={evidence:{duration_hours:c.duration_hours,period_days:c.period_days},curves:c.curves};
-      const show=v=>{close.setAttribute("aria-pressed",v==="local");full.setAttribute("aria-pressed",v==="global");chart(detail,shaped,v);};
-      close.onclick=()=>show("local");full.onclick=()=>show("global");show("local");card.append(detail);
-    }
-    list.append(card);
+      const show=v=>{close.setAttribute("aria-pressed",String(v==="local"));full.setAttribute("aria-pressed",String(v==="global"));chart(detail,shaped,v);};
+      close.onclick=()=>show("local");full.onclick=()=>show("global");show("local");
+    }else inspector.append(element("p","No folded curve available for this candidate.","help"));
+    inspector.append(element("p","Candidate, not a confirmed planet. CNN score is not a probability; BLS strength is not a calibrated significance.","small"));
+    if(viaUser&&window.matchMedia("(max-width:660px)").matches)inspector.scrollIntoView({behavior:"smooth",block:"start"});
   }
-  blindResult.replaceChildren(box,list,element("p",r.scope,"warn"));
+  for(const c of r.candidates){
+    const tr=element("tr",""),button=element("button",c.screen_status==="screened_in"?"Review":"Below screen");button.type="button";button.setAttribute("aria-label","Inspect candidate "+c.rank);
+    for(const value of [String(c.rank),c.period_days.toFixed(5),c.bls_depth_snr.toFixed(1),c.cnn_score===null?"—":c.cnn_score.toFixed(3)])tr.append(element("td",value));
+    const td=element("td","");td.append(button);tr.append(td);body.append(tr);rows.push({tr,c,select:button});
+    tr.onclick=e=>{if(e.target!==button)choose(c,true);};button.onclick=e=>{e.stopPropagation();choose(c,true);};
+  }
+  blindResult.replaceChildren(heading,meta,plot,plotHelp,document.createElement("hr"),section);
+  if(r.candidates.length)blindResult.append(table);else blindResult.append(element("p","No candidate passed the experimental screen. This does not rule out planets.","warn"));
+  if(!count&&r.candidates.length)blindResult.append(element("p","None passed the experimental screen; no score is interpreted as a discovery.","warn"));
+  blindResult.append(evidence);
+  const first=r.candidates.find(c=>c.screen_status==="screened_in")||r.candidates[0];
+  if(first)choose(first);else{plot.append(timePlot(r.series,null));noteInspector("No candidate to inspect.");}
 }
 async function runBlind(){
  const id=++blindRequest,k=blindQ.value.trim().replace(/^kic\s+/i,"");
  if(!/^\d{1,9}$/.test(k)||Number(k)<1){blindProgress.textContent="Enter a numeric KIC star ID.";return;}
- blindResult.replaceChildren();blindProgress.textContent=snapshot?"Loading saved search…":"Searching the brightness measurements…";
+ for(const b of document.querySelectorAll("[data-star]")){b.setAttribute("aria-pressed","false");b.querySelector("small").textContent="Saved observation";}
+ blindResult.replaceChildren(element("h2","Searching…"),element("p","Reading the saved observation and candidate search results.","help"));noteInspector("Waiting for a search result.");blindProgress.textContent=snapshot?"Loading saved search…":"Searching the brightness measurements…";
  try{
   let r;
   if(snapshot)r=snapshot.__blind__?.[String(Number(k))]||{status:"missing_replay",detail:"This star is not included in the portable replay. Use the Python dashboard after caching its observation."};
   else {const response=await fetch("/api/run?"+new URLSearchParams({action:"search",q:k}),{cache:"no-store"});r=await response.json();if(!response.ok)throw Error(r.detail);}
   if(id!==blindRequest)return;renderBlind(r);blindProgress.textContent="Search result for KIC "+k;
- }catch{if(id===blindRequest)blindProgress.textContent="Search could not finish. Try again.";}
+ }catch{if(id===blindRequest){blindProgress.textContent="Search could not finish. Try again.";blindResult.replaceChildren(element("h2","Search unavailable"),element("p","Try the star again or choose a different saved observation.","warn"));noteInspector("No candidate to inspect.");}}
 }
 document.querySelector("#blind-form").addEventListener("submit",e=>{e.preventDefault();runBlind();});
 for(const button of document.querySelectorAll("[data-star]"))button.onclick=()=>{blindQ.value=button.dataset.star;runBlind();};
+switchMode("blind");
 </script>
 </main></body></html>

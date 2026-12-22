@@ -29,3 +29,9 @@ Implemented locally; 1/3 unseen planet signals and 3/3 eclipse signals recovered
 
 ## GitHub checkpoint
 This review branch includes both dashboard modes, prior tool router, existing tests, six new MAST FITS, frozen evaluation and exact saved replay. The earlier dashboard-only replay layout was verified in desktop and phone-width Chrome (see EXOPLANET-BROWSER-VERIFICATION.md). New search replay worked in desktop Chrome; no physical iPhone test. Live Python search tested via HTTP. This checkpoint does not change main or the trained weights.
+
+## Transit Lab
+Approved visual redesign implemented locally; 38 Python tests passed and desktop/phone-width Chrome replay verified. Existing science and LLM status unchanged.
+
+## Current checkpoint (December 22 UTC)
+Transit Lab is the designated next development checkpoint on private branch `feature/transit-lab`. Previous discovery checkpoint `ac65ab9` and main remain intact. Live local-model inference is pending; timing recovery and classification limitations remain unchanged.

@@ -1,0 +1,4 @@
+list KIC 4852528 listed
+vet Kepler-10 b scored
+search 1 missing_local_fits
+search 11904151 searched

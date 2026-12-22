@@ -20,3 +20,7 @@
 ## December 22, 2026 — discovery review checkpoint
 - Preserve dashboard and timing-blind search, eight actual FITS observations, portable replay, screenshot, 38-test output, HTTP checks, and six-star frozen evaluation.
 - Preserve previous agent/router/Ollama documentation and existing trained model; no live LLM or new discovery claims. Main stays unchanged.
+
+- 2026-12-22 UTC: implemented Transit Lab responsive workspace, candidate inspector, known-signal and evaluation tabs. Existing analysis and replay results unchanged. See [Transit Lab](TRANSIT-LAB.md).
+
+- 2026-12-22 UTC: Transit Lab checkpoint includes approved design, actual browser renders, standalone replay, test evidence and current project documentation. Previous discovery checkpoint retained.

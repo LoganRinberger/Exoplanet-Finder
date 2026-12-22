@@ -11,3 +11,7 @@ Local provider: implemented and fixture-tested. Next, run the [two local model c
 5. Implemented locally: readable cached-data dashboard. Next: review the dashboard in use, and test local LLM routing separately when a computer is available.
 
 6. Implemented: first timing-blind BLS search and CNN vetting. Next: fresh independent validation after improved detrending, alias rejection, and wider coverage.
+
+7. Implemented locally: approved responsive Transit Lab redesign. Next scientific step remains independent recovery evaluation.
+
+8. Current checkpoint: `feature/transit-lab` is the starting point for subsequent development; keep the existing review branches intact.

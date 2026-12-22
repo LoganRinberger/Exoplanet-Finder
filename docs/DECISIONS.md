@@ -12,3 +12,7 @@
 - EXO-009 — Approved: add timing-blind search of real Kepler stellar photometry, reusing CNN if useful. Candidate discovery is not confirmation; no training changes. See [blind search](BLIND-SEARCH.md).
 
 - EXO-010 — Approved December 22 UTC: preserve the current dashboard and blind search in private GitHub; use separate review branch rather than main at Tars's discretion. Existing Ollama branch and main stay unchanged.
+
+- EXO-011 — Approved 2026-12-22: replace dashboard presentation with Transit Lab layout and Signal Station charcoal/amber/violet palette. No scientific model or search changes.
+
+- EXO-012 — Approved December 22 UTC: preserve the Transit Lab version as the new GitHub checkpoint. Keep the earlier blind-search checkpoint and main unchanged.

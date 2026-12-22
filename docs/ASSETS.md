@@ -10,3 +10,7 @@
 - Offline dashboard assets: `web/dashboard.html`, `dashboard.py`, and the generated standalone replay, derived from the bundled observations only.
 
 - Discovery assets: search_transits.py, evaluate_search.py, results/blind_frozen_targets.csv, results/blind_evaluation.json, six additional Q14 FITS, and updated dashboard/replay.
+
+- Transit Lab: approved hybrid mockup and actual render are in examples/; specification and verification in docs/TRANSIT-LAB.md.
+
+- Current offline replay: `examples/Exoplanet-Finder-Transit-Lab-Replay.html`; desktop and narrow-width browser evidence in `examples/Transit-Lab-Actual.jpg` and `examples/Transit-Lab-Phone.jpg`. Previous replay kept for comparison.
