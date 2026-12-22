@@ -1,0 +1,1844 @@
+[
+  {
+    "kepid": 8260198,
+    "label": 0,
+    "noise": 0.0005316597200000636,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008260198/kplr008260198-2012179063303_llc.fits",
+        "sha256": "efcbc4080f5159aa8a36b82e60b7bf1e86f331c6b4526903e30aefa809f88a0b",
+        "samples": 3968,
+        "noise_ppm": 538.4760281617794,
+        "retained": 3968,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008260198/kplr008260198-2012277125453_llc.fits",
+        "sha256": "0afe42669ea95af9d52251a8a5d360b15e33909ffe3f60f5514a3508198b31cf",
+        "samples": 4085,
+        "noise_ppm": 541.0234973547083,
+        "retained": 4085,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008260198/kplr008260198-2013011073258_llc.fits",
+        "sha256": "7771b2754f43d88f6fa69489b4c176ba374797c6a613cffb80555bb190d871c1",
+        "samples": 4256,
+        "noise_ppm": 581.9530130426265,
+        "retained": 4256,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 5300878,
+    "label": 0,
+    "noise": 0.02336795412037167,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005300878/kplr005300878-2012179063303_llc.fits",
+        "sha256": "2f983d68d24bda6da1f6e36102193a5ac5a6609422049dbc0b7ae8b6677cebe8",
+        "samples": 3973,
+        "noise_ppm": 29741.351303851807,
+        "retained": 3973,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005300878/kplr005300878-2012277125453_llc.fits",
+        "sha256": "feaafc0503a474d5989a58e3106f1eb4ceb7c13b5cf8d72914ee162c7c76f221",
+        "samples": 4126,
+        "noise_ppm": 32453.707608689845,
+        "retained": 4126,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005300878/kplr005300878-2013011073258_llc.fits",
+        "sha256": "10365668ec24f1057bd5571aea2ac9fe905125603bd998dfee6e2c7a831a0d3d",
+        "samples": 4176,
+        "noise_ppm": 25543.104400778884,
+        "retained": 4176,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 8278371,
+    "label": 1,
+    "noise": 0.00013736719235335658,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008278371/kplr008278371-2012179063303_llc.fits",
+        "sha256": "79d024c070e8e494b905f97f78ee9a9f16daa59fa5edf122290cc3354d19f626",
+        "samples": 3826,
+        "noise_ppm": 139.74342376467817,
+        "retained": 3826,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008278371/kplr008278371-2012277125453_llc.fits",
+        "sha256": "a84e6b0728163aec9bd7b896e10ca3c2dba758cf80081ec0493d9273a43d38a8",
+        "samples": 3959,
+        "noise_ppm": 148.9490289358151,
+        "retained": 3959,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008278371/kplr008278371-2013011073258_llc.fits",
+        "sha256": "3aab023d8801171db2d06c2b120724f5f1ed91d687b359c2f75c60752ec849b5",
+        "samples": 4194,
+        "noise_ppm": 132.22507228788473,
+        "retained": 4194,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 9825174,
+    "label": 1,
+    "noise": 0.0004728509243052849,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009825174/kplr009825174-2012179063303_llc.fits",
+        "sha256": "57a48636e0e2405220d691da1e3ae450015b2489f9bc619dad078901b8a19c26",
+        "samples": 3834,
+        "noise_ppm": 489.2003328128985,
+        "retained": 3834,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009825174/kplr009825174-2012277125453_llc.fits",
+        "sha256": "40a3ea1dc14115a58c8e0798bcc145913ad7a67c1dcb0b3a1392da1ad3756229",
+        "samples": 4050,
+        "noise_ppm": 451.8665446661392,
+        "retained": 4050,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009825174/kplr009825174-2013011073258_llc.fits",
+        "sha256": "2f292ea97f992b26be701dc2dda4299579ee232dac387796b9979a66c66e2513",
+        "samples": 4312,
+        "noise_ppm": 485.1094743980603,
+        "retained": 4312,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 5895158,
+    "label": 1,
+    "noise": 0.0006684112860383451,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005895158/kplr005895158-2012179063303_llc.fits",
+        "sha256": "0cf4bf85e970d8876bfa712d5a26af4cd00d69a83e4f6f182c3c9dcfc1d2ee50",
+        "samples": 3945,
+        "noise_ppm": 685.5618210677638,
+        "retained": 3944,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005895158/kplr005895158-2012277125453_llc.fits",
+        "sha256": "55e9c92614e4361ce2fbab183f2e09f71fdc2ac11e77021f629099a45215fbb4",
+        "samples": 4021,
+        "noise_ppm": 926.3890810581029,
+        "retained": 4021,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005895158/kplr005895158-2013011073258_llc.fits",
+        "sha256": "00cdd472f6a1a346ae28a9a548af7ee6e7e8ffcf3fdbd64ca450a793bc04806f",
+        "samples": 4168,
+        "noise_ppm": 552.1200994086895,
+        "retained": 4168,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 8947520,
+    "label": 1,
+    "noise": 0.0002974266335294789,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0089/008947520/kplr008947520-2012179063303_llc.fits",
+        "sha256": "6707a940690b3c65928b77f21ba245523f295bf34da1225339429b01e560c0c3",
+        "samples": 3962,
+        "noise_ppm": 291.7437996934405,
+        "retained": 3962,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0089/008947520/kplr008947520-2012277125453_llc.fits",
+        "sha256": "3dc65e8f2b994b884295b9cfd52d2c83e71a8a0f01da7bed18e7675204947f4e",
+        "samples": 3258,
+        "noise_ppm": 341.7337040804969,
+        "retained": 3258,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0089/008947520/kplr008947520-2013011073258_llc.fits",
+        "sha256": "f3f1b4ced280ff143ec3e440edaa6bce46e380c55e2aca724e7ad157940b816a",
+        "samples": 4062,
+        "noise_ppm": 281.38537309042033,
+        "retained": 4061,
+        "removed_positive": 1
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 9940565,
+    "label": 0,
+    "noise": 0.0005205899667653808,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009940565/kplr009940565-2012179063303_llc.fits",
+        "sha256": "1491965a44a8b537a2f6fa0e787019ea2a3f9b06ad88911d7c67192a46576389",
+        "samples": 3974,
+        "noise_ppm": 294.3811334034054,
+        "retained": 3974,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009940565/kplr009940565-2012277125453_llc.fits",
+        "sha256": "459ddc048514ee92adb06034ed8e21383ddec4ed3f000dfd67bac425f6568bdc",
+        "samples": 4090,
+        "noise_ppm": 807.9551971161662,
+        "retained": 4090,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009940565/kplr009940565-2013011073258_llc.fits",
+        "sha256": "4714a8b20a9d15d05779451a134470b5650079b2eeeccfc03f419467157bdbac",
+        "samples": 4239,
+        "noise_ppm": 837.2670009677107,
+        "retained": 4239,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 12010534,
+    "label": 0,
+    "noise": 0.009086098807115256,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012010534/kplr012010534-2012179063303_llc.fits",
+        "sha256": "a870bf2352dd07dcaa81d075a5b8210eebb652ac629738555ef67125e69c57f4",
+        "samples": 3620,
+        "noise_ppm": 10995.67652843861,
+        "retained": 3620,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012010534/kplr012010534-2012277125453_llc.fits",
+        "sha256": "2f8e0bca09489d9bb556e97bc556aa7b736cdcf33e7dc413b8be65ef0c8a8546",
+        "samples": 4106,
+        "noise_ppm": 11210.146879673672,
+        "retained": 4106,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012010534/kplr012010534-2013011073258_llc.fits",
+        "sha256": "743df91557f8da3e315e98eb2d55836de23ed40385ea5c0eaaa4c60908e875e8",
+        "samples": 4287,
+        "noise_ppm": 9695.285058171552,
+        "retained": 4287,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 11021252,
+    "label": 0,
+    "noise": 0.0017889214435559745,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011021252/kplr011021252-2012179063303_llc.fits",
+        "sha256": "c1906b307575e407c4d9dac73c1336d21b26173b12a21ef664060f0c09de5ef6",
+        "samples": 3927,
+        "noise_ppm": 1674.6629093512765,
+        "retained": 3927,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011021252/kplr011021252-2012277125453_llc.fits",
+        "sha256": "62068aaebd4f88da5bfbb15069c7176e529412eb382ef146cd40ecc3a2dd94e6",
+        "samples": 4038,
+        "noise_ppm": 2247.6579343553103,
+        "retained": 4038,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011021252/kplr011021252-2013011073258_llc.fits",
+        "sha256": "d69f944df1d83d5ef5da52d22d44f7a4077b57030326c7eaf69678faa56804c5",
+        "samples": 3866,
+        "noise_ppm": 1881.7594478984608,
+        "retained": 3866,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 7255336,
+    "label": 0,
+    "noise": 0.0002550651730892599,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0072/007255336/kplr007255336-2012179063303_llc.fits",
+        "sha256": "92ce73dc2cc95348d455c2319e4ec5a4cd97f5d180f6d2f1536454c697c20e48",
+        "samples": 3816,
+        "noise_ppm": 341.38700261995876,
+        "retained": 3816,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0072/007255336/kplr007255336-2012277125453_llc.fits",
+        "sha256": "91bac0fcfca1ee7efe16adc3d4af617810f5ef6beaf082434a7fa3649caf4510",
+        "samples": 3391,
+        "noise_ppm": 336.4691745240649,
+        "retained": 3391,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0072/007255336/kplr007255336-2013011073258_llc.fits",
+        "sha256": "0053fed4f81e71841ac26e36ee806ac52c2765f4ab53d9b37a26bfa676e8f50e",
+        "samples": 4125,
+        "noise_ppm": 207.01610908535523,
+        "retained": 4125,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 7918992,
+    "label": 1,
+    "noise": 0.00033906910750092873,
+    "quarters": [
+      13,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007918992/kplr007918992-2012179063303_llc.fits",
+        "sha256": "00ce3846b25aca7dbab2ffefc12e3cb84328450193f705d015188eac4ae033f5",
+        "samples": 3892,
+        "noise_ppm": 327.79606936655836,
+        "retained": 3892,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007918992/kplr007918992-2013011073258_llc.fits",
+        "sha256": "160afc2ae69a4b64c52492dcc047bef25ff3c48a2562101798b4605acf8a78d2",
+        "samples": 4242,
+        "noise_ppm": 351.8128633624847,
+        "retained": 4242,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 11453592,
+    "label": 1,
+    "noise": 0.00028730142501869494,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0114/011453592/kplr011453592-2012179063303_llc.fits",
+        "sha256": "f29dfc57ceb5533c28e5447549340d066021095eabf09132f57fa9dcaa04a155",
+        "samples": 3894,
+        "noise_ppm": 248.0251763344236,
+        "retained": 3893,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0114/011453592/kplr011453592-2012277125453_llc.fits",
+        "sha256": "af6c0062cead5b58ec8df819174a3ea3accd164a230e4a34c9862ebc1158e9af",
+        "samples": 4082,
+        "noise_ppm": 433.937412502652,
+        "retained": 4072,
+        "removed_positive": 10
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0114/011453592/kplr011453592-2013011073258_llc.fits",
+        "sha256": "6736edc3aa9e014e3738ffb41b8a296341bafdb9c74fa6cc5ec546185efbcd2f",
+        "samples": 4112,
+        "noise_ppm": 238.22371524759959,
+        "retained": 4112,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 8681833,
+    "label": 1,
+    "noise": 0.00041998053996961896,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008681833/kplr008681833-2012179063303_llc.fits",
+        "sha256": "69dcb07a28a62611fd932fe919df14c01b177d72c1f506e2d786f4dd06849c8a",
+        "samples": 3933,
+        "noise_ppm": 390.32150432932275,
+        "retained": 3933,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008681833/kplr008681833-2012277125453_llc.fits",
+        "sha256": "693a269cfd0d4a1f09a0b42200c49efaf4c9aff5f2ddaee86232c1fefd131368",
+        "samples": 3939,
+        "noise_ppm": 470.4959984492222,
+        "retained": 3939,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008681833/kplr008681833-2013011073258_llc.fits",
+        "sha256": "b415ca150f866d9eae9cbc554bdbbefeece2bde8ec1858708f1447474cd74e1b",
+        "samples": 4261,
+        "noise_ppm": 406.18290894362156,
+        "retained": 4260,
+        "removed_positive": 1
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 6198999,
+    "label": 1,
+    "noise": 0.0004602291037381126,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006198999/kplr006198999-2012179063303_llc.fits",
+        "sha256": "ef933c292087723fbc5e29708a04d10595509830f2060c16d54bda1856abddb9",
+        "samples": 3324,
+        "noise_ppm": 465.94339326050505,
+        "retained": 3324,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006198999/kplr006198999-2012277125453_llc.fits",
+        "sha256": "bb99c31d5601407b775c919214021c9f6b0410229691159036c71d1632ea9f98",
+        "samples": 4071,
+        "noise_ppm": 441.9536261659254,
+        "retained": 4071,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006198999/kplr006198999-2013011073258_llc.fits",
+        "sha256": "48e1bf50b3785581d93a7da7e8ad0daa14892f42daf3a8ebfe423861973115f8",
+        "samples": 3196,
+        "noise_ppm": 493.70706859503645,
+        "retained": 3196,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 10068383,
+    "label": 0,
+    "noise": 0.0015105635720374048,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010068383/kplr010068383-2012179063303_llc.fits",
+        "sha256": "535788aa4a2b4def400a3f71c8404f511c90733ab9b630c733fab77f436aaf5a",
+        "samples": 3937,
+        "noise_ppm": 1257.9486240906465,
+        "retained": 3931,
+        "removed_positive": 6
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010068383/kplr010068383-2012277125453_llc.fits",
+        "sha256": "897e06e0736e74d117973f5f9c43d6e7695f55f15d75120f06e80e6c4fd73fff",
+        "samples": 4066,
+        "noise_ppm": 2167.5747826542615,
+        "retained": 4058,
+        "removed_positive": 8
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010068383/kplr010068383-2013011073258_llc.fits",
+        "sha256": "0778e67bdfe4bfda1f67fbdf3c9838e3cddf828e22113161719e90383f9f9984",
+        "samples": 4230,
+        "noise_ppm": 1537.6453392834935,
+        "retained": 4226,
+        "removed_positive": 4
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 10973583,
+    "label": 0,
+    "noise": 0.0004963659531021748,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0109/010973583/kplr010973583-2012179063303_llc.fits",
+        "sha256": "138ed84921404ca71c01b26ac4fce20c8cee256ef99e92a10005464b4b9afb62",
+        "samples": 3956,
+        "noise_ppm": 509.8864507599206,
+        "retained": 3956,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0109/010973583/kplr010973583-2012277125453_llc.fits",
+        "sha256": "a62d1994c6b9d43758bedcd4b3d0405a7d465b4bd6ad7d60d6bd6ddbdc374bc1",
+        "samples": 4105,
+        "noise_ppm": 501.2247328941954,
+        "retained": 4105,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0109/010973583/kplr010973583-2013011073258_llc.fits",
+        "sha256": "b588af80ce6cc4fc35cb542ac7c6d0bc1be34f323291341453946f462900f4c7",
+        "samples": 4228,
+        "noise_ppm": 501.01431445962277,
+        "retained": 4228,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 3427776,
+    "label": 0,
+    "noise": 0.0036713989174570953,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0034/003427776/kplr003427776-2012179063303_llc.fits",
+        "sha256": "c420811a10f53846812c6cd798d6490eab86348dac86c114d1212c1072ea9679",
+        "samples": 3465,
+        "noise_ppm": 4557.1004148218235,
+        "retained": 3465,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0034/003427776/kplr003427776-2012277125453_llc.fits",
+        "sha256": "e9c2a664592fd1d887c6a44f03db7cb3f2329b555db0929c3fce5b4add05c2ca",
+        "samples": 4089,
+        "noise_ppm": 3196.108777973664,
+        "retained": 4089,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0034/003427776/kplr003427776-2013011073258_llc.fits",
+        "sha256": "6db618d2f550469cb153eae0b3c55aeeec136ff9faa3db0a70185082d21604df",
+        "samples": 4144,
+        "noise_ppm": 4332.577218366099,
+        "retained": 4136,
+        "removed_positive": 8
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 6849046,
+    "label": 1,
+    "noise": 0.00016903534408314695,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006849046/kplr006849046-2012179063303_llc.fits",
+        "sha256": "d7f552c94e204e7d7bd913dcae5bfc869d9cbb595848318928c978227aa7b539",
+        "samples": 3895,
+        "noise_ppm": 168.38005619010758,
+        "retained": 3895,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006849046/kplr006849046-2012277125453_llc.fits",
+        "sha256": "60c4031910c9a44bcfccca40cb260cc6a281e6f80e5dabc3b0bda622fa3ddff4",
+        "samples": 3968,
+        "noise_ppm": 176.62109786762377,
+        "retained": 3968,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006849046/kplr006849046-2013011073258_llc.fits",
+        "sha256": "d0cc422324ccc7d5d4e7c145ec96b07d39efd388058d0ffe8c8959aa1fcc9294",
+        "samples": 4137,
+        "noise_ppm": 177.45195284828606,
+        "retained": 4137,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 5007345,
+    "label": 1,
+    "noise": 0.00024036826790730615,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0050/005007345/kplr005007345-2012179063303_llc.fits",
+        "sha256": "3b55173ed61311bf610b08eaac2fb421c39cbdce3ece870d58c264efd1917835",
+        "samples": 3938,
+        "noise_ppm": 241.0973297819648,
+        "retained": 3938,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0050/005007345/kplr005007345-2012277125453_llc.fits",
+        "sha256": "80c9ab114c57b9bda92f0ee2f2f571916534e2b93b969b970cd10fb00aec027d",
+        "samples": 3955,
+        "noise_ppm": 245.89706346565148,
+        "retained": 3955,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0050/005007345/kplr005007345-2013011073258_llc.fits",
+        "sha256": "1776e6839ff80bf5c647d911749a35d2c1398b4dac3717195c6dc4701524d35b",
+        "samples": 4128,
+        "noise_ppm": 238.60544823819367,
+        "retained": 4128,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 12454461,
+    "label": 1,
+    "noise": 0.00011895692931811171,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0124/012454461/kplr012454461-2012179063303_llc.fits",
+        "sha256": "038c22e287ec9f8d8d8d3b44f4ddaae723c3bc04eab013fa3ee448d76b14feaa",
+        "samples": 3728,
+        "noise_ppm": 116.4517424721027,
+        "retained": 3728,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0124/012454461/kplr012454461-2012277125453_llc.fits",
+        "sha256": "a68d9f8c22609e7d22a7e3de8414d1141ceb547591c7615eb0a83cfdce53ec3d",
+        "samples": 3959,
+        "noise_ppm": 130.57590072758128,
+        "retained": 3959,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0124/012454461/kplr012454461-2013011073258_llc.fits",
+        "sha256": "f6d7263fd29b6efccf28451af920750cbf035b9c535d495d88803528965f1036",
+        "samples": 4128,
+        "noise_ppm": 110.88122052122606,
+        "retained": 4128,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 11807274,
+    "label": 1,
+    "noise": 6.98315567602716e-05,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0118/011807274/kplr011807274-2012179063303_llc.fits",
+        "sha256": "7d02c4ab0c6fb4869ae2d0d3faf13744d8496c14d2daa72e44d8c006a5b3bf4f",
+        "samples": 2495,
+        "noise_ppm": 81.71752145286646,
+        "retained": 2495,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0118/011807274/kplr011807274-2012277125453_llc.fits",
+        "sha256": "532d256d3cb16e7490288c1fedb085b89ee62d235f77e2d85a5859803e8e756a",
+        "samples": 3870,
+        "noise_ppm": 68.46667248457696,
+        "retained": 3870,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0118/011807274/kplr011807274-2013011073258_llc.fits",
+        "sha256": "a534158400f97a2464dc3f364ce11385adb647cdbf59aa67578432d8ce00c2b8",
+        "samples": 2494,
+        "noise_ppm": 64.24810946055615,
+        "retained": 2494,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 3830820,
+    "label": 0,
+    "noise": 0.0004957449118828133,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003830820/kplr003830820-2012179063303_llc.fits",
+        "sha256": "c97106005e93049896e0561937376f9cfed615c1f5838f4a67b41e4d2cea9df9",
+        "samples": 3981,
+        "noise_ppm": 482.8476875216945,
+        "retained": 3981,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003830820/kplr003830820-2012277125453_llc.fits",
+        "sha256": "b8f7904850ffa8f6c03604853d8f01aca5a0027b217f0d20ee56ed942cd3af53",
+        "samples": 4105,
+        "noise_ppm": 558.9541653930463,
+        "retained": 4105,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003830820/kplr003830820-2013011073258_llc.fits",
+        "sha256": "30048bcd46a9af95fd79ae3a71aa8dc93733ed848674b4440514f02da0dd3a60",
+        "samples": 4159,
+        "noise_ppm": 470.97694582567664,
+        "retained": 4159,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 9291748,
+    "label": 0,
+    "noise": 0.0008318126780116447,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0092/009291748/kplr009291748-2012179063303_llc.fits",
+        "sha256": "38af1f19a8288db21c09375889927315bf518994f4f734f82038902accd78a62",
+        "samples": 3974,
+        "noise_ppm": 1150.0812225971995,
+        "retained": 3841,
+        "removed_positive": 133
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0092/009291748/kplr009291748-2012277125453_llc.fits",
+        "sha256": "ebbb910b3cfcb23219f98fb966451c2efc4fc83819e259dcc73a5ea48c4a4cf9",
+        "samples": 4088,
+        "noise_ppm": 951.0383250151556,
+        "retained": 4023,
+        "removed_positive": 65
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0092/009291748/kplr009291748-2013011073258_llc.fits",
+        "sha256": "e57a9038e31d59b123343224e03b0c1fa84682dd51f1b8c9b2633126719eabf8",
+        "samples": 4263,
+        "noise_ppm": 734.9629848888262,
+        "retained": 4131,
+        "removed_positive": 132
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 6109688,
+    "label": 0,
+    "noise": 0.001545443052772954,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006109688/kplr006109688-2012179063303_llc.fits",
+        "sha256": "55617e222d682125b320083f2bc326481c2565a4fee287d36c097a50c8eac37b",
+        "samples": 3880,
+        "noise_ppm": 1630.1460724883505,
+        "retained": 3880,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006109688/kplr006109688-2012277125453_llc.fits",
+        "sha256": "14e0606f29677e3e20ff7203c952c0bff2b06f40a2a5caca60578304c621f560",
+        "samples": 3958,
+        "noise_ppm": 1644.228231807481,
+        "retained": 3958,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006109688/kplr006109688-2013011073258_llc.fits",
+        "sha256": "a1a71b3269c08ad691147a5714db71a3fc91ac4cf1854766911a97face98616b",
+        "samples": 4164,
+        "noise_ppm": 1532.9285021395474,
+        "retained": 4164,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 6805146,
+    "label": 0,
+    "noise": 0.00048702372860354106,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006805146/kplr006805146-2012179063303_llc.fits",
+        "sha256": "3ec80b94aa8fa11d4e344f90fc5bd1d4af88c1e81d28b7c91655445b7e842ae8",
+        "samples": 3714,
+        "noise_ppm": 481.20417818000914,
+        "retained": 3714,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006805146/kplr006805146-2012277125453_llc.fits",
+        "sha256": "d64aa7994faffc22aba355043b26f93fdff1ffb03e5f312530464831a0974900",
+        "samples": 3825,
+        "noise_ppm": 468.386656219937,
+        "retained": 3825,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006805146/kplr006805146-2013011073258_llc.fits",
+        "sha256": "c6e5a4012fa555fee8d23914ee77252ad87d439d6333f698f2c79feaf71bd76e",
+        "samples": 3612,
+        "noise_ppm": 571.7189304279374,
+        "retained": 3612,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 8644288,
+    "label": 1,
+    "noise": 0.00014987759628860083,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008644288/kplr008644288-2012179063303_llc.fits",
+        "sha256": "6b2d8f325407577f47c6b3034a7e55b2737afb2ab27c725dfe7966c7c57873f8",
+        "samples": 3980,
+        "noise_ppm": 144.8114565900805,
+        "retained": 3980,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008644288/kplr008644288-2012277125453_llc.fits",
+        "sha256": "7e8fa1e01500500e9a8425cf5b0d52ba019726a02c659640c2a86d592ffd38b9",
+        "samples": 4037,
+        "noise_ppm": 150.59820952781195,
+        "retained": 4037,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008644288/kplr008644288-2013011073258_llc.fits",
+        "sha256": "fc04f5d7adf6297775c873b42417641ef5569cc8e048ea6e94665a73809eeebf",
+        "samples": 4157,
+        "noise_ppm": 160.39187642331277,
+        "retained": 4157,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 9837685,
+    "label": 1,
+    "noise": 0.0005999187728903726,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009837685/kplr009837685-2012179063303_llc.fits",
+        "sha256": "a016f55ff9c6cc19e4132e18ea39f4b7513c54b0c1036a73ef4ff2699091c3d9",
+        "samples": 3865,
+        "noise_ppm": 606.4113889585669,
+        "retained": 3865,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009837685/kplr009837685-2012277125453_llc.fits",
+        "sha256": "ccc31e0715ad7231fbf12f64489c1ae2c9a91faa09ba0c670e34625dfc95a91f",
+        "samples": 3964,
+        "noise_ppm": 610.3973950228999,
+        "retained": 3964,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009837685/kplr009837685-2013011073258_llc.fits",
+        "sha256": "cc4a96d571bd5b43fb7dea6b9b4561937f170d41fb85bc68013901f8194d2c1e",
+        "samples": 4127,
+        "noise_ppm": 590.8491654859058,
+        "retained": 4127,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "train"
+  },
+  {
+    "kepid": 5308537,
+    "label": 1,
+    "noise": 0.0001053548577387926,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005308537/kplr005308537-2012179063303_llc.fits",
+        "sha256": "399e47fc84381d73283c114a911f57a873a76fd328605a1d1047a2756d3cb048",
+        "samples": 3735,
+        "noise_ppm": 102.99308684213901,
+        "retained": 3735,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005308537/kplr005308537-2012277125453_llc.fits",
+        "sha256": "b2a2df5ba1cf356b8e2053067b1cc597f59f6dc8e71a47c442bfc89046939983",
+        "samples": 3681,
+        "noise_ppm": 108.3177096508522,
+        "retained": 3681,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005308537/kplr005308537-2013011073258_llc.fits",
+        "sha256": "7812f7f8bfdb4c37f6abe9c338f87ab0ba03b59256600bad268ac75b9b5642e5",
+        "samples": 3955,
+        "noise_ppm": 105.96301317988485,
+        "retained": 3955,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "validation"
+  },
+  {
+    "kepid": 4679687,
+    "label": 0,
+    "noise": 0.000669280350758102,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004679687/kplr004679687-2012179063303_llc.fits",
+        "sha256": "10f5526518400bd2de074760fa74692d90b94e856f51c6a8f801545a49bdb794",
+        "samples": 3977,
+        "noise_ppm": 861.527806307815,
+        "retained": 3977,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004679687/kplr004679687-2012277125453_llc.fits",
+        "sha256": "efc9a452daef32853e1e3358468bb98bb16c154f33644e9b8ff0660ddd13a887",
+        "samples": 4014,
+        "noise_ppm": 643.9987467424718,
+        "retained": 4014,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004679687/kplr004679687-2013011073258_llc.fits",
+        "sha256": "a9840efdaf61217d96951cc02743bdf0269dcd52a4de185e5ab478379d7fdd63",
+        "samples": 4236,
+        "noise_ppm": 712.1173997641032,
+        "retained": 4236,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 8244173,
+    "label": 0,
+    "noise": 0.014227620639459263,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008244173/kplr008244173-2012179063303_llc.fits",
+        "sha256": "6d0658f224f629e8835df6c2d9bd69e839d9c1a7addd7096af7d4e0853a925f1",
+        "samples": 3966,
+        "noise_ppm": 17550.63118685878,
+        "retained": 3966,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008244173/kplr008244173-2012277125453_llc.fits",
+        "sha256": "1be1010919ab2a9d91c8e4ab505fcd5aa575165392ba966d1fc48e38804712c2",
+        "samples": 2006,
+        "noise_ppm": 7504.172655732302,
+        "retained": 2006,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008244173/kplr008244173-2013011073258_llc.fits",
+        "sha256": "977a01dacf0f3e9f5637e82c63a546a0c36369ab7051da6ee91e3763d20afa71",
+        "samples": 3979,
+        "noise_ppm": 15598.200687071629,
+        "retained": 3979,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 5513012,
+    "label": 1,
+    "noise": 0.00035642810597151444,
+    "quarters": [
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005513012/kplr005513012-2012277125453_llc.fits",
+        "sha256": "7ba48854c9f4841a493d6b65c55af4f72111c3abf24accf915a61a9264c1d202",
+        "samples": 4124,
+        "noise_ppm": 467.8249412197117,
+        "retained": 4124,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005513012/kplr005513012-2013011073258_llc.fits",
+        "sha256": "336239540a83885bcddb8e09c10e946fe8a3ff954a7922cf65f1745af8d9f5f5",
+        "samples": 4061,
+        "noise_ppm": 288.48718087821584,
+        "retained": 4061,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 7838675,
+    "label": 1,
+    "noise": 0.0005197316017344399,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007838675/kplr007838675-2012179063303_llc.fits",
+        "sha256": "086aefab197e070a91c18f2ff0eb3f8c9984a7437574f4273c7c2f4bdd565c39",
+        "samples": 3953,
+        "noise_ppm": 606.178261919857,
+        "retained": 3952,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007838675/kplr007838675-2012277125453_llc.fits",
+        "sha256": "c42ced640a0748413b27742c23205ecdaa480814b3f55ea6403476fc54a61a08",
+        "samples": 4002,
+        "noise_ppm": 516.6470740958526,
+        "retained": 3988,
+        "removed_positive": 14
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007838675/kplr007838675-2013011073258_llc.fits",
+        "sha256": "75a2a674ede1dd148e07293d7eab95da2cd8fe69f5464af7800fe35d19b6c950",
+        "samples": 4228,
+        "noise_ppm": 456.89171619315846,
+        "retained": 4225,
+        "removed_positive": 3
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 11724091,
+    "label": 0,
+    "noise": 0.010083018547922078,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011724091/kplr011724091-2012179063303_llc.fits",
+        "sha256": "da64d2906ef718ee0f11085e2bf6ba084a253c6214405131869a81043b575ee9",
+        "samples": 3939,
+        "noise_ppm": 13210.33038388965,
+        "retained": 3939,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011724091/kplr011724091-2012277125453_llc.fits",
+        "sha256": "9ec8644a4919c1c3b2a96bd9785384f0ba5b7de573c8b95925d99496ac733af2",
+        "samples": 4037,
+        "noise_ppm": 13518.771843242592,
+        "retained": 4037,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011724091/kplr011724091-2013011073258_llc.fits",
+        "sha256": "92d0f375b0171ee78c989a8c5afdbe52813aed56c2d76effe1a6f9e78da34bcc",
+        "samples": 4214,
+        "noise_ppm": 13936.820113709884,
+        "retained": 4214,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 4678875,
+    "label": 0,
+    "noise": 0.014519758985956484,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004678875/kplr004678875-2012179063303_llc.fits",
+        "sha256": "67f49e940a1e080bfcbed387bf7c5e76c208ff4c87b771eb82cba0966f7b78c9",
+        "samples": 3974,
+        "noise_ppm": 22797.24005845006,
+        "retained": 3974,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004678875/kplr004678875-2012277125453_llc.fits",
+        "sha256": "b3fa87431ec518bb7cb05fc7165ffcb3cd545d2fa8c59b24a8fc3dc965d46312",
+        "samples": 4113,
+        "noise_ppm": 24972.722599389177,
+        "retained": 4113,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0046/004678875/kplr004678875-2013011073258_llc.fits",
+        "sha256": "98c6460de56f18c7fe984e8635b020546059ae74f8c5bd0193c9f79898db0a10",
+        "samples": 4231,
+        "noise_ppm": 22523.790250282942,
+        "retained": 4231,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 6774537,
+    "label": 1,
+    "noise": 0.0003860757724123037,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0067/006774537/kplr006774537-2012179063303_llc.fits",
+        "sha256": "f292610ca9ccc623d2c4237b9a97615658926df57767a55fcb92591f6e6d4c75",
+        "samples": 3936,
+        "noise_ppm": 368.22698434303715,
+        "retained": 3936,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0067/006774537/kplr006774537-2012277125453_llc.fits",
+        "sha256": "ca12cb463d72a3b94ebd9569dcbc54d832627b953be08bf08152e81d15e898d1",
+        "samples": 4073,
+        "noise_ppm": 361.1856062380193,
+        "retained": 4073,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0067/006774537/kplr006774537-2013011073258_llc.fits",
+        "sha256": "62bf9536692042caf88a3b130b20f38f8c1f0165e0363b3a1fa2f3c2b6266711",
+        "samples": 4138,
+        "noise_ppm": 445.49494776554604,
+        "retained": 4138,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 10271806,
+    "label": 1,
+    "noise": 0.000678597048338106,
+    "quarters": [
+      13,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0102/010271806/kplr010271806-2012179063303_llc.fits",
+        "sha256": "bf5201fbee2336106093725638b7af28fedadeee738023a8488fae35a35623c4",
+        "samples": 3295,
+        "noise_ppm": 749.359314915167,
+        "retained": 3295,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0102/010271806/kplr010271806-2013011073258_llc.fits",
+        "sha256": "dabff5846fd4018a37996399c7d2ddfb0b7f6844c43de0440868b2d39abad029",
+        "samples": 2210,
+        "noise_ppm": 586.0313928172181,
+        "retained": 2210,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 2696703,
+    "label": 0,
+    "noise": 0.012698260059976832,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002696703/kplr002696703-2012179063303_llc.fits",
+        "sha256": "cf828b2d74e161fd413ae40931d7e43c86a9548595c01103048c48efe91e4872",
+        "samples": 3543,
+        "noise_ppm": 12983.297155171816,
+        "retained": 3543,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002696703/kplr002696703-2012277125453_llc.fits",
+        "sha256": "85de1e6d718dee5baa4aad1dc6c2147fd02aff2727f49c1df0432f00491adfc0",
+        "samples": 3773,
+        "noise_ppm": 11513.953106085515,
+        "retained": 3773,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002696703/kplr002696703-2013011073258_llc.fits",
+        "sha256": "938e8d3cb8617d85359cc06f3976ec6f4a9902efc9cf79ffeee15261c5c4a3c2",
+        "samples": 3936,
+        "noise_ppm": 13496.468831293292,
+        "retained": 3936,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 1161345,
+    "label": 1,
+    "noise": 0.0003986325512194237,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0011/001161345/kplr001161345-2012179063303_llc.fits",
+        "sha256": "2f6c83050bd9ed30a46f72ab6e40b2c48684c258daf6dd820d63048dc7bd94cb",
+        "samples": 3376,
+        "noise_ppm": 438.29269974493496,
+        "retained": 3367,
+        "removed_positive": 9
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0011/001161345/kplr001161345-2012277125453_llc.fits",
+        "sha256": "90751f2223d19365d4caa64284acf3c0d9ab14937d709a4153ad2a93e426874f",
+        "samples": 3898,
+        "noise_ppm": 387.10349774755537,
+        "retained": 3893,
+        "removed_positive": 5
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0011/001161345/kplr001161345-2013011073258_llc.fits",
+        "sha256": "ce88a1e594be990a46089d09fe7c27ccc62461d3ec5384ccb7b0fb850dd0ec15",
+        "samples": 3889,
+        "noise_ppm": 382.4929354088711,
+        "retained": 3877,
+        "removed_positive": 12
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 11337566,
+    "label": 1,
+    "noise": 7.234143612422456e-05,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0113/011337566/kplr011337566-2012179063303_llc.fits",
+        "sha256": "d64f6d7c794df4e8c24aa0f028ff2cb707398a05a851f6ba4fb72ba540373648",
+        "samples": 3835,
+        "noise_ppm": 71.63437048139696,
+        "retained": 3835,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0113/011337566/kplr011337566-2012277125453_llc.fits",
+        "sha256": "aabb6bc709b4c6461d910973739601d73c69195b531a6387f4f71367ce85338a",
+        "samples": 2479,
+        "noise_ppm": 81.57449727111239,
+        "retained": 2479,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0113/011337566/kplr011337566-2013011073258_llc.fits",
+        "sha256": "40ff0225fe46fda983c26afa7ee87f8b65d3c1c16f7bd3d4e28b0e7a40653010",
+        "samples": 3892,
+        "noise_ppm": 70.04115524637874,
+        "retained": 3892,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 9579192,
+    "label": 0,
+    "noise": 0.0001329549733675931,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0095/009579192/kplr009579192-2012179063303_llc.fits",
+        "sha256": "ff0e8f9036f265aefd636e6b32503ec44d3e18f16772e94eb27cdcef36e7c7bb",
+        "samples": 3718,
+        "noise_ppm": 227.5535502922299,
+        "retained": 3717,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0095/009579192/kplr009579192-2012277125453_llc.fits",
+        "sha256": "3411eed0a6620e28beadad63e44e764f7990334bc3c07c77d839db2bb8bbb23c",
+        "samples": 3951,
+        "noise_ppm": 116.072883324949,
+        "retained": 3951,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0095/009579192/kplr009579192-2013011073258_llc.fits",
+        "sha256": "6ed02a36ca93fe987b2f56667d0d043adc8a10cc115943bb5e43386988df8b96",
+        "samples": 4123,
+        "noise_ppm": 111.16447236185633,
+        "retained": 4123,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 8263746,
+    "label": 0,
+    "noise": 0.0018990081705478907,
+    "quarters": [
+      13,
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008263746/kplr008263746-2012179063303_llc.fits",
+        "sha256": "bc9d838520beda4640cd16c63632b9db05da5f3946c813f1022af071bd8d2e28",
+        "samples": 3983,
+        "noise_ppm": 2251.2766922166193,
+        "retained": 3983,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008263746/kplr008263746-2012277125453_llc.fits",
+        "sha256": "4ebfc6b82a512f0c2441950a09c39b46d56126ab9d97bff2afdd28d3bacb5ee7",
+        "samples": 4151,
+        "noise_ppm": 1502.1141051312452,
+        "retained": 4151,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008263746/kplr008263746-2013011073258_llc.fits",
+        "sha256": "f4be42e1f12ced7746cc41cf13194d193f507828ddf6731beb0babf86773baf3",
+        "samples": 4277,
+        "noise_ppm": 2210.4286000293714,
+        "retained": 4277,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 5599774,
+    "label": 1,
+    "noise": 0.0007209888682425231,
+    "quarters": [
+      14,
+      15
+    ],
+    "sources": [
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005599774/kplr005599774-2012277125453_llc.fits",
+        "sha256": "26f8656936195b17dd2dde2439f7de84a84fbd0284e33f223c4db3d708b25b48",
+        "samples": 4015,
+        "noise_ppm": 761.3615129210323,
+        "retained": 4015,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005599774/kplr005599774-2013011073258_llc.fits",
+        "sha256": "2f092cd7296fe27c28c9f8911ad6baafffabd2b53ffb4262d5781d99851ced61",
+        "samples": 3977,
+        "noise_ppm": 689.0682646412206,
+        "retained": 3977,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  },
+  {
+    "kepid": 9964801,
+    "label": 1,
+    "noise": 0.0001527661695227635,
+    "quarters": [
+      13,
+      14
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009964801/kplr009964801-2012179063303_llc.fits",
+        "sha256": "27552273cca7ede4c7b69e20108933da397917621ae010d5ff48539b0a2b51b7",
+        "samples": 3930,
+        "noise_ppm": 153.53243197391012,
+        "retained": 3930,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009964801/kplr009964801-2012277125453_llc.fits",
+        "sha256": "f04f1371f7f0d3a98c377c6f3ad93d4114809b383284769eb5825f964beddccc",
+        "samples": 4023,
+        "noise_ppm": 155.68546353478396,
+        "retained": 4023,
+        "removed_positive": 0
+      }
+    ],
+    "coverage": [
+      1.0,
+      1.0
+    ],
+    "split": "test"
+  }
+]

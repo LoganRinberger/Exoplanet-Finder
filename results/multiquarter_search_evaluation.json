@@ -1,0 +1,3202 @@
+{
+  "diagnostic": [
+    {
+      "kepid": 5773121,
+      "label": "CONFIRMED",
+      "reference_period": 0.524175803,
+      "reference_koi": "K04002.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16140566016111,
+        "quarters": [
+          14
+        ],
+        "samples": 4020,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 13.595190380761524,
+            "epoch_bkjd": 1282.9398468629147,
+            "center_error_hours": 5.9696033979550975,
+            "match": false,
+            "score": 0.6578130870088887,
+            "strength": 16.222874361378654,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 13.615033752964788,
+            "epoch_bkjd": 1283.248180196248,
+            "center_error_hours": 0.7893841259565533,
+            "match": false,
+            "score": 0.5765276818639022,
+            "strength": 12.923930627524694,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 9.307059116986778,
+            "epoch_bkjd": 1275.7773468629146,
+            "center_error_hours": 2.3875460660481775,
+            "match": false,
+            "score": 0.7331320446484527,
+            "strength": 10.719143361989124,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 196.9755554916337,
+        "quarters": [
+          14,
+          15
+        ],
+        "samples": 8269,
+        "hit": true,
+        "rank": 3,
+        "matched_score": 0.8270937111401611,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 13.609211946743432,
+            "epoch_bkjd": 1282.9273468629146,
+            "center_error_hours": 5.669603397954006,
+            "match": false,
+            "score": 0.9070168947091778,
+            "strength": 13.6604915231649,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 7,
+                "depth_ppm": 286.9360167043755,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 7,
+                "depth_ppm": 151.9890009591407,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              86.10684370952137,
+              322.8063434576045
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 13.573799910273666,
+            "epoch_bkjd": 1283.2690135295813,
+            "center_error_hours": 1.2893841259547343,
+            "match": false,
+            "score": 0.8911940016019768,
+            "strength": 12.021307517101633,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 7,
+                "depth_ppm": 338.61974644811,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 7,
+                "depth_ppm": 94.58249093985404,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              211.3819477773671,
+              252.09414401056173
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 0.52415092945046,
+            "epoch_bkjd": 1274.3065135295813,
+            "center_error_hours": 0.05311174995254975,
+            "match": true,
+            "score": 0.8270937111401611,
+            "strength": 9.839179500683208,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 166,
+                "depth_ppm": 88.52514959262203,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 174,
+                "depth_ppm": 132.22279989572039,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              139.83070147438605,
+              103.78361966489891
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 11754553,
+      "label": "CONFIRMED",
+      "reference_period": 7.8774163,
+      "reference_koi": "K00775.02",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16193235567334,
+        "quarters": [
+          14
+        ],
+        "samples": 4037,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 6.217630394934178,
+            "epoch_bkjd": 1280.0723552039358,
+            "center_error_hours": 20.596156894456186,
+            "match": false,
+            "score": 0.7089379708058217,
+            "strength": 12.099528371070477,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 11.82256020278834,
+            "epoch_bkjd": 1276.6306885372692,
+            "center_error_hours": 62.00384310554236,
+            "match": false,
+            "score": 0.27893794843050895,
+            "strength": 12.049907694985095,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 6.0276577355229035,
+            "epoch_bkjd": 1276.2890218706025,
+            "center_error_hours": 70.20384310554309,
+            "match": false,
+            "score": 0.48780052867370227,
+            "strength": 10.805179417305386,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37925491668284,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12272,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.7001751974548124,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.877457140824697,
+            "epoch_bkjd": 1184.6869322149703,
+            "center_error_hours": 0.04189955928691802,
+            "match": true,
+            "score": 0.7001751974548124,
+            "strength": 20.917865950223,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 12,
+                "depth_ppm": 913.8685525332257,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 705.6473785657657,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 11,
+                "depth_ppm": 1445.490324685994,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              1098.8449133439437,
+              912.8824347192088
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 8.19335585863319,
+            "epoch_bkjd": 1188.5744322149703,
+            "center_error_hours": 93.34189955928801,
+            "match": false,
+            "score": 0.9060788724177028,
+            "strength": 12.281820498029356,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 11,
+                "depth_ppm": 381.54330895301405,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 458.2612849867718,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 11,
+                "depth_ppm": 353.52040081537695,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              841.1619664770998,
+              84.62903437833624
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 6.115061432975933,
+            "epoch_bkjd": 1183.6285988816371,
+            "center_error_hours": 25.35810044070908,
+            "match": false,
+            "score": 0.8845873333666483,
+            "strength": 11.381719987450369,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 15,
+                "depth_ppm": 0.0,
+                "positive_depth": false
+              },
+              {
+                "quarter": 14,
+                "events": 13,
+                "depth_ppm": 373.51295000831453,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 15,
+                "depth_ppm": 196.85559615167935,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              174.14450704689165,
+              223.8966550084376
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 7097965,
+      "label": "CONFIRMED",
+      "reference_period": 7.72085047,
+      "reference_koi": "K02083.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16139059182751,
+        "quarters": [
+          14
+        ],
+        "samples": 4033,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.7241907767973335,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.720256569418581,
+            "epoch_bkjd": 1279.2543242485262,
+            "center_error_hours": 0.13091252462881897,
+            "match": true,
+            "score": 0.7241907767973335,
+            "strength": 8.167349481113167,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 15.575871425589648,
+            "epoch_bkjd": 1287.764740915193,
+            "center_error_hours": 19.08050124463609,
+            "match": false,
+            "score": 0.17941150171059514,
+            "strength": 7.402258347151079,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 5.066811515480717,
+            "epoch_bkjd": 1276.189740915193,
+            "center_error_hours": 73.41908747537045,
+            "match": false,
+            "score": null,
+            "strength": 6.853731121017038,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 196.97577705420554,
+        "quarters": [
+          14,
+          15
+        ],
+        "samples": 8149,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.680721632610272,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.721124891542898,
+            "epoch_bkjd": 1279.2501575818596,
+            "center_error_hours": 0.030912524630274163,
+            "match": true,
+            "score": 0.680721632610272,
+            "strength": 11.283043976039002,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 214.0020469536541,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 11,
+                "depth_ppm": 226.98044528729477,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              213.63799445817122,
+              218.94911716591193
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 3.3807097523911684,
+            "epoch_bkjd": 1276.2897409151929,
+            "center_error_hours": 71.01908747537263,
+            "match": false,
+            "score": 0.7655286814008095,
+            "strength": 8.714934962539575,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 27,
+                "depth_ppm": 60.539687786353994,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 26,
+                "depth_ppm": 83.07861020745433,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              82.6244196338588,
+              49.345266424638545
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.6865858009275776,
+            "epoch_bkjd": 1274.5397409151929,
+            "center_error_hours": 72.28132380462736,
+            "match": false,
+            "score": 0.8883440100841936,
+            "strength": 7.566466563609162,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 53,
+                "depth_ppm": 47.509461108929955,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 54,
+                "depth_ppm": 14.380227768673315,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              24.73772743760705,
+              34.41628453448864
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 3337351,
+      "label": "FALSE POSITIVE",
+      "reference_period": 7.047103499,
+      "reference_koi": "K00965.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16181357455935,
+        "quarters": [
+          14
+        ],
+        "samples": 4110,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.012990361873704,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.04731324959864,
+            "epoch_bkjd": 1274.3773718174702,
+            "center_error_hours": 0.09945663671707194,
+            "match": true,
+            "score": 0.012990361873704,
+            "strength": 226.88422763797107,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 7.049976381672177,
+            "epoch_bkjd": 1274.344038484137,
+            "center_error_hours": 0.8994566367163443,
+            "match": true,
+            "score": 0.009675110250505402,
+            "strength": 22.9940900374608,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.1798171351168303,
+            "epoch_bkjd": 1275.298957091305,
+            "center_error_hours": 22.01858993531831,
+            "match": false,
+            "score": 0.7399842874210748,
+            "strength": 11.620402078345554,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37904218491167,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 11860,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.3912323458279009,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.047283680872276,
+            "epoch_bkjd": 1182.7598188127902,
+            "center_error_hours": 0.2244370610360633,
+            "match": true,
+            "score": 0.3912323458279009,
+            "strength": 418.1040420177982,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 13,
+                "depth_ppm": 51024.10759579929,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 13,
+                "depth_ppm": 36168.66943638919,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 12,
+                "depth_ppm": 39896.950564139275,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              40508.626997559084,
+              39838.71940780681
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 7.047204744877929,
+            "epoch_bkjd": 1189.8092742872425,
+            "center_error_hours": 0.16798965018049472,
+            "match": true,
+            "score": 0.003856031126377151,
+            "strength": 43.609238794060055,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 13,
+                "depth_ppm": 7115.00931935094,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 13,
+                "depth_ppm": 5631.3681415722795,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 12,
+                "depth_ppm": 5422.644676750799,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              5855.273734918232,
+              6076.358374317636
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.4095309262592983,
+            "epoch_bkjd": 1183.9364461860619,
+            "center_error_hours": 28.014619897484387,
+            "match": false,
+            "score": 0.8948671909940584,
+            "strength": 20.666048508373706,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 63,
+                "depth_ppm": 620.1610328657737,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 63,
+                "depth_ppm": 346.7002344818004,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 65,
+                "depth_ppm": 488.11336188037126,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              423.8952704455068,
+              312.9427424226061
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 9049673,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.327471395,
+      "reference_koi": "K03799.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16304189159564,
+        "quarters": [
+          14
+        ],
+        "samples": 4091,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.027075002837804837,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.327356812522234,
+            "epoch_bkjd": 1274.543008800045,
+            "center_error_hours": 0.15368892107798526,
+            "match": true,
+            "score": 0.027075002837804837,
+            "strength": 154.53051721170561,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.3276401935667521,
+            "epoch_bkjd": 1275.1846754667117,
+            "center_error_hours": 15.553688921077622,
+            "match": false,
+            "score": 0.03412290157874235,
+            "strength": 9.83250494183296,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.3301960784313727,
+            "epoch_bkjd": 1274.4846754667117,
+            "center_error_hours": 1.24631107892347,
+            "match": false,
+            "score": null,
+            "strength": 6.931560376312106,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3802316058427,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12173,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.09935852063306418,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.3274728084966956,
+            "epoch_bkjd": 1182.940122897954,
+            "center_error_hours": 0.022942609105231604,
+            "match": true,
+            "score": 0.09935852063306418,
+            "strength": 166.6776298967413,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 65,
+                "depth_ppm": 3296.3771934998445,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 65,
+                "depth_ppm": 6628.72678637394,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 69,
+                "depth_ppm": 3139.129966039933,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              3580.6728181935755,
+              3739.6150601839427
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.3275046352535003,
+            "epoch_bkjd": 1183.602622897954,
+            "center_error_hours": 15.877057390892585,
+            "match": false,
+            "score": 0.0006332179301702189,
+            "strength": 10.924777969292867,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 65,
+                "depth_ppm": -23.880149742527834,
+                "positive_depth": false
+              },
+              {
+                "quarter": 14,
+                "events": 67,
+                "depth_ppm": 207.6557201730056,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 68,
+                "depth_ppm": 63.65292302479286,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              94.96303934763972,
+              98.90877571461232
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.326868389941528,
+            "epoch_bkjd": 1183.1401228979541,
+            "center_error_hours": 4.77705739089586,
+            "match": false,
+            "score": 0.04173609158778648,
+            "strength": 8.694192100862681,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 65,
+                "depth_ppm": 104.85380603886263,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 66,
+                "depth_ppm": 385.9243004203372,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 69,
+                "depth_ppm": 979.4555722739684,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              305.7257319000195,
+              302.6620028002136
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 10232123,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.343767797,
+      "reference_koi": "K01075.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16306802299368,
+        "quarters": [
+          14
+        ],
+        "samples": 3989,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.21904038012548907,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.3438017719513073,
+            "epoch_bkjd": 1275.4782858995254,
+            "center_error_hours": 0.0048852113869699565,
+            "match": true,
+            "score": 0.21904038012548907,
+            "strength": 62.18229222527545,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.3435158501440922,
+            "epoch_bkjd": 1274.287904503965,
+            "center_error_hours": 3.6763884231608515,
+            "match": false,
+            "score": 0.08885762790209033,
+            "strength": 31.22420129104879,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.343022136669875,
+            "epoch_bkjd": 1274.5085157041806,
+            "center_error_hours": 8.971057228336967,
+            "match": false,
+            "score": 0.8111179086808191,
+            "strength": 20.262344798667744,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 188.56568861566484,
+        "quarters": [
+          13,
+          14
+        ],
+        "samples": 7812,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.23582092940420052,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.3437585055053816,
+            "epoch_bkjd": 1184.1006653066725,
+            "center_error_hours": 0.03873473585820619,
+            "match": true,
+            "score": 0.23582092940420052,
+            "strength": 112.59284914586398,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 65,
+                "depth_ppm": 4774.629260174912,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 67,
+                "depth_ppm": 5098.648544382023,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              4870.3122114061025,
+              4849.875668539838
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.343612334801762,
+            "epoch_bkjd": 1182.9057172314265,
+            "center_error_hours": 3.5329385862383944,
+            "match": false,
+            "score": 0.05241602264532113,
+            "strength": 38.98284655421732,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 64,
+                "depth_ppm": 785.5082492489452,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 66,
+                "depth_ppm": 1428.4993455413453,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              981.1598684800748,
+              1004.4465986635554
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.3434081928427206,
+            "epoch_bkjd": 1183.1263243093465,
+            "center_error_hours": 8.827508456318917,
+            "match": false,
+            "score": 0.7488443036769228,
+            "strength": 30.03679845164982,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 64,
+                "depth_ppm": 501.11213941761434,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 66,
+                "depth_ppm": 799.5110849673415,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              448.1957892527033,
+              432.9594125335179
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "fresh": [
+    {
+      "kepid": 4679687,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.027904857,
+      "reference_koi": "K04049.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.1626799883743,
+        "quarters": [
+          14
+        ],
+        "samples": 4014,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.1381202186824375,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.027935423439308,
+            "epoch_bkjd": 1274.4435699257378,
+            "center_error_hours": 0.07301283029271755,
+            "match": true,
+            "score": 0.1381202186824375,
+            "strength": 45.8445957497817,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.0280487132859426,
+            "epoch_bkjd": 1274.3269032590713,
+            "center_error_hours": 2.873012830290171,
+            "match": false,
+            "score": 0.4654840105695782,
+            "strength": 15.50329153088739,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.0279920652413488,
+            "epoch_bkjd": 1274.9602365924045,
+            "center_error_hours": 12.326987169706918,
+            "match": false,
+            "score": 0.31544992538398114,
+            "strength": 14.604654561684315,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3593825153075,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12227,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.0759237336169793,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.0279044725132591,
+            "epoch_bkjd": 1182.9625208623397,
+            "center_error_hours": 0.013415799847867227,
+            "match": true,
+            "score": 0.0759237336169793,
+            "strength": 73.26212430278649,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 85,
+                "depth_ppm": 2270.377133419821,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 85,
+                "depth_ppm": 2017.8083460407058,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 87,
+                "depth_ppm": 2014.3572201190007,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              1995.23146628644,
+              2036.8030593070907
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.0277899817456144,
+            "epoch_bkjd": 1182.8604375290063,
+            "center_error_hours": 2.463415799850414,
+            "match": false,
+            "score": 0.23975798328591824,
+            "strength": 32.338857808361404,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 85,
+                "depth_ppm": 1083.733458485059,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 85,
+                "depth_ppm": 414.9109839166054,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 87,
+                "depth_ppm": 602.3218286387299,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              467.9158190001309,
+              503.7254926728574
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.0279095695261693,
+            "epoch_bkjd": 1183.47648162075,
+            "center_error_hours": 12.321642402000503,
+            "match": false,
+            "score": 0.006429107697697689,
+            "strength": 18.99850648604135,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 82,
+                "depth_ppm": 655.8119724934253,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 86,
+                "depth_ppm": 574.1309510605141,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 89,
+                "depth_ppm": 78.97595960726366,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              438.53401581939175,
+              378.97731529379365
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 8244173,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.092066399,
+      "reference_koi": "K03545.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 71.10894327975257,
+        "quarters": [
+          14
+        ],
+        "samples": 2006,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.0001838012476408064,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.0921501706484642,
+            "epoch_bkjd": 1300.6119467119163,
+            "center_error_hours": 0.04664203400761213,
+            "match": true,
+            "score": 0.0001838012476408064,
+            "strength": 470.38743931820227,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.0921501706484642,
+            "epoch_bkjd": 1300.609863378583,
+            "center_error_hours": 0.09664203400688454,
+            "match": true,
+            "score": 0.0010249184316932635,
+            "strength": 39.6601699066698,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 2.186515774302034,
+            "epoch_bkjd": 1301.847363378583,
+            "center_error_hours": 3.3937643899920262,
+            "match": false,
+            "score": 0.0002600402815117972,
+            "strength": 16.060453322144106,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3798032985069,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 9951,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.06821165604528157,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.0920685846526061,
+            "epoch_bkjd": 1183.7632267856038,
+            "center_error_hours": 0.010592366492891081,
+            "match": true,
+            "score": 0.06821165604528157,
+            "strength": 614.0249533989779,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 78,
+                "depth_ppm": 343299.1086817626,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 53,
+                "depth_ppm": 356362.8221236183,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 83,
+                "depth_ppm": 339251.8448864595,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              343965.24840597936,
+              335976.0967247426
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.0920901243252839,
+            "epoch_bkjd": 1183.7611434522705,
+            "center_error_hours": 0.03940763350638132,
+            "match": true,
+            "score": 0.0016789197168241242,
+            "strength": 49.52528374357469,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 78,
+                "depth_ppm": 191378.34256312097,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 55,
+                "depth_ppm": 217243.38191074267,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 84,
+                "depth_ppm": 195410.08021691474,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              190049.47429683132,
+              198273.46789132926
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 2.186336711859945,
+            "epoch_bkjd": 1183.848244142284,
+            "center_error_hours": 2.0510089268196667,
+            "match": false,
+            "score": 0.28685323072307184,
+            "strength": 26.71999281083488,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 38,
+                "depth_ppm": 14131.512875280694,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 27,
+                "depth_ppm": 4193.235893598712,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 41,
+                "depth_ppm": 18039.08168997892,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              8296.440738277233,
+              8910.355104860157
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 5513012,
+      "label": "CONFIRMED",
+      "reference_period": 0.679336747,
+      "reference_koi": "K02668.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16124297487113,
+        "quarters": [
+          14
+        ],
+        "samples": 4124,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 15.23871758219318,
+            "epoch_bkjd": 1275.8274269340716,
+            "center_error_hours": 7.84417152171697,
+            "match": false,
+            "score": 0.7729515983272467,
+            "strength": 11.09275539629225,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 4.466630753576346,
+            "epoch_bkjd": 1277.623260267405,
+            "center_error_hours": 2.0319257377173328,
+            "match": false,
+            "score": 0.7571805418769951,
+            "strength": 7.812702059234627,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 15.111291303466452,
+            "epoch_bkjd": 1276.3274269340716,
+            "center_error_hours": 3.54008959371697,
+            "match": false,
+            "score": 0.7580695041570997,
+            "strength": 7.424290905092251,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 196.9754154989496,
+        "quarters": [
+          14,
+          15
+        ],
+        "samples": 8185,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.6881921373205889,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 0.679343791162735,
+            "epoch_bkjd": 1274.8232602676376,
+            "center_error_hours": 0.04825345530090441,
+            "match": true,
+            "score": 0.6881921373205889,
+            "strength": 14.76690025428523,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 129,
+                "depth_ppm": 213.86965330111306,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 133,
+                "depth_ppm": 253.98392534881077,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              226.65246602060483,
+              213.0261843895642
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 8.546533310730632,
+            "epoch_bkjd": 1280.6228610777916,
+            "center_error_hours": 7.498064453001635,
+            "match": false,
+            "score": 0.8528999153839604,
+            "strength": 9.205169387809487,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 175.88905965981726,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 11,
+                "depth_ppm": 189.4333253823488,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              139.85964440899056,
+              229.90850607712554
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 15.162706766917294,
+            "epoch_bkjd": 1276.243694411125,
+            "center_error_hours": 1.5305090429998236,
+            "match": false,
+            "score": 0.8712404308575757,
+            "strength": 7.7947874236420605,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 5,
+                "depth_ppm": 751.8602326800905,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 6,
+                "depth_ppm": 195.15843715728343,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              399.5661884730328,
+              361.3622623159229
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 7838675,
+      "label": "CONFIRMED",
+      "reference_period": 1.005205893,
+      "reference_koi": "K04169.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16270672524843,
+        "quarters": [
+          14
+        ],
+        "samples": 4002,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 6.15049864007253,
+            "epoch_bkjd": 1275.4474752258043,
+            "center_error_hours": 1.751157235300572,
+            "match": false,
+            "score": 0.37873393169480607,
+            "strength": 52.04784931960445,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 6.15100560501154,
+            "epoch_bkjd": 1275.7683085591377,
+            "center_error_hours": 9.451157235303118,
+            "match": false,
+            "score": 0.2869277819930161,
+            "strength": 43.35665099850916,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 6.147458604497899,
+            "epoch_bkjd": 1275.1683085591378,
+            "center_error_hours": 4.948842764694699,
+            "match": false,
+            "score": 0.5548391476821595,
+            "strength": 31.35708746351309,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37991697108373,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12165,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 6.191302403160729,
+            "epoch_bkjd": 1188.565200325319,
+            "center_error_hours": 8.678477224346466,
+            "match": false,
+            "score": 0.370112460289857,
+            "strength": 55.468316959953526,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 13,
+                "depth_ppm": 540.8788239839035,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 15,
+                "depth_ppm": 1761.0512371699638,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 15,
+                "depth_ppm": 868.188573797779,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              1103.3835028378958,
+              1097.0759565271937
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 6.192860471618977,
+            "epoch_bkjd": 1188.8402003253188,
+            "center_error_hours": 2.078477224349739,
+            "match": false,
+            "score": 0.10993263953514627,
+            "strength": 45.24276555276058,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 15,
+                "depth_ppm": 594.6087978626613,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 15,
+                "depth_ppm": 482.8883202437906,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 15,
+                "depth_ppm": 1198.805996158625,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              759.6699237990001,
+              723.9921523900516
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 6.191417173110622,
+            "epoch_bkjd": 1188.2386035636068,
+            "center_error_hours": 7.608141926561859,
+            "match": false,
+            "score": 0.8410356784408459,
+            "strength": 42.372105971759204,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 14,
+                "depth_ppm": 85.05380475326562,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 13,
+                "depth_ppm": 1783.727081200115,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 13,
+                "depth_ppm": 131.1630796931862,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              464.9846366470145,
+              836.0423046094855
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 11724091,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.559090282,
+      "reference_koi": "K07475.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16286344506807,
+        "quarters": [
+          14
+        ],
+        "samples": 4037,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.0019135105142086722,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.5590840715360186,
+            "epoch_bkjd": 1274.5844618755625,
+            "center_error_hours": 0.01706953050310922,
+            "match": true,
+            "score": 0.0019135105142086722,
+            "strength": 231.16160059456513,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.5590722599011972,
+            "epoch_bkjd": 1275.3677952088958,
+            "center_error_hours": 18.63523629850384,
+            "match": false,
+            "score": 0.0013056952777001632,
+            "strength": 60.95021003675907,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.5589417280643,
+            "epoch_bkjd": 1274.4386285422293,
+            "center_error_hours": 3.5170695305012902,
+            "match": false,
+            "score": 0.10390261457541256,
+            "strength": 13.574879384441886,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3801110945642,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12190,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 8.012996529355846e-06,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.5590700468355498,
+            "epoch_bkjd": 1184.1613413792725,
+            "center_error_hours": 0.08171110253609548,
+            "match": true,
+            "score": 8.012996529355846e-06,
+            "strength": 397.9962079842263,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 55,
+                "depth_ppm": 204493.5798598156,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 57,
+                "depth_ppm": 203744.35279744864,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 59,
+                "depth_ppm": 203989.15562509495,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              202889.01700093492,
+              201448.32672755898
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.5590700468355498,
+            "epoch_bkjd": 1183.3821747126058,
+            "center_error_hours": 18.61828889746463,
+            "match": false,
+            "score": 1.8886735817879737e-11,
+            "strength": 105.97556766858635,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 55,
+                "depth_ppm": 49872.692689192474,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 57,
+                "depth_ppm": 48494.548085210365,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 58,
+                "depth_ppm": 49190.142537820284,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              47516.9056577277,
+              47012.734489457755
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.5590700468355498,
+            "epoch_bkjd": 1184.0196747126058,
+            "center_error_hours": 3.3182888974635407,
+            "match": false,
+            "score": 0.01427531676891604,
+            "strength": 25.4655732887919,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 55,
+                "depth_ppm": 10718.749594618605,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 56,
+                "depth_ppm": 10677.756847887187,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 59,
+                "depth_ppm": 11998.762625425152,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              9544.239392233367,
+              8899.512910054642
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 4678875,
+      "label": "FALSE POSITIVE",
+      "reference_period": 1.87887673,
+      "reference_koi": "K03664.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16266421107139,
+        "quarters": [
+          14
+        ],
+        "samples": 4113,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.04273218328057752,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.8787512588116817,
+            "epoch_bkjd": 1275.4352392268834,
+            "center_error_hours": 0.09573808519737526,
+            "match": true,
+            "score": 0.04273218328057752,
+            "strength": 422.610101060829,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.8787674919268027,
+            "epoch_bkjd": 1274.4977392268834,
+            "center_error_hours": 22.404261914802625,
+            "match": false,
+            "score": 0.036800764429932034,
+            "strength": 45.260982259826584,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.878577915307255,
+            "epoch_bkjd": 1275.6477392268832,
+            "center_error_hours": 5.195738085194101,
+            "match": false,
+            "score": 0.035175818488269554,
+            "strength": 17.833356600360524,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37980305822566,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12318,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 4.878134211749302e-07,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.8788797393901004,
+            "epoch_bkjd": 1183.3650166582627,
+            "center_error_hours": 0.030569081699262313,
+            "match": true,
+            "score": 4.878134211749302e-07,
+            "strength": 786.5594694760357,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 45,
+                "depth_ppm": 633326.5817641076,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 47,
+                "depth_ppm": 611207.590018462,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 48,
+                "depth_ppm": 604151.2996888679,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              610350.4884670662,
+              610543.84452675
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.8789434986708897,
+            "epoch_bkjd": 1184.3025166582627,
+            "center_error_hours": 22.469430918300738,
+            "match": false,
+            "score": 1.2771549159708216e-19,
+            "strength": 83.60212930616942,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 46,
+                "depth_ppm": 61417.12362409346,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 47,
+                "depth_ppm": 60459.59904816378,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 48,
+                "depth_ppm": 60922.47571384546,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              57853.614199449454,
+              61417.62247190952
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.8788797393901004,
+            "epoch_bkjd": 1183.573349991596,
+            "center_error_hours": 4.969430918298919,
+            "match": false,
+            "score": 3.467069485802643e-10,
+            "strength": 31.653840603975915,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 44,
+                "depth_ppm": 18109.0502172474,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 46,
+                "depth_ppm": 18987.5493706827,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 50,
+                "depth_ppm": 17035.049346054708,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              16349.284570115418,
+              14290.767780472224
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 6774537,
+      "label": "CONFIRMED",
+      "reference_period": 2.949029106,
+      "reference_koi": "K02146.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16204061260942,
+        "quarters": [
+          14
+        ],
+        "samples": 4073,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.8101192083089712,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 2.9495652173913043,
+            "epoch_bkjd": 1274.4124207062491,
+            "center_error_hours": 0.003919578018114933,
+            "match": true,
+            "score": 0.8101192083089712,
+            "strength": 9.25718415480821,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 9.088296188040433,
+            "epoch_bkjd": 1279.1270040395825,
+            "center_error_hours": 28.407316666016648,
+            "match": false,
+            "score": 0.7073405439352616,
+            "strength": 7.40440873922247,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 3.5160196004523185,
+            "epoch_bkjd": 1275.6895040395825,
+            "center_error_hours": 30.646080421983342,
+            "match": false,
+            "score": null,
+            "strength": 6.351893333478457,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37923772260547,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12147,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.8558706630074936,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 2.9492037000869984,
+            "epoch_bkjd": 1182.9863866606418,
+            "center_error_hours": 0.15108180859506426,
+            "match": true,
+            "score": 0.8558706630074936,
+            "strength": 12.388391487189116,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 29,
+                "depth_ppm": 221.78937940176002,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 30,
+                "depth_ppm": 231.3662586802545,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 31,
+                "depth_ppm": 176.11428860808687,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              177.8752033230191,
+              229.62320142261294
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 5.549929418053943,
+            "epoch_bkjd": 1185.032219993975,
+            "center_error_hours": 21.827780352594694,
+            "match": false,
+            "score": null,
+            "strength": 6.82680279031977,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 16,
+                "depth_ppm": 80.17272739091474,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 15,
+                "depth_ppm": 73.18108894499575,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 17,
+                "depth_ppm": 129.9772913035957,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              118.92651016665035,
+              62.267953194861114
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 10271806,
+      "label": "CONFIRMED",
+      "reference_period": 3.13295351,
+      "reference_koi": "K00733.03",
+      "old": {
+        "status": "missing_local_fits",
+        "baseline_days": null,
+        "quarters": [],
+        "samples": null,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": []
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3795094941743,
+        "quarters": [
+          13,
+          15
+        ],
+        "samples": 5505,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 5.925127967325974,
+            "epoch_bkjd": 1182.8865650349917,
+            "center_error_hours": 19.32366467980117,
+            "match": false,
+            "score": 0.7029345567580155,
+            "strength": 19.35264256619978,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 15,
+                "depth_ppm": 1649.4163384294102,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 10,
+                "depth_ppm": 1411.348283658187,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              1441.5318203903626,
+              1644.6811900178159
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 11.348888053838007,
+            "epoch_bkjd": 1189.8157317016585,
+            "center_error_hours": 35.241896199804074,
+            "match": false,
+            "score": 0.5597858379138272,
+            "strength": 13.944606254830777,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 8,
+                "depth_ppm": 1438.9352856460923,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 5,
+                "depth_ppm": 1042.940309754492,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              1522.665594886119,
+              1110.7457959429466
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 7.822921327148137,
+            "epoch_bkjd": 1185.4990650349916,
+            "center_error_hours": 6.832780439794618,
+            "match": false,
+            "score": 0.7600898417670636,
+            "strength": 8.780129570363888,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 11,
+                "depth_ppm": 665.1728964909287,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 7,
+                "depth_ppm": 474.5458753850351,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              620.0719512467479,
+              481.3880000554827
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 2696703,
+      "label": "FALSE POSITIVE",
+      "reference_period": 6.09406648,
+      "reference_koi": "K03161.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16145903425786,
+        "quarters": [
+          14
+        ],
+        "samples": 3773,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.6960000000000002,
+            "epoch_bkjd": 1275.4483632295392,
+            "center_error_hours": 52.75491526893581,
+            "match": false,
+            "score": 0.5976073242103759,
+            "strength": 19.13416687006691,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 1.6960000000000002,
+            "epoch_bkjd": 1275.2233632295392,
+            "center_error_hours": 47.354915268937994,
+            "match": false,
+            "score": 0.805231542513915,
+            "strength": 19.704538002599097,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 1.6960000000000002,
+            "epoch_bkjd": 1275.6733632295393,
+            "center_error_hours": 58.15491526894454,
+            "match": false,
+            "score": 0.36884159850097614,
+            "strength": 19.614528920519373,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3786889691837,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 11252,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 1.694478164624754,
+            "epoch_bkjd": 1184.0156538877948,
+            "center_error_hours": 52.233823867076175,
+            "match": false,
+            "score": 0.4275431663441282,
+            "strength": 29.863240785188278,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 50,
+                "depth_ppm": 9753.151631653245,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 50,
+                "depth_ppm": 10007.49726850303,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 55,
+                "depth_ppm": 13557.142564573354,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              9447.83251964576,
+              8950.535044143558
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 1.6945300226470528,
+            "epoch_bkjd": 1183.8031538877947,
+            "center_error_hours": 47.13382386707399,
+            "match": false,
+            "score": 0.8301217982703358,
+            "strength": 27.902289106780486,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 51,
+                "depth_ppm": 8137.328590300585,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 52,
+                "depth_ppm": 8059.292256384631,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 55,
+                "depth_ppm": 8638.789249782785,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              6626.967349899204,
+              6488.367711848353
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 1.6944263097763996,
+            "epoch_bkjd": 1184.2323205544612,
+            "center_error_hours": 57.43382386706599,
+            "match": false,
+            "score": 0.43714124353039446,
+            "strength": 31.6725330813802,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 49,
+                "depth_ppm": 6890.630972303413,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 52,
+                "depth_ppm": 5195.947263750833,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 53,
+                "depth_ppm": 9286.26854875897,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              7001.4549570558975,
+              5136.679097619057
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 9529733,
+      "label": "FALSE POSITIVE",
+      "reference_period": 4.80912667,
+      "reference_koi": "K03600.01",
+      "old": {
+        "status": "missing_local_fits",
+        "baseline_days": null,
+        "quarters": [],
+        "samples": null,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": []
+      },
+      "new": {
+        "status": "missing_local_fits",
+        "baseline_days": null,
+        "quarters": [],
+        "samples": null,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": []
+      }
+    },
+    {
+      "kepid": 1161345,
+      "label": "CONFIRMED",
+      "reference_period": 4.28746668,
+      "reference_koi": "K00984.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.1618614925028,
+        "quarters": [
+          14
+        ],
+        "samples": 3898,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 4.066481390659909,
+            "epoch_bkjd": 1275.8566215127087,
+            "center_error_hours": 46.848840785010786,
+            "match": false,
+            "score": 0.5491991730441488,
+            "strength": 30.722977598330854,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 4.0662598081952925,
+            "epoch_bkjd": 1275.5316215127086,
+            "center_error_hours": 39.048840785009695,
+            "match": false,
+            "score": 0.6243610926275894,
+            "strength": 24.301121766335445,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 4.062717770034843,
+            "epoch_bkjd": 1276.202454846042,
+            "center_error_hours": 47.75035953498993,
+            "match": false,
+            "score": 0.5290257199613208,
+            "strength": 21.617280153739696,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.3790666703135,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 11137,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 4.066614846958449,
+            "epoch_bkjd": 1186.3486483771044,
+            "center_error_hours": 43.35850806949231,
+            "match": false,
+            "score": 0.4035847337238843,
+            "strength": 36.08171576739886,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 21,
+                "depth_ppm": 141.0616440862267,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 21,
+                "depth_ppm": 721.6016652218382,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 23,
+                "depth_ppm": 158.73132373572795,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              274.6589608164096,
+              374.31642008745047
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 4.060794439413593,
+            "epoch_bkjd": 1186.227815043771,
+            "center_error_hours": 46.258508069493764,
+            "match": false,
+            "score": 0.7246889741357799,
+            "strength": 30.11826496877829,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 21,
+                "depth_ppm": 141.76194360704386,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 21,
+                "depth_ppm": 479.62811292540096,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 22,
+                "depth_ppm": 165.54683455449748,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              173.9079413662359,
+              416.8824140697858
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 8.184284516351799,
+            "epoch_bkjd": 1185.065315043771,
+            "center_error_hours": 28.74069225050841,
+            "match": false,
+            "score": 0.4546167597235679,
+            "strength": 23.840643498600862,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 11,
+                "depth_ppm": 842.4877223883742,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 159.06236136531416,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 10,
+                "depth_ppm": 244.1442577797437,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              443.5417254591845,
+              358.1797182290458
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 11337566,
+      "label": "CONFIRMED",
+      "reference_period": 7.12815163,
+      "reference_koi": "K02632.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16168441990885,
+        "quarters": [
+          14
+        ],
+        "samples": 2479,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 15.9521162890124,
+            "epoch_bkjd": 1274.2850091711152,
+            "center_error_hours": 74.38347909323136,
+            "match": false,
+            "score": 0.7646932529356558,
+            "strength": 12.474792870813113,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 14.066322027487075,
+            "epoch_bkjd": 1278.3744537230916,
+            "center_error_hours": 23.763190154201887,
+            "match": false,
+            "score": 0.5523192189414143,
+            "strength": 7.418635447739033,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 8.694229045707829,
+            "epoch_bkjd": 1282.232787056425,
+            "center_error_hours": 54.71244896579774,
+            "match": false,
+            "score": null,
+            "strength": 6.788569562714381,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37902101827785,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 10206,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.8374916683757792,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 7.128027978629818,
+            "epoch_bkjd": 1184.716207322975,
+            "center_error_hours": 0.05141488859892007,
+            "match": true,
+            "score": 0.8374916683757792,
+            "strength": 9.808818138492034,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 13,
+                "depth_ppm": 32.16806182304577,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 11,
+                "depth_ppm": 23.620844632810112,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 14,
+                "depth_ppm": 51.96378099225907,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              49.261621878127215,
+              30.684300493355465
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 14.989667463791005,
+            "epoch_bkjd": 1184.3453739896418,
+            "center_error_hours": 8.951414888594918,
+            "match": false,
+            "score": 0.8856800640082292,
+            "strength": 9.173524427803047,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 6,
+                "depth_ppm": 47.78384004633374,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 6,
+                "depth_ppm": 70.99531389687108,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 7,
+                "depth_ppm": 14.964993774513324,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              54.637392312595345,
+              14.124166670681504
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 11.289879698226057,
+            "epoch_bkjd": 1188.5328739896418,
+            "center_error_hours": 79.52705400859492,
+            "match": false,
+            "score": 0.8176194239667136,
+            "strength": 7.136694746717222,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 8,
+                "depth_ppm": 34.30128324832804,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 7,
+                "depth_ppm": 30.629665710157905,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 8,
+                "depth_ppm": 28.249607319730252,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              35.108716650245064,
+              27.04441430401161
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 9579192,
+      "label": "FALSE POSITIVE",
+      "reference_period": 12.08353781,
+      "reference_koi": "K07192.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.14142833138612,
+        "quarters": [
+          14
+        ],
+        "samples": 3951,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.000632306669029011,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 12.082267206477733,
+            "epoch_bkjd": 1275.4722421889699,
+            "center_error_hours": 0.09811797528062982,
+            "match": true,
+            "score": 0.000632306669029011,
+            "strength": 2760.8274446830196,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 12.084224165856819,
+            "epoch_bkjd": 1283.7514088556366,
+            "center_error_hours": 91.20678946471863,
+            "match": false,
+            "score": 0.9324305994960247,
+            "strength": 362.48994013244163,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 15.536859641815912,
+            "epoch_bkjd": 1275.230575522303,
+            "center_error_hours": 5.701882024722281,
+            "match": false,
+            "score": 0.4255657661804156,
+            "strength": 15.971481294324642,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.37918631359935,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 11791,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.31613014463505074,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 12.083877421114849,
+            "epoch_bkjd": 1190.878386555457,
+            "center_error_hours": 0.12006514902982701,
+            "match": true,
+            "score": 0.31613014463505074,
+            "strength": 4194.095522783985,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 7,
+                "depth_ppm": 38593.70810010299,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 8,
+                "depth_ppm": 38712.89578493398,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 8,
+                "depth_ppm": 38987.82538371359,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              38742.66613081828,
+              38709.23503086676
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 12.083218156688732,
+            "epoch_bkjd": 1187.0867198887902,
+            "center_error_hours": 91.12006514903165,
+            "match": false,
+            "score": 0.4785545018504413,
+            "strength": 533.0403623205565,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 7,
+                "depth_ppm": 6357.286112599781,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 7,
+                "depth_ppm": 6684.057353475492,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 6,
+                "depth_ppm": 6554.639749287494,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              6502.927136337322,
+              6588.7585540160835
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 15.517948478408108,
+            "epoch_bkjd": 1197.6783865554569,
+            "center_error_hours": 126.9249725890309,
+            "match": false,
+            "score": 0.9096593581809632,
+            "strength": 12.446599508558535,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 5,
+                "depth_ppm": 40.79724548056163,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 6,
+                "depth_ppm": 455.1108042197272,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 5,
+                "depth_ppm": 16.469814086428336,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              19.180788522144,
+              100.08977444864175
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 8263746,
+      "label": "FALSE POSITIVE",
+      "reference_period": 10.9938268,
+      "reference_koi": "K03581.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16311858181871,
+        "quarters": [
+          14
+        ],
+        "samples": 4151,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.0011713258542945533,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 10.993517972893342,
+            "epoch_bkjd": 1282.151381512025,
+            "center_error_hours": 0.2839605114008634,
+            "match": true,
+            "score": 0.0011713258542945533,
+            "strength": 1077.030471869156,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 5.497163904235728,
+            "epoch_bkjd": 1276.6097148453584,
+            "center_error_hours": 130.5678826886028,
+            "match": false,
+            "score": 0.0027013918501525196,
+            "strength": 582.0412457999385,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 3,
+            "period_days": 10.993517972893342,
+            "epoch_bkjd": 1282.2347148453584,
+            "center_error_hours": 1.7160394886027746,
+            "match": false,
+            "score": null,
+            "strength": 69.41699835128918,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 288.38028797041625,
+        "quarters": [
+          13,
+          14,
+          15
+        ],
+        "samples": 12411,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.44938836549761135,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 10.993977099741874,
+            "epoch_bkjd": 1183.2150123499644,
+            "center_error_hours": 0.0902316008551054,
+            "match": true,
+            "score": 0.44938836549761135,
+            "strength": 1767.2786175490037,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 9,
+                "depth_ppm": 340968.7406715842,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 7,
+                "depth_ppm": 264239.59153695917,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 7,
+                "depth_ppm": 312770.9301902132,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              321718.76307418215,
+              286196.9771030737
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 5.496897595843606,
+            "epoch_bkjd": 1183.1650123499644,
+            "center_error_hours": 1.290231600854014,
+            "match": false,
+            "score": 0.5099975084462491,
+            "strength": 925.5041304965048,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 17,
+                "depth_ppm": 206922.99724261,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 16,
+                "depth_ppm": 157593.54251950624,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 16,
+                "depth_ppm": 185858.48824045566,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              217288.76476085192,
+              170175.9145247276
+            ]
+          },
+          {
+            "rank": 3,
+            "period_days": 10.992340143932502,
+            "epoch_bkjd": 1188.6275123499645,
+            "center_error_hours": 129.80976839914817,
+            "match": false,
+            "score": 0.9921890321979768,
+            "strength": 63.08567640623326,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 8,
+                "depth_ppm": 132547.2009458097,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 9,
+                "depth_ppm": 63197.014386050745,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 9,
+                "depth_ppm": 60968.40776734641,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              91519.02381235811,
+              88751.65410708214
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 5599774,
+      "label": "CONFIRMED",
+      "reference_period": 8.49640437,
+      "reference_koi": "K02337.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16129335267033,
+        "quarters": [
+          14
+        ],
+        "samples": 4015,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 9.049721076885763,
+            "epoch_bkjd": 1279.5565681358178,
+            "center_error_hours": 55.25838133962682,
+            "match": false,
+            "score": null,
+            "strength": 5.316560328331063,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 196.97546023549512,
+        "quarters": [
+          14,
+          15
+        ],
+        "samples": 7992,
+        "hit": false,
+        "rank": null,
+        "matched_score": null,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 8.496489750070205,
+            "epoch_bkjd": 1277.2419848024845,
+            "center_error_hours": 0.29161866037244977,
+            "match": false,
+            "score": null,
+            "strength": 6.82889746197841,
+            "quarter_checks": [
+              {
+                "quarter": 14,
+                "events": 10,
+                "depth_ppm": 523.2170171243222,
+                "positive_depth": true
+              },
+              {
+                "quarter": 15,
+                "events": 9,
+                "depth_ppm": 698.801434904861,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              566.6404821533799,
+              537.2333991856548
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kepid": 9964801,
+      "label": "CONFIRMED",
+      "reference_period": 13.72462702,
+      "reference_koi": "K00721.01",
+      "old": {
+        "status": "searched",
+        "baseline_days": 97.16280143970653,
+        "quarters": [
+          14
+        ],
+        "samples": 4023,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.7006672102027156,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 13.725216111826375,
+            "epoch_bkjd": 1278.609693642403,
+            "center_error_hours": 0.20491098232747618,
+            "match": true,
+            "score": 0.7006672102027156,
+            "strength": 10.920538443253601,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          },
+          {
+            "rank": 2,
+            "period_days": 9.496564011198778,
+            "epoch_bkjd": 1274.872193642403,
+            "center_error_hours": 89.90491098232638,
+            "match": false,
+            "score": null,
+            "strength": 5.426392468791401,
+            "quarter_checks": [],
+            "odd_even_depth_ppm": []
+          }
+        ]
+      },
+      "new": {
+        "status": "searched",
+        "baseline_days": 188.5654562721029,
+        "quarters": [
+          13,
+          14
+        ],
+        "samples": 7953,
+        "hit": true,
+        "rank": 1,
+        "matched_score": 0.7237943432586471,
+        "candidates": [
+          {
+            "rank": 1,
+            "period_days": 13.724105253182552,
+            "epoch_bkjd": 1196.2695388098248,
+            "center_error_hours": 0.02233608420311839,
+            "match": true,
+            "score": 0.7237943432586471,
+            "strength": 16.191275834129602,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 6,
+                "depth_ppm": 231.33831245836234,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 6,
+                "depth_ppm": 236.81428656935344,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              249.14136280929088,
+              201.9404918932044
+            ]
+          },
+          {
+            "rank": 2,
+            "period_days": 14.717116628840486,
+            "epoch_bkjd": 1189.227872143158,
+            "center_error_hours": 160.36871239579506,
+            "match": false,
+            "score": null,
+            "strength": 6.207256457756545,
+            "quarter_checks": [
+              {
+                "quarter": 13,
+                "events": 6,
+                "depth_ppm": 97.3344093001538,
+                "positive_depth": true
+              },
+              {
+                "quarter": 14,
+                "events": 5,
+                "depth_ppm": 79.4002107869507,
+                "positive_depth": true
+              }
+            ],
+            "odd_even_depth_ppm": [
+              82.62802021752336,
+              107.64916604733
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

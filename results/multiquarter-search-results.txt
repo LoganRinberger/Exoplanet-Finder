@@ -1,0 +1,26 @@
+diagnostic 5773121 CONFIRMED searched False searched True
+diagnostic 11754553 CONFIRMED searched False searched True
+diagnostic 7097965 CONFIRMED searched True searched True
+diagnostic 3337351 FALSE POSITIVE searched True searched True
+diagnostic 9049673 FALSE POSITIVE searched True searched True
+diagnostic 10232123 FALSE POSITIVE searched True searched True
+fresh 4679687 FALSE POSITIVE searched True searched True
+fresh 8244173 FALSE POSITIVE searched True searched True
+fresh 5513012 CONFIRMED searched False searched True
+fresh 7838675 CONFIRMED searched False searched False
+fresh 11724091 FALSE POSITIVE searched True searched True
+fresh 4678875 FALSE POSITIVE searched True searched True
+fresh 6774537 CONFIRMED searched True searched True
+fresh 10271806 CONFIRMED missing_local_fits False searched False
+fresh 2696703 FALSE POSITIVE searched False searched False
+fresh 9529733 FALSE POSITIVE missing_local_fits False missing_local_fits False
+fresh 1161345 CONFIRMED searched False searched False
+fresh 11337566 CONFIRMED searched False searched True
+fresh 9579192 FALSE POSITIVE searched True searched True
+fresh 8263746 FALSE POSITIVE searched True searched True
+fresh 5599774 CONFIRMED searched False searched False
+fresh 9964801 CONFIRMED searched True searched True
+diagnostic CONFIRMED attempted 3 paired 3 old 1 new 3
+diagnostic FALSE POSITIVE attempted 3 paired 3 old 3 new 3
+fresh CONFIRMED attempted 8 paired 7 old 2 new 4
+fresh FALSE POSITIVE attempted 8 paired 7 old 6 new 6

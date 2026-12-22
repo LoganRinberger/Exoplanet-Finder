@@ -35,3 +35,8 @@ Approved visual redesign implemented locally; 38 Python tests passed and desktop
 
 ## Current checkpoint (December 22 UTC)
 Transit Lab is the designated next development checkpoint on private branch `feature/transit-lab`. Previous discovery checkpoint `ac65ab9` and main remain intact. Live local-model inference is pending; timing recovery and classification limitations remain unchanged.
+
+## Multi-quarter experiment (December 22 UTC)
+Implemented and tested locally. Verified 151 real Q13–15 files; 48 new frozen hosts attempted, 43 eligible for known-event folds, 22 new training hosts. Fresh paired planet recovery 2/7→4/7, eclipse recovery 6/7→6/7. Old and retrained weights both 14/15 correct on identical unseen known-timing views; original ranks better. 44 Python tests and live local HTTP and browser replay checked. Earlier GitHub checkpoint feature/transit-lab remains unchanged. Full data archives preserved in private project documentation. See MULTIQUARTER.md.
+
+Designated checkpoint: private feature/multi-quarter, based on the preserved Transit Lab commit 83c8696. Includes the runnable diagnostic FITS subset, complete prepared datasets and both models, exact raw acquisition manifest and restore script, benchmarks, replay, and documentation. All 151 raw observations independently archived in three private quarter ZIPs; do not treat all files as vendored in Git. Main unchanged.

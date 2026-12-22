@@ -109,3 +109,9 @@ in a browser. The live local Python dashboard is still launched with `python das
 See [Transit Lab](docs/TRANSIT-LAB.md) for scope, approval and verification.
 
 Current development checkpoint: `feature/transit-lab`, extending `ac65ab9` without changes to main, the science pipeline, or model weights.
+
+## Multi-quarter experiment
+
+Choose Q13–15 experiment in Discovery to try the new search. At least two saved quarters required; the previous Q14 workflow remains default. The new mode uses quarter-wise detrending, gap-aware search, noise weighting, diagnostic odd/even and quarter depths, and separate experimental weights. The original proven classifier remains unchanged. Run python multiquarter.py NUMERIC_KIC for CLI, python restore_multiquarter.py to restore the exact recorded public FITS snapshot, and python train_multiquarter.py for an explicitly new training run in a copy of this checkpoint. See [method and evidence](docs/MULTIQUARTER.md).
+
+Current review checkpoint: feature/multi-quarter, based on feature/transit-lab commit 83c8696. The diagnostic FITS subset is bundled; restore_multiquarter.py verifies the entire 151-file acquisition snapshot from public MAST. The three original raw-data archives are separately preserved.

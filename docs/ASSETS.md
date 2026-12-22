@@ -14,3 +14,7 @@
 - Transit Lab: approved hybrid mockup and actual render are in examples/; specification and verification in docs/TRANSIT-LAB.md.
 
 - Current offline replay: `examples/Exoplanet-Finder-Transit-Lab-Replay.html`; desktop and narrow-width browser evidence in `examples/Transit-Lab-Actual.jpg` and `examples/Transit-Lab-Phone.jpg`. Previous replay kept for comparison.
+
+- Multi-quarter experimental assets: frozen cohort, source URL/hash acquisition manifest, separate prepared dataset and CNN weights, training manifest, paired benchmark, tests and restoration script. Full public FITS set preserved in working copy; exact successful acquisitions can be restored from MAST.
+
+- Saved complete public observations in private Project Documentation / Exoplanet Finder as Kepler-Q13-Verified-FITS.zip (49), Kepler-Q14-Verified-FITS.zip (51), Kepler-Q15-Verified-FITS.zip (51). Extract each into project root; each contains cache/ exact FITS and same acquisition manifest. No download needed after restoring all three.

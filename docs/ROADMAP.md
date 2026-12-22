@@ -15,3 +15,6 @@ Local provider: implemented and fixture-tested. Next, run the [two local model c
 7. Implemented locally: approved responsive Transit Lab redesign. Next scientific step remains independent recovery evaluation.
 
 8. Current checkpoint: `feature/transit-lab` is the starting point for subsequent development; keep the existing review branches intact.
+
+9. Approved and implemented experiment: Q13–15 detrending and stitched BLS plus expansion of CNN training. Results and caveats in MULTIQUARTER.md; model promotion requires evidence of an improvement, and fresh test targets are needed for any subsequent tuning.
+10. Future projects, after Exoplanet Finder is finished: biblical project first, then computer vision gesture project. Not part of this codebase.

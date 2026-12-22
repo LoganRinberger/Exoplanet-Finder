@@ -16,3 +16,7 @@
 - EXO-011 — Approved 2026-12-22: replace dashboard presentation with Transit Lab layout and Signal Station charcoal/amber/violet palette. No scientific model or search changes.
 
 - EXO-012 — Approved December 22 UTC: preserve the Transit Lab version as the new GitHub checkpoint. Keep the earlier blind-search checkpoint and main unchanged.
+
+- EXO-013 — Approved December 22 UTC: expand real Kepler training observations, improve noise removal and add multi-quarter detection. Preserve Transit Lab and original weights; keep new retrieval/search/training evidence separate.
+
+- EXO-014 — Approved December 22 UTC: preserve multi-quarter experiment as the new GitHub checkpoint; retain Transit Lab and main. Next experiment: consistent multi-quarter preprocessing and larger training cohort, separately evaluated.

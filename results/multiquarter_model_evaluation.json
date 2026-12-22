@@ -1,0 +1,171 @@
+{
+  "new_cohort_attempted": 48,
+  "new_accepted": {
+    "train": 22,
+    "validation": 6,
+    "test": 15
+  },
+  "counts": {
+    "train": 146,
+    "validation": 48,
+    "test": 15
+  },
+  "chosen_epoch": 59,
+  "validation_loss": 0.3747457998457775,
+  "weights_sha256": "99ca36ddd32ba31839bc70e40b2673eb14d0a22a16a13e404e141d2a8c6cba8f",
+  "old_weights_same_test": {
+    "roc_auc": 0.8928571428571429,
+    "average_precision": 0.875545634920635,
+    "accuracy": 0.9333333333333333,
+    "balanced_accuracy": 0.9285714285714286,
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "new_weights_same_test": {
+    "roc_auc": 0.8750000000000001,
+    "average_precision": 0.8338789682539683,
+    "accuracy": 0.9333333333333333,
+    "balanced_accuracy": 0.9285714285714286,
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "test_predictions": [
+    {
+      "kepid": 4679687,
+      "label": 0,
+      "old_score": 0.1375325588405894,
+      "new_score": 0.0733066533652978
+    },
+    {
+      "kepid": 8244173,
+      "label": 0,
+      "old_score": 0.007284900092300149,
+      "new_score": 0.0018109915520339477
+    },
+    {
+      "kepid": 5513012,
+      "label": 1,
+      "old_score": 0.6864675050586109,
+      "new_score": 0.7043893945668693
+    },
+    {
+      "kepid": 7838675,
+      "label": 1,
+      "old_score": 0.7965446215479411,
+      "new_score": 0.8912896151645789
+    },
+    {
+      "kepid": 11724091,
+      "label": 0,
+      "old_score": 0.0007095774506782245,
+      "new_score": 2.2350258272881762e-07
+    },
+    {
+      "kepid": 4678875,
+      "label": 0,
+      "old_score": 8.309204844185877e-06,
+      "new_score": 6.715785187513399e-10
+    },
+    {
+      "kepid": 6774537,
+      "label": 1,
+      "old_score": 0.761342331020709,
+      "new_score": 0.8554284524522205
+    },
+    {
+      "kepid": 10271806,
+      "label": 1,
+      "old_score": 0.7720535297051042,
+      "new_score": 0.8677080756704832
+    },
+    {
+      "kepid": 2696703,
+      "label": 0,
+      "old_score": 0.7776187734540878,
+      "new_score": 0.8774987552186106
+    },
+    {
+      "kepid": 1161345,
+      "label": 1,
+      "old_score": 0.7494728786787873,
+      "new_score": 0.8480578213100368
+    },
+    {
+      "kepid": 11337566,
+      "label": 1,
+      "old_score": 0.7195978545829661,
+      "new_score": 0.8264496723770486
+    },
+    {
+      "kepid": 9579192,
+      "label": 0,
+      "old_score": 0.0009336161558684061,
+      "new_score": 0.037884926259611165
+    },
+    {
+      "kepid": 8263746,
+      "label": 0,
+      "old_score": 0.0026820205766734445,
+      "new_score": 0.037862974470795036
+    },
+    {
+      "kepid": 5599774,
+      "label": 1,
+      "old_score": 0.7782695915231866,
+      "new_score": 0.8652423332208939
+    },
+    {
+      "kepid": 9964801,
+      "label": 1,
+      "old_score": 0.6458252011167388,
+      "new_score": 0.685154143531335
+    }
+  ],
+  "excluded": [
+    {
+      "kepid": 7031726,
+      "split": "train",
+      "error": "insufficient data or invalid ephemeris"
+    },
+    {
+      "kepid": 5513861,
+      "split": "validation",
+      "error": "insufficient data or invalid ephemeris"
+    },
+    {
+      "kepid": 7763269,
+      "split": "validation",
+      "error": "fewer than two usable quarters"
+    },
+    {
+      "kepid": 11821363,
+      "split": "train",
+      "error": "fewer than two usable quarters"
+    },
+    {
+      "kepid": 9529733,
+      "split": "test",
+      "error": "fewer than two usable quarters"
+    }
+  ]
+}

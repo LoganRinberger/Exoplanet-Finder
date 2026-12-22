@@ -24,3 +24,7 @@
 - 2026-12-22 UTC: implemented Transit Lab responsive workspace, candidate inspector, known-signal and evaluation tabs. Existing analysis and replay results unchanged. See [Transit Lab](TRANSIT-LAB.md).
 
 - 2026-12-22 UTC: Transit Lab checkpoint includes approved design, actual browser renders, standalone replay, test evidence and current project documentation. Previous discovery checkpoint retained.
+
+- 2026-12-22 UTC: multi-quarter search experiment, frozen new 48-host cohort, Q13–15 public FITS acquisition and separate CNN retraining; 44 automated tests passed. Old Q14/search and known vetting remain available.
+
+- 2026-12-22 UTC: private multi-quarter checkpoint; keep Transit Lab and previous branches intact. Git includes runnable diagnostic FITS subset and exact frozen prepared arrays; restore all 151 archived public FITS via manifest or quarter archives.

@@ -1,0 +1,24 @@
+EXOPLANET FINDER — MULTI-QUARTER EXPERIMENT
+Start with examples/Exoplanet-Finder-Multi-Quarter-Replay.html. Open in a browser.
+The standalone file replays the eight original Q14 results and Kepler-10
+(KIC 11904151) with the "Q13–15 experiment" checkbox selected and Run search.
+Toggle "Show detrended flux" to compare the original and cleaned curves.
+No Python, key, or internet is needed for saved replay views.
+
+For actual calculations:
+1. Unzip this project, open a terminal in the extracted project directory.
+2. python -m pip install -r requirements.txt
+3. python dashboard.py
+4. Open http://127.0.0.1:8765 and choose the Q13–15 experiment.
+Original diagnostic targets' available Q13/14/15 files are bundled.
+All 151 verified observations are preserved separately as three quarter ZIPs
+in Project Documentation / Exoplanet Finder, or run python restore_multiquarter.py
+to download missing public observations and check their exact recorded SHA256.
+Extract the quarter ZIPs at the project root (they contain cache/).
+For CLI: python multiquarter.py 11904151.
+For original pipeline: python search_transits.py 11904151.
+No search downloads FITS automatically. Multi-quarter requires >=2 usable quarters.
+
+New trained CNN weights are experimental; the original model remains the
+default for Q14 and Known signals. A model score is not a probability.
+See docs/MULTIQUARTER.md and the results/ benchmark files for limitations.
