@@ -1,0 +1,391 @@
+{
+  "criteria": "period within 1%, center within half the larger duration, screened in; no catalog timing used by search. Alias not counted. Six preselected stars excluded from CNN train/validation/test and showcases; enriched planet/eclipses, not blind survey sample.",
+  "pilot": [
+    {
+      "kic": 3547091,
+      "koi": "K01177.01",
+      "catalog_disposition": "FALSE POSITIVE",
+      "catalog_period_days": 3.305577989,
+      "status": "searched",
+      "top1_timing_match": false,
+      "top3_timing_match": false,
+      "matched_candidate_cnn_score": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 3.1978059650325674,
+          "epoch_bkjd": 1276.2272640895253,
+          "period_error_pct": 3.2603080104619098,
+          "center_error_hours": 33.58583353260655,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.1516364169555828,
+          "bls_depth_snr": 39.80832180084493
+        },
+        {
+          "rank": 2,
+          "period_days": 3.228240179961931,
+          "epoch_bkjd": 1275.593930756192,
+          "period_error_pct": 2.339615319784516,
+          "center_error_hours": 18.38583353260946,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.1920828967119285,
+          "bls_depth_snr": 35.331178887114106
+        },
+        {
+          "rank": 3,
+          "period_days": 3.1983541916680953,
+          "epoch_bkjd": 1276.431430756192,
+          "period_error_pct": 3.243723115555419,
+          "center_error_hours": 38.485833532606186,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.12837409838123195,
+          "bls_depth_snr": 27.92810257077435
+        }
+      ]
+    },
+    {
+      "kic": 11904151,
+      "koi": "K00072.01",
+      "catalog_disposition": "CONFIRMED",
+      "catalog_period_days": 0.837491225,
+      "status": "searched",
+      "top1_timing_match": true,
+      "top3_timing_match": true,
+      "matched_candidate_cnn_score": 0.62385275736938,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 0.8374932662955648,
+          "epoch_bkjd": 1274.7494495080164,
+          "period_error_pct": 0.00024373933766863587,
+          "center_error_hours": 0.022334807602842233,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.62385275736938,
+          "bls_depth_snr": 45.3424885021705
+        },
+        {
+          "rank": 2,
+          "period_days": 15.093851132686083,
+          "epoch_bkjd": 1286.147366174683,
+          "period_error_pct": 1702.269764997966,
+          "center_error_hours": 7.869386407605372,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.8572842522355653,
+          "bls_depth_snr": 21.098774049759268
+        },
+        {
+          "rank": 3,
+          "period_days": 13.707567964731815,
+          "epoch_bkjd": 1278.8806995080163,
+          "period_error_pct": 1536.7416822464995,
+          "center_error_hours": 1.371281807605019,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.6521226288907283,
+          "bls_depth_snr": 8.003089882063435
+        }
+      ]
+    }
+  ],
+  "fresh": [
+    {
+      "kic": 5773121,
+      "koi": "K04002.01",
+      "catalog_disposition": "CONFIRMED",
+      "catalog_period_days": 0.524175803,
+      "status": "searched",
+      "top1_timing_match": false,
+      "top3_timing_match": false,
+      "matched_candidate_cnn_score": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 13.595190380761524,
+          "epoch_bkjd": 1282.9398468629147,
+          "period_error_pct": 2493.6318126385404,
+          "center_error_hours": 5.9696033979550975,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.6578130870088887,
+          "bls_depth_snr": 16.222874361378654
+        },
+        {
+          "rank": 2,
+          "period_days": 13.615033752964788,
+          "epoch_bkjd": 1283.248180196248,
+          "period_error_pct": 2497.4174456436685,
+          "center_error_hours": 0.7893841259565533,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.5765276818639022,
+          "bls_depth_snr": 12.923930627524694
+        },
+        {
+          "rank": 3,
+          "period_days": 9.307059116986778,
+          "epoch_bkjd": 1275.7773468629146,
+          "period_error_pct": 1675.560616060482,
+          "center_error_hours": 2.3875460660481775,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.7331320446484527,
+          "bls_depth_snr": 10.719143361989124
+        }
+      ]
+    },
+    {
+      "kic": 11754553,
+      "koi": "K00775.02",
+      "catalog_disposition": "CONFIRMED",
+      "catalog_period_days": 7.8774163,
+      "status": "searched",
+      "top1_timing_match": false,
+      "top3_timing_match": false,
+      "matched_candidate_cnn_score": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 6.217630394934178,
+          "epoch_bkjd": 1280.0723552039358,
+          "period_error_pct": 21.0701814129821,
+          "center_error_hours": 20.596156894456186,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.7089379708058217,
+          "bls_depth_snr": 12.099528371070477
+        },
+        {
+          "rank": 2,
+          "period_days": 11.82256020278834,
+          "epoch_bkjd": 1276.6306885372692,
+          "period_error_pct": 50.08169877715285,
+          "center_error_hours": 62.00384310554236,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.27893794843050895,
+          "bls_depth_snr": 12.049907694985095
+        },
+        {
+          "rank": 3,
+          "period_days": 6.0276577355229035,
+          "epoch_bkjd": 1276.2890218706025,
+          "period_error_pct": 23.481792684704207,
+          "center_error_hours": 70.20384310554309,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.48780052867370227,
+          "bls_depth_snr": 10.805179417305386
+        }
+      ]
+    },
+    {
+      "kic": 7097965,
+      "koi": "K02083.01",
+      "catalog_disposition": "CONFIRMED",
+      "catalog_period_days": 7.72085047,
+      "status": "searched",
+      "top1_timing_match": true,
+      "top3_timing_match": true,
+      "matched_candidate_cnn_score": 0.7241907767973335,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 7.720256569418581,
+          "epoch_bkjd": 1279.2543242485262,
+          "period_error_pct": 0.007692165309081123,
+          "center_error_hours": 0.13091252462881897,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.7241907767973335,
+          "bls_depth_snr": 8.167349481113167
+        },
+        {
+          "rank": 2,
+          "period_days": 15.575871425589648,
+          "epoch_bkjd": 1287.764740915193,
+          "period_error_pct": 101.73776821751667,
+          "center_error_hours": 19.08050124463609,
+          "timing_match": false,
+          "period_alias": true,
+          "screen_status": "screened_in",
+          "cnn_score": 0.17941150171059514,
+          "bls_depth_snr": 7.402258347151079
+        },
+        {
+          "rank": 3,
+          "period_days": 5.066811515480717,
+          "epoch_bkjd": 1276.189740915193,
+          "period_error_pct": 34.37495603407642,
+          "center_error_hours": 73.41908747537045,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "below_screen",
+          "cnn_score": null,
+          "bls_depth_snr": 6.853731121017038
+        }
+      ]
+    },
+    {
+      "kic": 3337351,
+      "koi": "K00965.01",
+      "catalog_disposition": "FALSE POSITIVE",
+      "catalog_period_days": 7.047103499,
+      "status": "searched",
+      "top1_timing_match": true,
+      "top3_timing_match": true,
+      "matched_candidate_cnn_score": 0.012990361873704,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 7.04731324959864,
+          "epoch_bkjd": 1274.3773718174702,
+          "period_error_pct": 0.0029764086574068926,
+          "center_error_hours": 0.09945663671707194,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.012990361873704,
+          "bls_depth_snr": 226.88422763797107
+        },
+        {
+          "rank": 2,
+          "period_days": 7.049976381672177,
+          "epoch_bkjd": 1274.344038484137,
+          "period_error_pct": 0.0407668579379461,
+          "center_error_hours": 0.8994566367163443,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.009675110250505402,
+          "bls_depth_snr": 22.9940900374608
+        },
+        {
+          "rank": 3,
+          "period_days": 1.1798171351168303,
+          "epoch_bkjd": 1275.298957091305,
+          "period_error_pct": 83.25812675684061,
+          "center_error_hours": 22.01858993531831,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.7399842874210748,
+          "bls_depth_snr": 11.620402078345554
+        }
+      ]
+    },
+    {
+      "kic": 9049673,
+      "koi": "K03799.01",
+      "catalog_disposition": "FALSE POSITIVE",
+      "catalog_period_days": 1.327471395,
+      "status": "searched",
+      "top1_timing_match": true,
+      "top3_timing_match": true,
+      "matched_candidate_cnn_score": 0.027075002837804837,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.327356812522234,
+          "epoch_bkjd": 1274.543008800045,
+          "period_error_pct": 0.008631634413946987,
+          "center_error_hours": 0.15368892107798526,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.027075002837804837,
+          "bls_depth_snr": 154.53051721170561
+        },
+        {
+          "rank": 2,
+          "period_days": 1.3276401935667521,
+          "epoch_bkjd": 1275.1846754667117,
+          "period_error_pct": 0.012715796919460232,
+          "center_error_hours": 15.553688921077622,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.03412290157874235,
+          "bls_depth_snr": 9.83250494183296
+        },
+        {
+          "rank": 3,
+          "period_days": 1.3301960784313727,
+          "epoch_bkjd": 1274.4846754667117,
+          "period_error_pct": 0.20525364551244873,
+          "center_error_hours": 1.24631107892347,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "below_screen",
+          "cnn_score": null,
+          "bls_depth_snr": 6.931560376312106
+        }
+      ]
+    },
+    {
+      "kic": 10232123,
+      "koi": "K01075.01",
+      "catalog_disposition": "FALSE POSITIVE",
+      "catalog_period_days": 1.343767797,
+      "status": "searched",
+      "top1_timing_match": true,
+      "top3_timing_match": true,
+      "matched_candidate_cnn_score": 0.21904038012548907,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.3438017719513073,
+          "epoch_bkjd": 1275.4782858995254,
+          "period_error_pct": 0.0025283349834204216,
+          "center_error_hours": 0.0048852113869699565,
+          "timing_match": true,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.21904038012548907,
+          "bls_depth_snr": 62.18229222527545
+        },
+        {
+          "rank": 2,
+          "period_days": 1.3435158501440922,
+          "epoch_bkjd": 1274.287904503965,
+          "period_error_pct": 0.018749285142127814,
+          "center_error_hours": 3.6763884231608515,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.08885762790209033,
+          "bls_depth_snr": 31.22420129104879
+        },
+        {
+          "rank": 3,
+          "period_days": 1.343022136669875,
+          "epoch_bkjd": 1274.5085157041806,
+          "period_error_pct": 0.055490266383051434,
+          "center_error_hours": 8.971057228336967,
+          "timing_match": false,
+          "period_alias": false,
+          "screen_status": "screened_in",
+          "cnn_score": 0.8111179086808191,
+          "bls_depth_snr": 20.262344798667744
+        }
+      ]
+    }
+  ]
+}

@@ -6,3 +6,7 @@
 - The ZIP contains results/pilot.npz (exact 208-target vetted inputs), showcase.npz, transit_cnn.npz (model weights), metrics.json, test_predictions.csv and exclusions.csv. An unavailable file or a low-coverage candidate is excluded, not imputed as an observation.
 - Kepler-Planet-vs-Eclipse.png shows two labeled observed curves; Kepler-Pilot-Test.png shows every held-out prediction. Kepler-10b-Pilot-Score.png shows the separately reserved showcase example.
 - Kepler-90 i showcase catalog ephemeris: NASA Planetary Systems table, Shallue & Vanderburg 2018 solution (period 14.44912 d, epoch BJD-TDB 2455644.3488, duration 2.8 h). Not included as an evaluated test target.
+
+- Offline dashboard assets: `web/dashboard.html`, `dashboard.py`, and the generated standalone replay, derived from the bundled observations only.
+
+- Discovery assets: search_transits.py, evaluate_search.py, results/blind_frozen_targets.csv, results/blind_evaluation.json, six additional Q14 FITS, and updated dashboard/replay.

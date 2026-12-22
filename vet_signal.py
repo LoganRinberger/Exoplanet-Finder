@@ -23,7 +23,7 @@ def select_signal(query, cache):
     return [matches[k] for k in sorted(matches)]
 
 
-def report(query, cache=Path("cache"), weights=Path("results/transit_cnn.npz")):
+def report(query, cache=Path("cache"), weights=Path("results/transit_cnn.npz"), *, include_curves=False):
     trace = []
     outcome = {"query": query, "trace": trace, "score": None, "scope": LIMIT}
     try:
@@ -58,6 +58,8 @@ def report(query, cache=Path("cache"), weights=Path("results/transit_cnn.npz")):
         "epoch_bkjd": event["epoch_bkjd"], "duration_hours": event["duration_h"],
         "global_coverage": event["global_coverage"], "local_coverage": event["local_coverage"],
     }
+    if include_curves:
+        outcome["curves"] = {name: event[f"{name}_curve"].tolist() for name in ("global", "local")}
     trace.append({"tool": "inspect_fits", "result": "ok"})
     import io
     import numpy as np

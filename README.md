@@ -53,3 +53,49 @@ After installing dependencies, run `python vet_signal.py "Kepler-10 b"` for a kn
 The [router walkthrough](docs/AGENT-ROUTER.md) shows how to list known signals or ask for vetting in plain English. The live router needs an OpenAI API key; the original offline commands and automated tests still do not.
 
 For a no-key alternative, install Ollama and use `--provider ollama`. See [local setup and verification](docs/OLLAMA.md).
+
+## Offline dashboard
+
+With Python 3.10+ and the project's dependencies installed, run `python dashboard.py`
+from this folder. Open **http://127.0.0.1:8765** in a browser. Use `--port 8766` if
+8765 is busy. Stop the server with Ctrl+C. The app binds to loopback only and does not
+use an API key, Ollama, or download new observations; explicit evidence links open
+the original sources online if clicked.
+
+- **List signals** checks the saved catalog without reading a FITS file or using the model.
+- **Vet signal** uses cached FITS, known transit timing and the existing CNN. If a star
+  has multiple catalog signals, pick an exact KOI before any observation is read.
+- **Compare planet and eclipse** contrasts Kepler-10 b and K01177.01. The stellar eclipse
+  scores higher, an example of why the raw score is not a planet probability.
+- Toggle **Transit close-up** or **Full orbit**; expand **Data and run details** for inputs
+  and sources. The curves are the preprocessed flux used for the model before its
+  noise normalization, and each chart uses its own vertical scale.
+
+To regenerate the no-install demo: `python dashboard.py --export-replay Exoplanet-Finder-Replay.html`.
+Open that file in your browser to explore saved results without Python. It cannot vet fresh
+targets; the normal dashboard can look up other cached-catalog targets and score them if
+their observations are already saved.
+
+## Experimental search for unknown transit timings
+
+In the local dashboard, choose **Search a star**, enter a KIC star ID, and run the
+search. This searches the brightness measurements for periodic dips without NASA's
+catalog timing. The existing CNN then vets candidate-shaped curves. Searches do not
+confirm planets. The top candidate may be wrong and later candidates may be aliases.
+
+Command-line equivalents:
+
+```sh
+python search_transits.py 11904151
+python search_transits.py 3547091 --include-series
+# Explicitly fetch missing public MAST Kepler Q14 data if available:
+python search_transits.py YOUR_NUMERIC_KIC --download
+```
+
+Eight real Q14 host observations are bundled. Read [the method and results](docs/BLIND-SEARCH.md)
+before interpreting the search or scores. All six new evaluation targets were selected
+before the search and excluded from the existing CNN splits. The old known-signal
+dashboard and optional agent router continue to work; the search does not call an LLM.
+
+Download the portable offline replay from [examples/Exoplanet-Finder-Blind-Search-Replay.html](examples/Exoplanet-Finder-Blind-Search-Replay.html).
+The branch preserves the complete source and observations; use GitHub's Download ZIP or clone this branch.

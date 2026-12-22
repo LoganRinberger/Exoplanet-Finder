@@ -1,0 +1,47 @@
+test_ambiguous_vetting_asks_without_touching_fits (test_agent_route.RouterTests.test_ambiguous_vetting_asks_without_touching_fits) ... ok
+test_cli_flag_blocks_wrong_model_choice (test_agent_route.RouterTests.test_cli_flag_blocks_wrong_model_choice) ... ok
+test_eclipse_score_and_archive_label_are_preserved (test_agent_route.RouterTests.test_eclipse_score_and_archive_label_are_preserved) ... ok
+test_lookup_only_returns_five_without_accessing_vetter (test_agent_route.RouterTests.test_lookup_only_returns_five_without_accessing_vetter) ... ok
+test_offline_cache_miss_does_not_download (test_agent_route.RouterTests.test_offline_cache_miss_does_not_download) ... ok
+test_provider_outage_runs_no_tool (test_agent_route.RouterTests.test_provider_outage_runs_no_tool) ... ok
+test_rejects_unknown_malformed_invented_and_multiple_actions (test_agent_route.RouterTests.test_rejects_unknown_malformed_invented_and_multiple_actions) ... ok
+test_responses_api_shape_through_cli (test_agent_route.RouterTests.test_responses_api_shape_through_cli) ... ok
+test_unsupported_search_runs_no_tool (test_agent_route.RouterTests.test_unsupported_search_runs_no_tool) ... ok
+test_ambiguous_does_not_read_fits (test_dashboard.DashboardTests.test_ambiguous_does_not_read_fits) ... ok
+test_both_cached_observations_and_cache_miss_need_no_network (test_dashboard.DashboardTests.test_both_cached_observations_and_cache_miss_need_no_network) ... ok
+test_curves_are_opt_in_for_existing_cli (test_dashboard.DashboardTests.test_curves_are_opt_in_for_existing_cli) ... ok
+test_invalid_input (test_dashboard.DashboardTests.test_invalid_input) ... ok
+test_list_never_calls_vetter (test_dashboard.DashboardTests.test_list_never_calls_vetter) ... ok
+test_replay_export_has_saved_results (test_dashboard.DashboardTests.test_replay_export_has_saved_results) ... ok
+test_ambiguous_vet_asks_for_koi_before_fits (test_ollama_route.OllamaTests.test_ambiguous_vet_asks_for_koi_before_fits) ... ok
+test_cloud_tag_is_rejected_before_network (test_ollama_route.OllamaTests.test_cloud_tag_is_rejected_before_network) ... ok
+test_lists_five_without_vetting_or_key (test_ollama_route.OllamaTests.test_lists_five_without_vetting_or_key) ... ok
+test_missing_model_fails_cleanly (test_ollama_route.OllamaTests.test_missing_model_fails_cleanly) ... ok
+test_multiple_and_zero_tool_calls_do_not_execute (test_ollama_route.OllamaTests.test_multiple_and_zero_tool_calls_do_not_execute) ... ok
+test_gradients (test_pipeline.CNNTests.test_gradients) ... ok
+test_binning_rejects_missing_coverage (test_pipeline.PipelineTests.test_binning_rejects_missing_coverage) ... ok
+test_fold_repeats_and_centers (test_pipeline.PipelineTests.test_fold_repeats_and_centers) ... ok
+test_reserve_and_dedupe_hosts (test_pipeline.PipelineTests.test_reserve_and_dedupe_hosts) ... ok
+test_windows_preserve_a_centered_dip (test_pipeline.PipelineTests.test_windows_preserve_a_centered_dip) ... ok
+test_dashboard_search_bypasses_catalog (test_search_transits.BlindSearchTests.test_dashboard_search_bypasses_catalog) ... ok
+test_detrend_constant_and_frequency_grid (test_search_transits.BlindSearchTests.test_detrend_constant_and_frequency_grid) ... ok
+test_frozen_targets_disjoint_and_real (test_search_transits.BlindSearchTests.test_frozen_targets_disjoint_and_real) ... /workspace/scratch/37226abb4a7d/exo-blind/exoplanet-finder/test_search_transits.py:54: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/blind_frozen_targets.csv' mode='r' encoding='UTF-8'>
+  chosen=[int(r["kepid"]) for r in csv.DictReader(open("results/blind_frozen_targets.csv"))]
+/workspace/scratch/37226abb4a7d/exo-blind/exoplanet-finder/test_search_transits.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/split_manifest.csv' mode='r' encoding='UTF-8'>
+  used={int(r["kepid"]) for r in csv.DictReader(open("results/split_manifest.csv"))}
+ok
+test_low_strength_has_no_cnn_score (test_search_transits.BlindSearchTests.test_low_strength_has_no_cnn_score) ... ok
+test_missing_cache_stops_without_download (test_search_transits.BlindSearchTests.test_missing_cache_stops_without_download) ... ok
+test_real_known_planet_without_catalog_timing (test_search_transits.BlindSearchTests.test_real_known_planet_without_catalog_timing) ... ok
+test_star_id_input (test_search_transits.BlindSearchTests.test_star_id_input) ... ok
+test_ambiguous_match_stops_before_analysis (test_vet_signal.WorkflowTests.test_ambiguous_match_stops_before_analysis) ... ok
+test_eclipse_catalog_label_is_separate (test_vet_signal.WorkflowTests.test_eclipse_catalog_label_is_separate) ... ok
+test_kepler10_alias_replays_known_signal (test_vet_signal.WorkflowTests.test_kepler10_alias_replays_known_signal) ... ok
+test_missing_weights_does_not_change_archive_disposition (test_vet_signal.WorkflowTests.test_missing_weights_does_not_change_archive_disposition) ... ok
+test_real_cache_miss_stops_before_scoring_without_network (test_vet_signal.WorkflowTests.test_real_cache_miss_stops_before_scoring_without_network) ... ok
+test_unknown_query_never_scores (test_vet_signal.WorkflowTests.test_unknown_query_never_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 4.667s
+
+OK

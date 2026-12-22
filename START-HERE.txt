@@ -1,0 +1,19 @@
+EXOPLANET FINDER / TIMING-BLIND SEARCH
+
+Open Exoplanet-Finder-Blind-Search-Replay.html in a browser.
+Select Search a star, choose a KIC, and explore the saved results for eight real stars.
+The portable replay requires no Python, key, internet or live LLM.
+
+For fresh local computations:
+1. Unzip and open a terminal in exoplanet-finder.
+2. Install dependencies if needed: python -m pip install -r requirements.txt
+3. Run python dashboard.py and open http://127.0.0.1:8765
+4. Choose Search a star, enter a numeric KIC ID. Eight Q14 FITS are bundled.
+5. For another real KIC, use python search_transits.py NUMERIC_ID --download
+   to request a missing Q14 observation from MAST, then return to the dashboard.
+   Availability is not guaranteed. The dashboard remains offline.
+
+Try KIC 11904151 (known planet, inferred period 0.83749 days) and KIC 3337351
+(known eclipse, inferred period 7.04731 days, CNN score 0.013).
+No catalog timing enters the search. Candidate scores are not probabilities or confirmations.
+See docs/BLIND-SEARCH.md and results/blind_evaluation.json for successes and failures.

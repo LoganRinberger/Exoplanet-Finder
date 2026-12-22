@@ -19,3 +19,13 @@ The offline catalog-to-evidence baseline is implemented and verified on the two 
 
 ## Ollama review branch (December 20)
 **Implemented:** optional Ollama provider over localhost, no OpenAI key or fallback, no classifier changes. **Tested:** all 25 tests passed, and two CLI cases passed over real loopback HTTP with a fixture server and the actual saved catalog. **Pending:** a real Ollama model run; the tagged Linux release download was too slow to complete in the cloud test. No model behavior is inferred from fixture results.
+
+## Dashboard update (2026-12-21 UTC)
+
+The interactive cached-data dashboard is implemented locally, superseding the older dashboard status above. See [dashboard handoff](OFFLINE-DASHBOARD.md). The live local-model test remains deferred.
+
+## Experimental search (2026-12-22 UTC)
+Implemented locally; 1/3 unseen planet signals and 3/3 eclipse signals recovered. 38 unit tests passed. See [blind search](BLIND-SEARCH.md) for boundaries and failure evidence.
+
+## GitHub checkpoint
+This review branch includes both dashboard modes, prior tool router, existing tests, six new MAST FITS, frozen evaluation and exact saved replay. The earlier dashboard-only replay layout was verified in desktop and phone-width Chrome (see EXOPLANET-BROWSER-VERIFICATION.md). New search replay worked in desktop Chrome; no physical iPhone test. Live Python search tested via HTTP. This checkpoint does not change main or the trained weights.

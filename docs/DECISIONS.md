@@ -6,3 +6,9 @@
 - EXO-005 — Logan asked to resume Exoplanet Finder on December 17. First working branch uses an offline evidence-first baseline around the existing classifier. Engineering choice: keep archive disposition separate from scores, stop on ambiguous inputs or missing local data, and leave main unchanged. LLM routing and scientific expansion are proposed, not implemented.
 - EXO-006 — Logan approved the tool-selection example on December 20. Engineering choice: one call, read-only tools, deterministic reports, and an explicit lookup-only override; keep the original vetting workflow and main intact. No blind search or classifier change in this scope.
 - EXO-007 — Logan asked to try Ollama as a no-key provider. Add it as an option, keep OpenAI and the offline baseline available, and do not change the transit classifier or add conversational follow-ups in this scope.
+
+- EXO-008 — Approved: prioritize the readable dashboard while deferring the computer connection and live local-model test. The dashboard runs without an LLM.
+
+- EXO-009 — Approved: add timing-blind search of real Kepler stellar photometry, reusing CNN if useful. Candidate discovery is not confirmation; no training changes. See [blind search](BLIND-SEARCH.md).
+
+- EXO-010 — Approved December 22 UTC: preserve the current dashboard and blind search in private GitHub; use separate review branch rather than main at Tars's discretion. Existing Ollama branch and main stay unchanged.

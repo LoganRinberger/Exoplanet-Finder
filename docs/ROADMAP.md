@@ -7,3 +7,7 @@
 Agent track (in parallel): the offline baseline and optional LLM tool-selection interface are implemented. Next: run the live model cases in [the router walkthrough](AGENT-ROUTER.md), measure correct and unnecessary tool calls, and compare against the fixed CLI on the same saved data. An evidence plot is still proposed. Keep blind search separate.
 
 Local provider: implemented and fixture-tested. Next, run the [two local model cases](OLLAMA.md) before building conversational follow-ups.
+
+5. Implemented locally: readable cached-data dashboard. Next: review the dashboard in use, and test local LLM routing separately when a computer is available.
+
+6. Implemented: first timing-blind BLS search and CNN vetting. Next: fresh independent validation after improved detrending, alias rejection, and wider coverage.

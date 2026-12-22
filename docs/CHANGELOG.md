@@ -12,3 +12,11 @@
 ## December 20, 2026 — Ollama review branch
 - Added an optional no-key local Ollama backend for the same read-only tools.
 - Added five tests and verified two CLI paths against a loopback fixture. Live inference not yet verified.
+
+- 2026-12-21 UTC: Implemented local dashboard and portable replay. No model, data, GitHub branch, or deployed service changes. See [dashboard handoff](OFFLINE-DASHBOARD.md).
+
+- 2026-12-22 UTC: Implemented offline search, six new real Q14 FITS, frozen evaluation, dashboard mode, and replay. See [blind search](BLIND-SEARCH.md).
+
+## December 22, 2026 — discovery review checkpoint
+- Preserve dashboard and timing-blind search, eight actual FITS observations, portable replay, screenshot, 38-test output, HTTP checks, and six-star frozen evaluation.
+- Preserve previous agent/router/Ollama documentation and existing trained model; no live LLM or new discovery claims. Main stays unchanged.

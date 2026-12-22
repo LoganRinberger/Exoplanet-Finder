@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exoplanet Finder</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1420;--panel:#122131;--line:#34485c;--ink:#f2f7fb;--muted:#b9cbd8;--mint:#a6f7de;--amber:#ffd694}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif}main{width:min(100% - 2rem,950px);margin:2rem auto 4rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.2rem,5.6vw,3.7rem);letter-spacing:-.055em;line-height:1.08;margin:.5rem 0}.lead{font-size:1.12rem;color:var(--muted);max-width:57ch}.tag,.eyebrow{color:var(--mint);font-size:.79rem;font-weight:760;letter-spacing:.095em;text-transform:uppercase}.tag{display:inline-block;background:#143538;padding:.3rem .62rem;border-radius:999px}.card{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(.9rem,3vw,1.5rem);margin-top:1.2rem}.row,.quick,.select{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.row{margin-top:.35rem}.quick{margin-top:.9rem}.quick button,.select button{font-size:.91rem}.help,small{display:block;color:var(--muted);font-size:.94rem;margin-top:.4rem}button,input{font:inherit;border:1px solid #577084;border-radius:.55rem;background:#192c3c;color:var(--ink);padding:.55rem .8rem;min-height:44px}input{background:#081725;flex:1;min-width:12rem;max-width:100%}button{cursor:pointer;font-weight:680}button.primary{background:var(--mint);color:#082823;border-color:var(--mint)}button:hover{border-color:var(--mint)}button:disabled{opacity:.65;cursor:wait}button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}:focus-visible{outline:3px solid #fff;outline-offset:3px}h2{font-size:1.55rem;line-height:1.2}.stats{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-top:1rem}.stat{padding:.8rem;background:#0c1926;border-radius:.6rem;min-width:0}.stat strong{display:block;font-size:1.27rem}.warn{border-left:3px solid var(--amber);background:#30271e;color:#ffe9cb;padding:.65rem .8rem;margin-top:.85rem;border-radius:.3rem}.chart{margin-top:1.15rem}.chart p{color:var(--muted)}svg{width:100%;display:block;max-height:340px;margin:.45rem 0;color:var(--muted)}svg text{fill:currentColor;font-size:13px}.axis{stroke:#8ba6b9}.grid{stroke:#374d60}.trace{stroke:var(--mint);stroke-width:2;fill:none;stroke-linejoin:round}.point{fill:var(--mint)}.band{fill:#a6f7de;opacity:.14}details{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem}summary{cursor:pointer;font-weight:700}li{margin:.25rem 0}.details{color:var(--muted);overflow-wrap:anywhere}a{color:var(--mint)}.small{font-size:.88rem}.stack{margin-top:.9rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.two .card{margin-top:.8rem}.two .stats{grid-template-columns:1fr}.two svg{max-height:none}footer{color:var(--muted);margin:1.25rem 0}.busy{margin-top:1rem}.subtle{color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:620px){main{margin-top:1.3rem}.row input{flex-basis:100%}.row button{flex:1}.stats,.two{grid-template-columns:1fr}svg text{font-size:17px}.card{border-radius:.8rem}}
+</style>
+</head>
+<body><main>
+<header><span class="tag" id="mode"></span><h1>Exoplanet Finder</h1><p class="lead">Search a Kepler star for repeating brightness dips, or vet a known signal. Compare evidence and model scores without treating a candidate as a confirmed planet.</p></header>
+<div class="quick" role="group" aria-label="Analysis mode"><button id="mode-vet" aria-pressed="true">Vet known signal</button><button id="mode-blind" aria-pressed="false">Search a star</button></div>
+<div id="vet-panel"><section class="card" aria-labelledby="controls"><h2 id="controls">Choose a target</h2>
+<form id="search"><label for="q" class="help">Kepler name, KOI signal ID, or KIC star ID</label><div class="row"><input id="q" name="q" required maxlength="100" value="Kepler-10 b" autocomplete="off" spellcheck="false"><button type="submit" value="vet" class="primary" id="vet">Vet signal</button><button type="submit" value="list" id="list">List signals</button></div></form>
+<p class="help" id="input-help">List signals checks the saved catalog only. Vet signal reads the saved observation and scores one signal.</p>
+<div class="quick"><button type="button" data-example="Kepler-10 b">Known planet</button><button type="button" data-example="K01177.01">Known eclipse</button><button type="button" data-example="KIC 4852528">Star with five signals</button><button type="button" id="compare">Compare planet and eclipse</button></div></section>
+<p role="status" class="busy" id="progress"></p><section id="result" aria-label="Results"></section>
+</div>
+<div id="blind-panel" hidden>
+<section class="card"><p class="eyebrow">Timing-blind search</p><h2>Look for repeating dips</h2>
+<p class="help">Enter the host star’s KIC ID. This search does not use a catalog period, transit midpoint, duration, or planet label.</p>
+<form id="blind-form"><label class="help" for="blind-q">Kepler star ID (KIC)</label><div class="row"><input id="blind-q" required value="11904151" maxlength="20" autocomplete="off"><button class="primary" type="submit">Search brightness data</button></div></form>
+<p class="help" id="blind-help"></p>
+<div class="quick" role="group" aria-label="Example stars"><button type="button" data-star="11904151">KIC 11904151</button><button type="button" data-star="3547091">KIC 3547091</button><button type="button" data-star="5773121">KIC 5773121</button><button type="button" data-star="11754553">KIC 11754553</button><button type="button" data-star="7097965">KIC 7097965</button><button type="button" data-star="3337351">KIC 3337351</button><button type="button" data-star="9049673">KIC 9049673</button><button type="button" data-star="10232123">KIC 10232123</button></div>
+</section><p class="busy" role="status" id="blind-progress"></p><section id="blind-result" aria-label="Candidate search results"></section>
+<article class="card"><p class="eyebrow">Frozen engineering benchmark</p><h2>How did it perform?</h2><div class="stats"><div class="stat"><span class="eyebrow">New planet hosts recovered</span><strong>1 / 3</strong><small>Two known signals missed.</small></div><div class="stat"><span class="eyebrow">New eclipse hosts recovered</span><strong>3 / 3</strong><small>All three correctly matched eclipse signals scored below 0.50.</small></div></div><p class="warn">The search also returned unmatched high-score dips. These may be noise, alias periods, or other signals; they are not confirmed new planets. Six selected stars are not a representative survey benchmark.</p><details><summary>Test criteria and details</summary><p class="help">All six hosts were absent from CNN training, validation, test and showcase sets. Search timing was compared with NASA’s saved period and center only after the search. Top-ranked recovery was 4/6 with period within 1% and center within half the larger duration; checking three candidates did not add recoveries. The original pilot recovered Kepler-10 b but missed the known eclipse’s period.</p></details></article>
+</div>
+<template id="result-card"><article class="card"><p class="eyebrow">Kepler observation</p><h2 data-name></h2><p class="help" data-id></p><div class="stats"><div class="stat"><span class="eyebrow">Archive label</span><strong data-label></strong></div><div class="stat"><span class="eyebrow">Model score</span><strong data-score></strong><small>Not a planet probability.</small></div></div><p class="warn" data-warning hidden></p><section class="chart" data-chart hidden><div class="select"><button data-view="local" aria-pressed="true">Transit close-up</button><button data-view="global" aria-pressed="false">Full orbit</button></div><p class="small">Brightness change (ppm) relative to the star’s usual level</p><div data-plot></div><p class="small" data-caption></p></section><details><summary>Data and run details</summary><div data-details class="details"></div></details></article></template>
+<footer class="small">Experimental candidate search and known-signal vetting. This tool does not confirm planets. No observation is downloaded during a dashboard run.</footer>
+<script id="replay" type="application/json">null</script>
+<script>
+"use strict";
+const snapshot=JSON.parse(document.querySelector("#replay").textContent);
+const q=document.querySelector("#q"), result=document.querySelector("#result"), progress=document.querySelector("#progress");
+const form=document.querySelector("#search");
+document.querySelector("#mode").textContent=snapshot?"Offline replay · Kepler Q14":"Offline analysis · Kepler Q14";
+if(snapshot) document.querySelector("#input-help").textContent="This portable replay shows saved runs only. It does not run Python or recalculate a score.";
+const human={
+  missing_local_fits:"No observation saved locally",
+  not_in_snapshot:"Target not found in the saved catalog",
+  catalog_unavailable:"Saved catalog unavailable",
+  unusable_fits:"Could not read the saved observation",
+  model_unavailable:"Model weights unavailable",
+  replay_unavailable:"This target is not included in the replay"
+};
+const describe={
+  missing_local_fits:"No score was produced. The NASA archive may have data for this target; this run did not check online.",
+  not_in_snapshot:"Check the spelling or try a KOI or KIC ID. No score was produced.",
+  catalog_unavailable:"Check that the supplied catalog CSVs are in the cache folder.",
+  unusable_fits:"The saved file could not be used for scoring.",
+  model_unavailable:"The observation was read, but the model could not score it.",
+  replay_unavailable:"Try one of the example buttons, or use the Python dashboard for a cached-catalog lookup."
+};
+function element(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e;}
+function svg(tag,attrs={},text){const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;}
+function chart(card,r,view){
+  const local=view==="local", d=r.evidence.duration_hours, lo=local?-2.5*d:-.5, hi=-lo;
+  const data=r.curves[view].map(v=>1e6*v), low=Math.min(0,...data), high=Math.max(0,...data), padding=(high-low||1)*.12;
+  const ymin=low-padding,ymax=high+padding;
+  const x=v=>70+(v-lo)/(hi-lo)*354, y=v=>148-(v-ymin)/(ymax-ymin)*121;
+  const s=svg("svg",{viewBox:"0 0 450 184",role:"img","aria-label":local?"Folded brightness near expected transit":"Folded brightness over a full orbit"});
+  const half=local?d/2:d/48/r.evidence.period_days;
+  s.append(svg("rect",{x:x(-half),y:27,width:x(half)-x(-half),height:121,class:"band"}));
+  for(const n of [0,.5,1]){const v=ymin+n*(ymax-ymin);s.append(svg("line",{x1:70,x2:424,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:63,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
+  s.append(svg("line",{x1:70,x2:424,y1:y(0),y2:y(0),class:"axis"}));
+  for(const v of [lo,0,hi])s.append(svg("text",{x:x(v),y:170,"text-anchor":"middle"},Number(v.toFixed(2)).toString()));
+  const xy=data.map((v,i)=>[x(lo+(i+.5)/data.length*(hi-lo)),y(v)]);
+  s.append(svg("polyline",{class:"trace",points:xy.map(p=>p.join(",")).join(" ")}));
+  if(local)for(const [cx,cy] of xy)s.append(svg("circle",{cx,cy,r:1.7,class:"point"}));
+  card.querySelector("[data-plot]").replaceChildren(s);
+  card.querySelector("[data-caption]").textContent=(local?"Hours from expected transit center.":"Orbital phase (0 = expected transit center).")+" Shading marks the expected dip. Scale is independent for each plot.";
+}
+function observation(r){
+  const card=document.querySelector("#result-card").content.cloneNode(true).firstElementChild;
+  const a=r.archive, e=r.evidence, f=(attr,text)=>card.querySelector("[data-"+attr+"]").textContent=text;
+  f("name",a.name||a.koi);f("id",a.koi+" · KIC "+a.kepid+(e?" · "+e.period_days.toFixed(4)+" day period":""));
+  f("label",a.stellar_eclipse_flag?"False positive: stellar eclipse":a.disposition==="CONFIRMED"?"Confirmed planet":a.disposition||"Not labeled");
+  f("score",r.score===null?"Not scored":r.score.toFixed(3));
+  if(r.status!=="scored" || (a.stellar_eclipse_flag && r.score>=.5)){
+    const w=card.querySelector("[data-warning]");w.hidden=false;
+    w.textContent=r.status==="scored"?"Model false alert: it scored above the pilot’s 0.50 threshold, but the archive flags a stellar eclipse.":(human[r.status]||"Not scored")+". "+(describe[r.status]||"");
+  }
+  if(r.curves){
+    card.querySelector("[data-chart]").hidden=false;
+    const buttons=[...card.querySelectorAll("[data-view]")];
+    for(const b of buttons)b.onclick=()=>{buttons.forEach(p=>p.setAttribute("aria-pressed",p===b));chart(card,r,b.dataset.view);};
+    chart(card,r,"local");
+  }
+  const details=card.querySelector("[data-details]");
+  const steps=element("ol","");
+  for(const step of r.trace||[]){
+    const label={catalog_lookup:"Check saved catalog",inspect_fits:"Read cached Kepler observation",score_known_signal:"Run the model"}[step.tool]||step.tool;
+    steps.append(element("li",label+(step.matches!==undefined?": "+step.matches+" match":step.result==="ok"?": done":": "+step.result.replaceAll("_"," "))));
+  }
+  details.append(steps);
+  if(e){details.append(element("p","Expected duration: "+e.duration_hours.toFixed(2)+" hours. Close-up coverage: "+Math.round(e.local_coverage*100)+"% of bins before interpolation. Midpoint: "+e.epoch_bkjd.toFixed(4)+" BKJD."));}
+  if(e){const fits=element("a","Kepler FITS source (opens online)");fits.href=e.mast.split(";")[0];details.append(fits,document.createElement("br"));}
+  const nasa=element("a","NASA catalog documentation (opens online)");nasa.href=a.catalog;details.append(nasa);
+  return card;
+}
+function render(r){
+  if(r.archive){result.replaceChildren(observation(r));return;}
+  const card=element("article","","card");let title=human[r.status]||"No result";
+  if(r.status==="ambiguous")title="Choose one signal";
+  if(r.status==="listed")title=r.matches.length+" signal"+(r.matches.length===1?"":"s")+" in the saved catalog";
+  card.append(element("h2",title),element("p",r.status==="ambiguous"?r.query+" has "+r.matches.length+" matches. Nothing was scored.":r.status==="listed"?"Catalog lookup only. No observation was read or scored.":describe[r.status]||"Please try again.","help"));
+  if(r.matches?.length){
+    const list=element("div","","quick");
+    for(const m of r.matches){
+      const b=element("button","Vet "+m);b.type="button";
+      if(snapshot && !snapshot[m]){b.disabled=true;b.title="Not included in replay";}
+      b.onclick=()=>{q.value=m;run("vet");};list.append(b);
+    }
+    card.append(list);
+    if(snapshot && r.matches.some(m=>!snapshot[m]))card.append(element("p","Only the bundled examples are playable here. Use the Python dashboard to select another signal.","help"));
+  }
+  result.replaceChildren(card);
+}
+async function load(action,query){
+  if(snapshot){const key=Object.keys(snapshot).find(k=>k!=="__blind__"&&k.toLowerCase()===query.toLowerCase());
+    return snapshot[key]?.[action]||{status:"replay_unavailable",query,score:null};}
+  const params=new URLSearchParams({action,q:query});
+  const response=await fetch("/api/run?"+params,{cache:"no-store"});
+  const data=await response.json();
+  if(!response.ok)throw Error(data.detail||"Input not accepted");
+  return data;
+}
+let request=0;
+async function run(action){
+  if(!form.reportValidity())return;
+  const target=q.value.trim();
+  if(!target){progress.textContent="Enter a Kepler name, KOI, or KIC ID.";q.focus();return;}
+  const id=++request;result.replaceChildren();
+  progress.textContent=action==="list"?"Checking the saved catalog…":"Checking the signal…";
+  try{const r=await load(action,target);if(id!==request)return;render(r);progress.textContent="Result for "+target;}
+  catch{if(id===request)progress.textContent="Could not load the dashboard result. Check the target and try again.";}
+}
+form.addEventListener("submit",e=>{e.preventDefault();run(e.submitter?.value||"vet");});
+for(const b of document.querySelectorAll("[data-example]")) b.onclick=()=>{q.value=b.dataset.example;run("vet");};
+document.querySelector("#compare").onclick=async()=>{
+  const id=++request;result.replaceChildren();progress.textContent="Loading both examples…";
+  try{
+    const runs=await Promise.all(["Kepler-10 b","K01177.01"].map(k=>load("vet",k)));
+    if(id!==request)return;
+    const box=element("div","","stack"), pair=element("div","","two");
+    box.append(element("h2","One planet. One eclipse."));
+    const statement=runs.every(r=>r.status==="scored")&&runs[1].score>runs[0].score?
+      "The eclipse scored higher in this replay. A higher score is not proof of a planet.":
+      "Compare the archive labels with the model results.";
+    box.append(element("p",statement,"warn"),pair);
+    for(const r of runs)pair.append(r.archive?observation(r):element("p",human[r.status]||"No result","card"));
+    result.replaceChildren(box);progress.textContent="Comparison ready.";
+  }catch{if(id===request)progress.textContent="Could not load the comparison. Try again.";}
+};
+run("vet");
+const blindQ=document.querySelector("#blind-q"), blindResult=document.querySelector("#blind-result"), blindProgress=document.querySelector("#blind-progress");
+document.querySelector("#blind-help").textContent=snapshot?"Saved search runs only. Select any of the eight example stars.":"Search scans saved observations; it does not download a missing FITS file. A run may take several seconds.";
+let blindRequest=0, loadedBlind=false;
+function switchMode(blind){
+  document.querySelector("#blind-panel").hidden=!blind;
+  document.querySelector("#vet-panel").hidden=blind;
+  document.querySelector("#mode-blind").setAttribute("aria-pressed",blind);
+  document.querySelector("#mode-vet").setAttribute("aria-pressed",!blind);
+  if(blind&&!loadedBlind){loadedBlind=true;runBlind();}
+}
+document.querySelector("#mode-vet").onclick=()=>switchMode(false);
+document.querySelector("#mode-blind").onclick=()=>switchMode(true);
+function timePlot(series,candidate){
+ const times=series.time_bkjd,flux=series.flux_ppm;
+ const lo=times[0],hi=times[times.length-1], ymin=Math.min(...flux),ymax=Math.max(...flux);
+ const x=t=>78+(t-lo)/(hi-lo)*348, y=v=>149-(v-ymin)/(ymax-ymin||1)*121;
+ const chart=svg("svg",{viewBox:"0 0 450 184",role:"img","aria-label":"Full observed Kepler brightness time series"});
+ for(const p of [0,.5,1]){const v=ymin+p*(ymax-ymin);chart.append(svg("line",{x1:78,x2:426,y1:y(v),y2:y(v),class:"grid"}),svg("text",{x:73,y:y(v)+4,"text-anchor":"end"},Math.round(v).toLocaleString("en-US")));}
+ const points=times.map((t,i)=>{const near=candidate&&Math.abs(((t-candidate.epoch_bkjd+candidate.period_days/2)%candidate.period_days+candidate.period_days)%candidate.period_days-candidate.period_days/2)<=candidate.duration_hours/48;return [x(t),y(flux[i]),near];});
+ for(const [cx,cy,near] of points)chart.append(svg("circle",{cx,cy,r:near?1.4:.65,fill:near?"#ffd694":"#a6f7de",opacity:near?1:.65}));
+ for(const t of [lo,(lo+hi)/2,hi])chart.append(svg("text",{x:x(t),y:170,"text-anchor":"middle"},(t-lo).toFixed(0)));
+ return chart;
+}
+function stat(label,value,detail){const box=element("div","","stat");box.append(element("span",label,"eyebrow"),element("strong",value));if(detail)box.append(element("small",detail));return box;}
+function renderBlind(r){
+  if(r.status!=="searched"){const box=element("article","","card");box.append(element("h2","Search not run"),element("p",r.detail||"No saved replay for that star.","help"));blindResult.replaceChildren(box);return;}
+  const box=element("article","","card");box.append(element("p","Stage 1 · Actual observations","eyebrow"),element("h2","KIC "+r.kic),element("p",r.samples.toLocaleString("en-US")+" valid observations over "+r.baseline_days.toFixed(1)+" days. Search range: 0.4–16 days.","help"));
+  const first=r.candidates.find(c=>c.screen_status==="screened_in");
+  box.append(element("p","Relative brightness (ppm), corrected Kepler PDCSAP flux, before search detrending.","small"));
+  const plot=element("div","");plot.append(timePlot(r.series,first));box.append(plot,element("p","Days from start. Amber points mark the currently selected candidate’s fitted transit windows; these are not validated planets.","small"));
+  const source=element("a","MAST observation source (opens online)");source.href=r.source;box.append(source);
+  const list=element("section","","stack");list.append(element("h2","Stage 2 · Periodic dip candidates"),element("p","Ranked iteratively by BLS strength. A screening cutoff of 7 is exploratory; later peaks may be aliases or secondary eclipses. No catalog classification was used.","help"));
+  const count=r.candidates.filter(c=>c.screen_status==="screened_in").length;
+  if(!count)list.append(element("p","No candidate passed the experimental screen. This does not rule out planets.","warn"));
+  for(const c of r.candidates){
+    const card=element("article","","card");card.append(element("p","Candidate "+c.rank,"eyebrow"),element("h2",c.period_days.toFixed(5)+" day period"),element("p",c.screen_status==="screened_in"?"Passed experimental dip screen":"Did not pass dip screening","help"));
+    const stats=element("div","","stats");stats.append(stat("Estimated dip depth",Math.round(c.depth_ppm).toLocaleString("en-US")+" ppm"),stat("BLS strength",c.bls_depth_snr.toFixed(1),"Not a calibrated significance"),stat("Expected duration",c.duration_hours.toFixed(2)+" hours"),stat("Observed windows",String(c.observed_events)),stat("CNN score",c.cnn_score===null?"Not scored":c.cnn_score.toFixed(3),"Not a planet probability; exploratory on search-picked timing"));
+    card.append(stats);
+    if(r.candidates.some(previous=>previous.rank<c.rank && [0.5,1,2].some(ratio=>Math.abs(c.period_days/previous.period_days/ratio-1)<.01)))card.append(element("p","Period is close to a previous peak or its half/double alias. Do not count this as an independent planet.","warn"));
+    if(c.screen_reasons.length)card.append(element("p",c.screen_reasons.join("; "),"warn"));
+    if(c.cnn_status==="unusable_fold"||c.cnn_status==="model_unavailable")card.append(element("p","CNN unavailable for this candidate.","warn"));
+    if(c.curves){
+      const controls=element("div","","select");const close=element("button","Transit close-up"),full=element("button","Full orbit");
+      const detail=element("div","","chart");const chartBox=element("div","");chartBox.dataset.plot="";const caption=element("p","","small");caption.dataset.caption="";
+      detail.append(controls,element("p","Folded relative brightness (ppm)","small"),chartBox,caption);
+      controls.append(close,full);
+      const selected=element("button","Highlight windows above");selected.onclick=()=>{plot.replaceChildren(timePlot(r.series,c));box.scrollIntoView({behavior:"smooth",block:"start"});};controls.append(selected);
+      const shaped={evidence:{duration_hours:c.duration_hours,period_days:c.period_days},curves:c.curves};
+      const show=v=>{close.setAttribute("aria-pressed",v==="local");full.setAttribute("aria-pressed",v==="global");chart(detail,shaped,v);};
+      close.onclick=()=>show("local");full.onclick=()=>show("global");show("local");card.append(detail);
+    }
+    list.append(card);
+  }
+  blindResult.replaceChildren(box,list,element("p",r.scope,"warn"));
+}
+async function runBlind(){
+ const id=++blindRequest,k=blindQ.value.trim().replace(/^kic\s+/i,"");
+ if(!/^\d{1,9}$/.test(k)||Number(k)<1){blindProgress.textContent="Enter a numeric KIC star ID.";return;}
+ blindResult.replaceChildren();blindProgress.textContent=snapshot?"Loading saved search…":"Searching the brightness measurements…";
+ try{
+  let r;
+  if(snapshot)r=snapshot.__blind__?.[String(Number(k))]||{status:"missing_replay",detail:"This star is not included in the portable replay. Use the Python dashboard after caching its observation."};
+  else {const response=await fetch("/api/run?"+new URLSearchParams({action:"search",q:k}),{cache:"no-store"});r=await response.json();if(!response.ok)throw Error(r.detail);}
+  if(id!==blindRequest)return;renderBlind(r);blindProgress.textContent="Search result for KIC "+k;
+ }catch{if(id===blindRequest)blindProgress.textContent="Search could not finish. Try again.";}
+}
+document.querySelector("#blind-form").addEventListener("submit",e=>{e.preventDefault();runBlind();});
+for(const button of document.querySelectorAll("[data-star]"))button.onclick=()=>{blindQ.value=button.dataset.star;runBlind();};
+</script>
+</main></body></html>
