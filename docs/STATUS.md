@@ -51,3 +51,6 @@ Verified all 42 retained Python tests, nine Node explanation checks, four localh
 
 ## Approval (2026-12-27 UTC)
 Evidence-only checkpoint approved for private feature/evidence-only branch. The next independently reviewed implementation will visualize target-pixel observations and explain what is shown. No source-location result or automatic change to vetting policy has been approved yet.
+
+## Checkpoint and visualization (December 27 UTC)
+Private feature/evidence-only commit 06e4462c verified 213 exact files and published with Logan's approval; main unchanged. Source verification implemented and tested in separate review copy; 12 measured TPFs across five diagnostic hosts, three unavailable. Four observed-image panels, target/peak markers and deterministic explanations, per-quarter selection, failure and checksum warnings. No model changes. See PIXEL-SOURCE.md; Logan signed off on the visualization on December 27; checkpoint designated feature/source-verification. Prior evidence-only branch and main remain unchanged.

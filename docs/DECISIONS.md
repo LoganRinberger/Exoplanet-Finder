@@ -27,3 +27,5 @@
 
 - EXO-017 — Approved 2026-12-27: remove the API conversationalist/local LLM layer. Use CNN and deterministic scientific analyses with accessible, evidence-derived explanations; preserve optional precision checks and historical checkpoints, no new classification thresholds or model training. Target-pixel visual comparison remains the next proposed science feature.
 - EXO-018 — Approved 2026-12-27: save the evidence-only checkpoint to private GitHub before starting an annotated real Kepler target-pixel visualization. Preserve earlier branches and main. Show changes and test results; wait for Logan's sign-off before pushing subsequent modifications. Routine project ZIP deliveries are discontinued unless explicitly requested (Emerald Reborn is the exception).
+
+- EXO-019 — Logan signed off on the tested source verification visualization on 2026-12-27. Preserve it as a new private GitHub checkpoint on feature/source-verification, retaining feature/evidence-only and earlier checkpoints. No model or vetting-policy changes approved by this sign-off.

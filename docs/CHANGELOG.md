@@ -34,3 +34,4 @@
 - 2026-12-27: removed active LLM router and its provider-specific test files; added contextual explanations and Field guide to Transit Lab. Preserved science, prior models and results, and historical checkpoints.
 
 - 2026-12-27: Logan signed off on the evidence-only checkpoint; next approved work is annotated target-pixel visualization. No routine ZIP deliveries; review subsequent changes before pushing.
+- 2026-12-27: Verified private evidence-only checkpoint 06e4462c. Implemented Source verification with actual before/during/after/difference camera pixels, explicit measured/missing states and explanations. Added retrieval/restoration, source calculation, replay, regression checks and comparison figure. Logan signed off December 27; preserve on private feature/source-verification checkpoint.

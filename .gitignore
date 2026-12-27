@@ -5,3 +5,7 @@ new-cache/
 deps/
 rerun/
 *.log
+
+# Reproducible public TPF downloads and local preview
+tpf/
+preview/

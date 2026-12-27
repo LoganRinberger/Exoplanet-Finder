@@ -1,0 +1,13 @@
+kplr007120108-2012179063303_lpd-targ.fits.gz exact SHA-256
+kplr007120108-2012277125453_lpd-targ.fits.gz exact SHA-256
+kplr007120108-2013011073258_lpd-targ.fits.gz exact SHA-256
+kplr004757331-2012179063303_lpd-targ.fits.gz exact SHA-256
+kplr004757331-2013011073258_lpd-targ.fits.gz exact SHA-256
+kplr011904151-2012277125453_lpd-targ.fits.gz exact SHA-256
+kplr011904151-2013011073258_lpd-targ.fits.gz exact SHA-256
+kplr005544903-2012179063303_lpd-targ.fits.gz exact SHA-256
+kplr005544903-2013011073258_lpd-targ.fits.gz exact SHA-256
+kplr003124598-2012179063303_lpd-targ.fits.gz exact SHA-256
+kplr003124598-2012277125453_lpd-targ.fits.gz exact SHA-256
+kplr003124598-2013011073258_lpd-targ.fits.gz exact SHA-256
+12 / 12

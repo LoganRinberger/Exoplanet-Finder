@@ -15,10 +15,12 @@
 @media(max-width:660px){main{width:calc(100% - 24px);margin:14px auto 26px}.topbar{padding:12px;gap:4px;display:block}.brand{font-size:1.12rem}.nav{gap:13px;margin-top:7px}.nav button{min-height:42px;padding:0 2px;font-size:.9rem}.pagehead{display:block;margin-bottom:12px}.searchbox{margin-top:14px;width:100%}.searchbox input{flex:1;width:auto}.workspace{grid-template-columns:minmax(0,1fr)}.library{grid-column:auto}.panel,.card{padding:12px;border-radius:9px}.starlist{gap:5px}.starlist button{font-size:.78rem;padding:5px 8px}.starlist button small{display:none}.stats,.two,.evaluation-panel .stats{grid-template-columns:1fr}.candidate-table th,.candidate-table td{font-size:.73rem;padding:6px 3px}.candidate-table td button{font-size:.73rem;min-height:36px}.candidate-table td:last-child{white-space:normal}.candidate-table th:nth-child(3),.candidate-table td:nth-child(3){display:none}.inspector{scroll-margin-top:12px}.inspector .select{display:flex}.inspector .select button{flex:1}.row input{flex-basis:100%}.row button{flex:1}svg text{font-size:17px}.center-column .chart-plot{margin:10px 0}.metric-list{gap:12px}}
 #use-multi,#use-precision{width:auto;accent-color:#ffb064;vertical-align:middle}.searchbox label{white-space:nowrap}.searchbox{flex-wrap:wrap} @media(max-width:660px){.searchbox{flex-wrap:wrap}}
 .explain{margin-top:16px;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--quiet);overflow-wrap:anywhere}.explain h3{color:var(--violet);margin-bottom:6px}.explain p{margin:8px 0;font-size:.9rem}.explain details{margin:10px 0 0}.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.guide-grid h3{color:var(--violet)}.guide-grid p{margin-top:8px}.guide-grid a{display:inline-block;margin-top:8px}@media(max-width:660px){.guide-grid{grid-template-columns:1fr}}
+.pixel-controls{display:flex;gap:18px;flex-wrap:wrap}.pixel-controls label{display:grid;gap:5px;color:var(--muted);font-size:.86rem}.pixel-controls select{max-width:100%;background:var(--quiet);color:var(--ink);border:1px solid var(--line);padding:10px;border-radius:8px;font:inherit}.pixel-window-diagram{max-height:96px;width:min(640px,100%);margin:4px auto}.pixel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.pixel-card{border:1px solid var(--line);background:var(--quiet);border-radius:9px;padding:12px;min-width:0}.pixel-card.active{border-color:var(--amber);box-shadow:inset 0 0 0 1px var(--amber)}.pixel-card svg{max-height:300px;margin:auto}.pixel-card p{font-size:.87rem}.pixel-card svg rect[tabindex]:focus{outline:none;stroke:white;stroke-width:3}.pixel-steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pixel-steps button[aria-pressed=true]{background:var(--active);border-color:var(--amber);color:var(--amber)}.pixel-legend{display:flex;align-items:center;flex-wrap:wrap;gap:13px;color:var(--muted);font-size:.84rem;margin:8px 0}.pixel-legend b{font-size:1.08rem;color:var(--amber)}.pixel-legend strong{color:white}.pixel-ramp{display:inline-block;width:95px;height:10px;border-radius:2px;background:linear-gradient(90deg,#1e2029,#fff1bb)}.pixel-diverge{background:linear-gradient(90deg,#8880ff,#23222b,#ffac60)}.pixel-readout{min-height:3.25rem;padding:9px;border:1px solid var(--line);background:var(--quiet);border-radius:8px;margin-top:10px}.pixel-explain{color:var(--ink);font-size:.97rem;min-height:3rem;margin:8px 0}.pixel-compact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.pixel-compact .stat{padding:10px}.nav{flex-wrap:wrap}
+@media(min-width:1180px){.pixel-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.pixel-card svg{max-height:185px}.pixel-card h3{font-size:.98rem}}@media(max-width:660px){.pixel-grid{grid-template-columns:1fr}.pixel-compact{grid-template-columns:1fr 1fr}.pixel-controls{display:grid}.pixel-card svg{max-height:260px}}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="brand"><span class="orbit-mark" aria-hidden="true"></span>Exoplanet Finder</div><nav class="nav" aria-label="Analysis mode"><button id="mode-blind" aria-pressed="true">Discovery</button><button id="mode-vet" aria-pressed="false">Known signals</button><button id="mode-eval" aria-pressed="false">Evaluation</button><button id="mode-guide" aria-pressed="false">Field guide</button></nav><span class="meta">TRANSIT LAB / KEPLER Q13–15</span></header>
+<header class="topbar"><div class="brand"><span class="orbit-mark" aria-hidden="true"></span>Exoplanet Finder</div><nav class="nav" aria-label="Analysis mode"><button id="mode-blind" aria-pressed="true">Discovery</button><button id="mode-vet" aria-pressed="false">Known signals</button><button id="mode-eval" aria-pressed="false">Evaluation</button><button id="mode-pixel" aria-pressed="false">Source verification</button><button id="mode-guide" aria-pressed="false">Field guide</button></nav><span class="meta">TRANSIT LAB / KEPLER Q13–15</span></header>
 <main><div id="vet-panel" class="vet-wrap" hidden><div class="pagehead"><div><h1>Known signals</h1><p class="lead">Check NASA’s catalog and vet an identified transit.</p></div><span class="tag" id="vet-mode-label"></span></div><section class="card" aria-labelledby="controls"><h2 id="controls">Choose a target</h2>
 <form id="search"><label for="q" class="help">Kepler name, KOI signal ID, or KIC star ID</label><div class="row"><input id="q" name="q" required maxlength="100" value="Kepler-10 b" autocomplete="off" spellcheck="false"><button type="submit" value="vet" class="primary" id="vet">Vet signal</button><button type="submit" value="list" id="list">List signals</button></div></form>
 <p class="help" id="input-help">List signals checks the saved catalog only. Vet signal reads the saved observation and scores one signal.</p>
@@ -47,6 +49,13 @@
 </section>
 <section class="panel evaluation-panel"><p class="eyebrow">Original known-signal CNN benchmark</p><h2>42 held-out stars</h2><div class="stats"><div class="stat"><span class="eyebrow">Correct classifications</span><strong>34 / 42</strong><small>81% in this pilot only.</small></div><div class="stat"><span class="eyebrow">Confirmed planets labeled correctly</span><strong>22 / 23</strong><small>One missed planet.</small></div><div class="stat"><span class="eyebrow">Eclipses labeled incorrectly</span><strong>7 / 19</strong><small>False-positive classifications.</small></div></div><p class="help">These observations were scored at known catalog timings. This is not blind-search accuracy or a probability calibration.</p></section>
 </div>
+<div id="pixel-panel" hidden>
+  <div class="pagehead"><div><p class="eyebrow">TRANSIT LAB / SOURCE VERIFICATION</p><h1>Where did the light disappear?</h1><p class="lead">Compare actual Kepler camera pixels before, during and after repeated predicted dips. Then isolate which pixels lost light.</p></div><span class="tag">EXPLORATORY · REAL KEPLER TPF</span></div>
+  <section class="card"><div class="pixel-controls"><label>Signal <select id="pixel-star" aria-label="Pixel comparison signal"></select></label><label>Observation quarter <select id="pixel-quarter" aria-label="Pixel observation quarter"><option value="13">Q13</option><option value="14">Q14</option><option value="15" selected>Q15</option></select></label></div><p id="pixel-timing" class="help"></p><p id="pixel-availability" role="status" class="help"></p></section>
+  <div id="pixel-results"></div>
+  <section class="card"><h2>How to interpret this</h2><p class="help">A dip caused by the intended star should generally remove light near its catalog position. A different star in the same camera stamp can also dim and mimic a transit. A peak away from the crosshair is a reason to investigate, not proof of contamination. Kepler pixels cover roughly four arcseconds each; a full pixel-response-function fit, calibrated uncertainty, and independent observations are needed for localization. Even a centered dip can be a stellar eclipse.</p><p class="help">No change has been made to the CNN or the existing vetting decision. The data below are diagnostic examples, not a new accuracy benchmark.</p><p class="help"><a href="https://spacetelescope.github.io/mast_notebooks/notebooks/Kepler/plotting_images_from_tpf/plotting_images_from_tpf.html">MAST: how target-pixel files work</a> · <a href="https://arxiv.org/html/1303.0052">Kepler difference-imaging methodology</a></p></section>
+</div>
+<script id="pixel-replay" type="application/json">null</script>
 <div id="guide-panel" class="eval-wrap" hidden><div class="pagehead"><div><h1>Field guide</h1><p class="lead">How to read Transit Lab. The calculations and explanations are local, deterministic, and independent of any conversational AI.</p></div></div>
 <section class="panel"><h2>From starlight to a candidate</h2><p class="help">1. Read real Kepler brightness observations. 2. Filter unreliable measurements and remove slow brightness changes. 3. Search for repeating dips. 4. Fold the signal to compare repeated events. 5. Score its shape using a CNN. 6. Inspect physical warning signs and evidence. A candidate is not a confirmed planet.</p></section>
 <div class="guide-grid">
@@ -238,7 +247,7 @@ const blindQ=document.querySelector("#blind-q"), blindResult=document.querySelec
 document.querySelector("#blind-help").textContent=snapshot?"Saved search runs only. Select any of the eight example stars.":"Search scans saved observations; it does not download a missing FITS file. A run may take several seconds.";
 let blindRequest=0, loadedBlind=false, loadedVet=false;
 function switchMode(mode){
-  for(const [name,button,panel] of [["blind","#mode-blind","#blind-panel"],["vet","#mode-vet","#vet-panel"],["eval","#mode-eval","#eval-panel"],["guide","#mode-guide","#guide-panel"]]){
+  for(const [name,button,panel] of [["blind","#mode-blind","#blind-panel"],["vet","#mode-vet","#vet-panel"],["eval","#mode-eval","#eval-panel"],["guide","#mode-guide","#guide-panel"],["pixel","#mode-pixel","#pixel-panel"]]){
     document.querySelector(panel).hidden=mode!==name;
     document.querySelector(button).setAttribute("aria-pressed",mode===name);
   }
@@ -315,6 +324,7 @@ function renderBlind(r){
       close.onclick=()=>show("local");full.onclick=()=>show("global");show("local");
     }else inspector.append(element("p","No folded curve available for this candidate.","help"));
     inspector.append(explanationPanel(candidateExplanation(c,r)));
+    openPixelCandidate(r,c);
     inspector.append(element("p","Candidate, not a confirmed planet. CNN score is not a probability; BLS strength is not a calibrated significance.","small"));
     if(viaUser&&window.matchMedia("(max-width:660px)").matches)inspector.scrollIntoView({behavior:"smooth",block:"start"});
   }
@@ -348,6 +358,86 @@ document.querySelector("#use-multi").addEventListener("change",e=>{if(!e.target.
 document.querySelector("#blind-form").addEventListener("submit",e=>{e.preventDefault();runBlind();});
 for(const button of document.querySelectorAll("[data-star]"))button.onclick=()=>{blindQ.value=button.dataset.star;runBlind();};
 for(const b of document.querySelectorAll("[data-precision-star]"))b.onclick=()=>{blindQ.value=b.dataset.precisionStar;document.querySelector("#use-multi").checked=true;document.querySelector("#use-precision").checked=true;runBlind();};
+// Saved measurements, not images generated by AI.
+const pixelData=JSON.parse(document.querySelector("#pixel-replay").textContent)||{};
+const pixelStar=document.querySelector("#pixel-star"),pixelQuarter=document.querySelector("#pixel-quarter"),pixelResults=document.querySelector("#pixel-results");
+const pixelStages=[
+ ["before","1 · Before the dip","View normal brightness immediately before the predicted dip. All three brightness panels share the same color scale."],
+ ["during","2 · During the dip","The star's light drops only slightly. A raw brightness image usually looks almost identical, even for a real transit."],
+ ["after","3 · After the dip","The adjacent post-dip brightness helps account for slow changes. Before and after data bracket the same repeated events."],
+ ["difference","4 · Missing light","Interpolate the before/after baseline at the dip time, then subtract the during image. Orange shows lost light; violet shows an apparent gain. The target marker is calculated from the FITS sky-coordinate metadata."]
+];
+for(const [k,v] of Object.entries(pixelData)){const opt=element("option",v.title);opt.value=k;pixelStar.append(opt);}
+if(pixelData["7120108"])pixelStar.value="7120108";
+let pixelStep=3;
+function mix(a,b,f){return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*Math.max(0,Math.min(1,f)))).join(",")+")";}
+function pixelColor(v,diff,min,max){
+ if(v===null)return "#34333b";
+ if(diff){const x=v/Math.max(1e-12,max);return mix([35,34,43],x>=0?[255,172,96]:[136,128,255],Math.abs(x));}
+ return mix([30,32,41],[255,241,187],(v-min)/Math.max(1e-12,max-min));
+}
+function drawPixelMap(r,key,min,max,readout){
+ const rows=r[key],H=rows.length,W=rows[0].length,scale=28,ox=20,oy=16;
+ const view=svg("svg",{viewBox:`0 0 ${W*scale+40} ${H*scale+36}`,role:"group","aria-label":key+" observed pixel map"});
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const val=rows[y][x],rx=ox+x*scale,ry=oy+(H-1-y)*scale;
+  const cell=svg("rect",{x:rx,y:ry,width:scale,height:scale,fill:pixelColor(val,key==="difference",min,max),stroke:r.aperture[y][x]?"#9c9aab":"#23222b","stroke-width":r.aperture[y][x]?1.2:.6,tabindex:0,role:"button","aria-label":`Pixel ${x}, ${y}: ${val===null?"Not recorded":val.toFixed(3)+" electrons per second"}`});
+  const desc=()=>{const se=r.difference_sem[y][x];readout.textContent=`${key} · pixel (column ${x}, row ${y}): ${val===null?"not recorded":val.toFixed(3)+" e⁻/s"}${key==="difference"&&se!==null?" · event scatter SEM "+se.toFixed(3)+" e⁻/s":""}${r.aperture[y][x]?" · inside pipeline aperture":""}`;};
+  cell.append(svg("title",{},`Pixel (${x},${y}): ${val===null?"not recorded":val.toFixed(3)+" e⁻/s"}`));
+  cell.addEventListener("mouseenter",desc);cell.addEventListener("focus",desc);cell.addEventListener("click",desc);cell.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();desc();}});
+  view.append(cell);
+ }
+ const tx=ox+(r.target.x+.5)*scale,ty=oy+(H-r.target.y-.5)*scale;
+ view.append(svg("circle",{cx:tx,cy:ty,r:9,fill:"none",stroke:"#fff","stroke-width":2,"pointer-events":"none"}),svg("path",{d:`M ${tx-12} ${ty} h24 M ${tx} ${ty-12} v24`,stroke:"#fff","stroke-width":1.5,"pointer-events":"none"}));
+ if(key==="difference"){view.append(svg("rect",{x:ox+r.peak.x*scale+2,y:oy+(H-1-r.peak.y)*scale+2,width:scale-4,height:scale-4,fill:"none",stroke:"#fff","stroke-width":2,"stroke-dasharray":"4 2","pointer-events":"none"}));}
+ view.append(svg("text",{x:ox+W*scale/2,y:oy+H*scale+13,"text-anchor":"middle","font-size":9},"Detector columns →"),svg("text",{x:9,y:oy+H*scale/2,transform:`rotate(-90 9 ${oy+H*scale/2})`,"text-anchor":"middle","font-size":9},"Detector rows →"));
+ return view;
+}
+function windowDiagram(){
+ const v=svg("svg",{viewBox:"0 0 420 78",class:"pixel-window-diagram",role:"img","aria-label":"Timing window schematic: before, during and after intervals relative to predicted midpoint"});
+ const xx=x=>210+x*84;
+ const blocks=[[-2,-.75,"Before","#8880ff"],[-.5,.5,"During","#ffb064"],[.75,2,"After","#8880ff"]];
+ for(const [lo,hi,name,color] of blocks){v.append(svg("rect",{x:xx(lo),y:12,width:xx(hi)-xx(lo),height:25,fill:color,opacity:.8,rx:3}),svg("text",{x:xx((lo+hi)/2),y:28,"text-anchor":"middle",style:"fill:#18171b;font-weight:bold;font-size:11px"},name));}
+ v.append(svg("line",{x1:xx(-2),x2:xx(2),y1:46,y2:46,stroke:"#aaa4ab"}));
+ for(const x of [-2,-1,0,1,2])v.append(svg("text",{x:xx(x),y:59,"text-anchor":"middle",style:"font-size:10px"},String(x)));
+ v.append(svg("text",{x:210,y:74,"text-anchor":"middle",style:"font-size:10px"},"Transit durations from predicted midpoint · timing schematic"));
+ return v;
+}
+function renderPixels(){
+ pixelResults.replaceChildren();const s=pixelData[pixelStar.value];
+ if(!s){document.querySelector("#pixel-availability").textContent="No saved pixel comparisons. Run the documented retrieval/export flow.";return;}
+ const q=pixelQuarter.value,r=s.quarters[q];
+ document.querySelector("#pixel-timing").textContent=`${s.timing} · period ${s.period_days.toFixed(5)} days · duration ${s.duration_hours.toFixed(2)} hours.`;
+ for(const o of pixelQuarter.options){const x=s.quarters[o.value];o.textContent="Q"+o.value+(x?.status==="measured"?" · measured":" · unavailable");}
+ document.querySelector("#pixel-availability").textContent=r?.status==="measured"?`Q${q}: ${r.events} matched dips · ${r.shape[1]} × ${r.shape[0]} recorded stamp.`:"Q"+q+": no usable comparison.";
+ if(!r||r.status!=="measured"){pixelResults.append(element("p",r?.status==="insufficient_data"?`Only ${r.events} complete events. At least five are required; no image is drawn.`:"No saved target-pixel observation for this quarter. "+(r?.reason||"No retrieval record."),"warn"));return;}
+ const card=element("section","","card");card.append(element("h2","Follow the signal"),element("p","These are averages from the same matched events, not a video of the planet. The colored bands below show which observations contribute to each frame.","help"));
+ const buttons=element("div","","pixel-steps"),explain=element("p","","pixel-explain"),grid=element("div","","pixel-grid"),readout=element("p","Select or hover over a pixel to read its measured brightness.","pixel-readout");readout.setAttribute("aria-live","polite");
+ const stats=element("div","","pixel-compact");stats.append(stat("Matched dips",String(r.events),r.cadences.join(" / ")+" before / during / after cadences"),stat("Peak missing light",r.peak.loss.toFixed(2)+" e⁻/s","Descriptive loss/SEM "+r.peak.descriptive_strength.toFixed(1)),stat("Peak to target",r.peak.distance_pixels.toFixed(2)+" px",r.peak.distance_arcsec.toFixed(2)+" arcsec; coarse pixel distance"));
+ const normal=["before","during","after"].flatMap(k=>r[k].flat()).filter(Number.isFinite),diff=r.difference.flat().filter(Number.isFinite),min=Math.min(...normal),max=Math.max(...normal),dmax=Math.max(...diff.map(Math.abs));
+ const panels=[],steps=[];
+ for(const [i,[key,title,copy]] of pixelStages.entries()){
+  const box=element("article","","pixel-card"),b=element("button",title);b.type="button";steps.push(b);buttons.append(b);panels.push(box);
+  box.append(element("h3",title),drawPixelMap(r,key,key==="difference"?-dmax:min,key==="difference"?dmax:max,readout),element("p",copy,"help"));
+  b.onclick=()=>{pixelStep=i;highlight();};grid.append(box);
+ }
+ function highlight(){steps.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===pixelStep)));panels.forEach((p,i)=>p.classList.toggle("active",i===pixelStep));explain.textContent=pixelStages[pixelStep][2];}
+ const legend=element("div","","pixel-legend");legend.append(element("span","⊕ Target position"),element("span","⬚ Peak loss pixel (difference only)"),element("span","Gray outlines: pipeline aperture"),element("span","Gray fill: not recorded"));
+ const ranges=element("div","","pixel-legend");ranges.append(element("span","Brightness "+min.toFixed(1)+" → "+max.toFixed(1)+" e⁻/s"),element("i","","pixel-ramp"),element("span","Difference −"+dmax.toFixed(2)+" → +"+dmax.toFixed(2)+" e⁻/s"),element("i","","pixel-ramp pixel-diverge"));
+ const source=element("a","Original MAST target-pixel FITS");source.href=r.url;source.target="_blank";source.rel="noopener";
+ card.append(buttons,explain,grid,legend,ranges,readout,stats,windowDiagram());
+ card.append(element("p",`Brightest positive loss pixel is ${r.peak.distance_pixels.toFixed(2)} pixels from the catalog target. ${r.peak.loss<=0||r.peak.descriptive_strength<3?"The measured peak is weak or not positive, so the location is inconclusive.":"This is an exploratory pixel peak, not a subpixel source fit. Compare quarters and seek stronger evidence before assigning the cause."}`,"warn"));
+ if(r.hdu_checksum_results?.some(x=>x===0))card.append(element("p","Archive integrity note: the downloaded gzip passed CRC and the file identity and SHA-256 were recorded, but one or more FITS header CHECKSUM validations failed (cause unknown). Treat this replay as exploratory.","help"));
+ card.append(source,element("p",r.filename+" · SHA-256 "+r.sha256,"small"));pixelResults.append(card);highlight();
+}
+pixelStar.onchange=renderPixels;pixelQuarter.onchange=renderPixels;
+document.querySelector("#mode-pixel").onclick=()=>{switchMode("pixel");renderPixels();};
+function openPixelCandidate(r,c){
+ const s=pixelData[String(r.kic)];
+ if(!s||!s.timing.startsWith("Saved timing-blind")||Math.abs(s.period_days-c.period_days)>1e-8||Math.abs(s.epoch_bkjd-c.epoch_bkjd)>1e-7||Math.abs(s.duration_hours-c.duration_hours)>1e-8)return;
+ const b=element("button","Visualize where the light disappeared");b.type="button";b.onclick=()=>{pixelStar.value=String(r.kic);switchMode("pixel");renderPixels();window.scrollTo(0,0);};inspector.append(b);
+}
+
 switchMode("blind");
 </script>
 </main></body></html>

@@ -22,3 +22,5 @@
 - Consistent training experiment: exact 647-observation hash manifest, 244-host frozen cohort, 8-host frozen blind audit, prepared folds, initial/corrected weights, metrics, integrity failure evidence, tests and comparison chart. Public raw files can be restored via restore_consistent.py; the packaged demo contains the earlier diagnostic FITS subset, not all 647 acquisitions.
 
 - Precision hard-negative experiment: new catalog snapshot and exact source query, frozen 144-host cohort plus blind audit subset, 384 byte-exact public FITS saved as twelve private quarter-part ZIPs, feature reports, model/threshold hashes, tests, comparison figure and portable replay. Full raw snapshot restored with restore_precision.py or extracting 12 archives into project root.
+
+- Source verification: results/pixel_download.json records MAST TPF URLs and SHA-256, results/pixel_replay.json exact measured arrays, examples/Transit-Lab-Pixel-Comparison.png benchmark illustration, examples/Exoplanet-Finder-Source-Verification.html offline replay; see PIXEL-SOURCE.md. Restore originals with restore_pixels.py. No generated images or simulation used for astronomy evidence.

@@ -114,3 +114,6 @@ The separate candidate CNN uses only gap-aware, multi-quarter training folds. Th
 
 ## Precision vetting experiment
 Select Precision vetting in Discovery (Q13–15), then choose a Vetting example. New classifier uses fixed CNN output and measured evidence; separate calibrated thresholds yield promising, likely false positive or needs further investigation. The strict hybrid policy advanced zero planets on its initial frozen test, so it is deliberately experimental. The previous modes remain unchanged. CLI: python precision_search.py NUMERIC_KIC. Reproduce downloaded data with python restore_precision.py. See docs/PRECISION-VETTER.md and the Evaluation tab.
+
+### Source verification (approved checkpoint)
+Open **Source verification** to compare real Kepler target-pixel observations before, during and after predicted dips, then inspect the difference map. It provides a coarse peak-to-catalog-target distance, not a calibrated source-location verdict. Twelve measured observations, three missing quarters; archive FITS CHECKSUM warnings are shown. No effect on CNN weights or existing vetting results. See [source verification](docs/PIXEL-SOURCE.md).

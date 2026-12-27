@@ -1,0 +1,12 @@
+test_all_missing_pixels_rejected (test_pixel_source.PixelTests.test_all_missing_pixels_rejected) ... ok
+test_bad_quality_excludes_entire_cadences (test_pixel_source.PixelTests.test_bad_quality_excludes_entire_cadences) ... ok
+test_dip_recovers_pixel_and_linear_baseline (test_pixel_source.PixelTests.test_dip_recovers_pixel_and_linear_baseline) ... ok
+test_fewer_than_five_events_do_not_render (test_pixel_source.PixelTests.test_fewer_than_five_events_do_not_render) ... ok
+test_overlap_and_nonfinite_rejected (test_pixel_source.PixelTests.test_overlap_and_nonfinite_rejected) ... ok
+test_real_archive_source_and_numeric_replay (test_pixel_source.PixelTests.test_real_archive_source_and_numeric_replay) ... ok
+test_snapshot_embedded_no_provider (test_pixel_source.PixelTests.test_snapshot_embedded_no_provider) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.576s
+
+OK

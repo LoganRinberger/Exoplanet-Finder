@@ -16,6 +16,16 @@ SEARCH_EXAMPLES = ("11904151", "3547091", "5773121", "11754553", "7097965",
                    "3337351", "9049673", "10232123")
 
 
+def page_with_pixels():
+    """Embed only the saved real-data comparisons; no network/model calls."""
+    text = PAGE.read_text(encoding="utf-8")
+    snapshot = ROOT / "results/pixel_replay.json"
+    if snapshot.exists():
+        data = json.dumps(json.loads(snapshot.read_text()),allow_nan=False,separators=(",",":")).replace("<","\\u003c")
+        text = text.replace('<script id="pixel-replay" type="application/json">null</script>',
+                            '<script id="pixel-replay" type="application/json">'+data+'</script>')
+    return text
+
 def analyze(action, query, cache=ROOT / "cache", weights=ROOT / "results/transit_cnn.npz"):
     query = query.strip()
     if not query or len(query) > 100 or action not in {"list", "vet", "search", "multi", "precision"}:
@@ -49,7 +59,7 @@ def export_replay(path):
         scans = list(pool.map(lambda k: analyze("search",k), SEARCH_EXAMPLES))
     snapshot["__blind__"] = dict(zip(SEARCH_EXAMPLES, scans))
     text = json.dumps(snapshot, allow_nan=False).replace("<", "\\u003c")
-    path.write_text(PAGE.read_text(encoding="utf-8").replace(
+    path.write_text(page_with_pixels().replace(
         '<script id="replay" type="application/json">null</script>',
         f'<script id="replay" type="application/json">{text}</script>'), encoding="utf-8")
 
@@ -75,7 +85,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_error(403)
         url = urlsplit(self.path)
         if url.path == "/":
-            return self.respond(200, PAGE.read_bytes(), "text/html; charset=utf-8")
+            return self.respond(200, page_with_pixels().encode("utf-8"), "text/html; charset=utf-8")
         if url.path != "/api/run":
             return self.send_error(404)
         try:
