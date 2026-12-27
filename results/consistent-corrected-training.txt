@@ -1,0 +1,78 @@
+Removed old diagnostic host [3547091]
+439 0.4308898685367698 59
+20261222 0.42087828707355984 53
+20261223 0.4173372783544824 41
+{
+  "original": {
+    "roc_auc": 0.7238095238095238,
+    "average_precision": 0.646206769421055,
+    "accuracy": 0.6896551724137931,
+    "balanced_accuracy": 0.6976190476190476,
+    "precision": 0.6190476190476191,
+    "recall": 0.9285714285714286,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        7,
+        8
+      ],
+      [
+        1,
+        13
+      ]
+    ]
+  },
+  "prior_multi": {
+    "roc_auc": 0.7571428571428571,
+    "average_precision": 0.6787288108716679,
+    "accuracy": 0.6206896551724138,
+    "balanced_accuracy": 0.6261904761904762,
+    "precision": 0.5789473684210527,
+    "recall": 0.7857142857142857,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        7,
+        8
+      ],
+      [
+        3,
+        11
+      ]
+    ]
+  },
+  "consistent_corrected": {
+    "roc_auc": 0.8761904761904762,
+    "average_precision": 0.8764998028196787,
+    "accuracy": 0.6551724137931034,
+    "balanced_accuracy": 0.6642857142857144,
+    "precision": 0.5909090909090909,
+    "recall": 0.9285714285714286,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        6,
+        9
+      ],
+      [
+        1,
+        13
+      ]
+    ]
+  },
+  "linear_corrected": {
+    "roc_auc": 0.8476190476190476,
+    "average_precision": 0.8597126286412,
+    "accuracy": 0.6206896551724138,
+    "balanced_accuracy": 0.6309523809523809,
+    "precision": 0.5652173913043478,
+    "recall": 0.9285714285714286,
+    "confusion_matrix_rows_true_0_1": [
+      [
+        5,
+        10
+      ],
+      [
+        1,
+        13
+      ]
+    ]
+  }
+}

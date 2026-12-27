@@ -1,0 +1,4668 @@
+[
+  {
+    "kepid": 5942808,
+    "koi": "K02250.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7418554126324721,
+      "log_depth_ppm": 5.761221520060838,
+      "primary_strength": 8.59883451224101,
+      "odd_even_strength": 1.483797664707088,
+      "secondary_ratio": 0.19073279341952784,
+      "secondary_strength": 1.7136744092273801,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.7191011235955056,
+      "centroid_strength": 6.324930772072668,
+      "centroid_quarters": 2.0,
+      "event_count": 267.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 14,
+        "events": 129,
+        "depth_ppm": 345.3756392063356,
+        "strength": 5.600270370401097
+      },
+      {
+        "quarter": 15,
+        "events": 138,
+        "depth_ppm": 316.52718367658485,
+        "strength": 6.969905408498843
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -30.48519690301843,
+        "strength": -0.7494056577249559,
+        "events": 269
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 60.41198270623216,
+        "strength": 1.7136744092273801,
+        "events": 267
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -66.03664073331905,
+        "strength": -1.7452945924385581,
+        "events": 272
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 34.12797252355659,
+        "strength": 0.9705552501373255,
+        "events": 265
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 41.47208116506151,
+        "strength": 0.9522763254888199,
+        "events": 273
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 14,
+        "events": 129,
+        "shift_x_millipixel": 0.042640923311410006,
+        "shift_y_millipixel": 0.09603622663689748,
+        "strength": 3.919513190860337
+      },
+      {
+        "quarter": 15,
+        "events": 138,
+        "shift_x_millipixel": 0.10261887535989445,
+        "shift_y_millipixel": 0.14965090275609327,
+        "strength": 6.324930772072668
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0059/005942808/kplr005942808-2012277125453_llc.fits",
+        "sha256": "876d70a688f46f99d17a81a030a7bd7f4994058f0cde9136b777c96f808b0501",
+        "samples": 4102,
+        "noise_ppm": 853.760872174406,
+        "retained": 4102,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0059/005942808/kplr005942808-2013011073258_llc.fits",
+        "sha256": "079a2c0c147789f525859d157c13b26549fd6ccb2dc1f1e78a2b35189632182e",
+        "samples": 4249,
+        "noise_ppm": 618.4978690765516,
+        "retained": 4249,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 13,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr005942808-2012179063303_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 0.626281766,
+      "epoch_bkjd": 131.90594,
+      "duration_hours": 1.1812
+    },
+    "primary_depth_ppm": 316.736213123836,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 9967771,
+    "koi": "K01875.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6833700834574536,
+      "log_depth_ppm": 5.019255203231007,
+      "primary_strength": 11.932891232707398,
+      "odd_even_strength": 2.1300144708433395,
+      "secondary_ratio": 0.05861336448127635,
+      "secondary_strength": 0.7019177847089062,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.7284345047923323,
+      "centroid_strength": 2.590819535111811,
+      "centroid_quarters": 2.0,
+      "event_count": 313.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 154,
+        "depth_ppm": 137.99380228082802,
+        "strength": 7.879224358350931
+      },
+      {
+        "quarter": 14,
+        "events": 159,
+        "depth_ppm": 164.78465513086738,
+        "strength": 9.42312717444271
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -36.76123503398854,
+        "strength": -3.4276335814572794,
+        "events": 319
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -26.28964108977727,
+        "strength": -2.3073535702254375,
+        "events": 312
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 8.809505165074949,
+        "strength": 0.7019177847089062,
+        "events": 313
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 4.523246200427433,
+        "strength": 0.3931790064630633,
+        "events": 319
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -38.871804105444774,
+        "strength": -3.3972978442437975,
+        "events": 319
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 154,
+        "shift_x_millipixel": -0.015704986367381935,
+        "shift_y_millipixel": 0.02892859072289866,
+        "strength": 1.5891047683438624
+      },
+      {
+        "quarter": 14,
+        "events": 159,
+        "shift_x_millipixel": -0.032388557769991166,
+        "shift_y_millipixel": 0.04951246046402957,
+        "strength": 2.590819535111811
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009967771/kplr009967771-2012179063303_llc.fits",
+        "sha256": "4b32b775b1927218ed68d80ac5bffb8314ba8e20218433d8a60b59846c519728",
+        "samples": 3881,
+        "noise_ppm": 268.797628760872,
+        "retained": 3881,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009967771/kplr009967771-2012277125453_llc.fits",
+        "sha256": "82a47893905412e5816d04256bc031295e18a4aa0176b50d08fe0781b83955bc",
+        "samples": 4024,
+        "noise_ppm": 264.5602463698394,
+        "retained": 4024,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr009967771-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 0.53835407,
+      "epoch_bkjd": 131.64999,
+      "duration_hours": 1.5044999999999997
+    },
+    "primary_depth_ppm": 150.29857512938173,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7826620,
+    "koi": "K04268.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7459766459052461,
+      "log_depth_ppm": 4.650653201140736,
+      "primary_strength": 5.08381718217836,
+      "odd_even_strength": 0.3691915231728513,
+      "secondary_ratio": 0.5304642275843615,
+      "secondary_strength": 2.743169489420915,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.6015037593984962,
+      "centroid_strength": 2.076768821514655,
+      "centroid_quarters": 3.0,
+      "event_count": 266.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 89,
+        "depth_ppm": 100.12195145858715,
+        "strength": 2.627619116438568
+      },
+      {
+        "quarter": 14,
+        "events": 77,
+        "depth_ppm": 89.38084892162746,
+        "strength": 2.254777942949197
+      },
+      {
+        "quarter": 15,
+        "events": 100,
+        "depth_ppm": 119.39864554047497,
+        "strength": 3.78067851656511
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -34.35205983542966,
+        "strength": -1.6988250823803377,
+        "events": 286
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 15.366278937140043,
+        "strength": 0.8404211956340086,
+        "events": 280
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -56.68295501781717,
+        "strength": -2.8268190758256324,
+        "events": 263
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -31.027020080065526,
+        "strength": -1.4106852432037849,
+        "events": 279
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 54.98437988227245,
+        "strength": 2.743169489420915,
+        "events": 287
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 89,
+        "shift_x_millipixel": 0.037562354350484384,
+        "shift_y_millipixel": 0.05130920345663981,
+        "strength": 2.076768821514655
+      },
+      {
+        "quarter": 14,
+        "events": 77,
+        "shift_x_millipixel": -0.04452139006616562,
+        "shift_y_millipixel": -0.0035757974785610713,
+        "strength": 0.6715020730515127
+      },
+      {
+        "quarter": 15,
+        "events": 100,
+        "shift_x_millipixel": -0.0268622349750558,
+        "shift_y_millipixel": 0.07885549148056725,
+        "strength": 1.6743772792370764
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007826620/kplr007826620-2012179063303_llc.fits",
+        "sha256": "ac0367528a24593d227117af2576116984fb83b671189612638f79dcda95d57c",
+        "samples": 3962,
+        "noise_ppm": 415.59085669690495,
+        "retained": 3962,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007826620/kplr007826620-2012277125453_llc.fits",
+        "sha256": "f4f2d8d63e2dbf12a90603732be33ad275b4d40002378b1d08b7d3cfb0f7463e",
+        "samples": 3676,
+        "noise_ppm": 471.9756286344941,
+        "retained": 3676,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0078/007826620/kplr007826620-2013011073258_llc.fits",
+        "sha256": "c952fc7774719b44ee85addc5cbadb3ec931795794b8bc047d5c61285b0e14fa",
+        "samples": 4160,
+        "noise_ppm": 405.7764636386587,
+        "retained": 4160,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.849906734,
+      "epoch_bkjd": 131.6741,
+      "duration_hours": 1.141
+    },
+    "primary_depth_ppm": 103.65332292558426,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 10057494,
+    "koi": "K03234.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.5752383346843717,
+      "log_depth_ppm": 3.2869914108564635,
+      "primary_strength": 3.3465227118478005,
+      "odd_even_strength": 1.6871512089913778,
+      "secondary_ratio": 0.49851842620186543,
+      "secondary_strength": 1.7411193046672944,
+      "quarter_agreement": 0.3333333333333333,
+      "event_agreement": 0.660377358490566,
+      "centroid_strength": 3.700431491121339,
+      "centroid_quarters": 3.0,
+      "event_count": 106.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Primary dip not consistently supported in at least two quarters"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 35,
+        "depth_ppm": 56.9173778643961,
+        "strength": 4.481811566808853
+      },
+      {
+        "quarter": 14,
+        "events": 34,
+        "depth_ppm": 6.674709339044016,
+        "strength": 0.4644511377419731
+      },
+      {
+        "quarter": 15,
+        "events": 37,
+        "depth_ppm": 11.943530195512864,
+        "strength": 1.302836475998289
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 7.911614451572291,
+        "strength": 1.2065529847818128,
+        "events": 109
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 12.842944296931336,
+        "strength": 1.7411193046672944,
+        "events": 111
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -6.939890185797548,
+        "strength": -0.7453372274736634,
+        "events": 113
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -12.921038400115492,
+        "strength": -1.7064986704520448,
+        "events": 111
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -9.416334150053052,
+        "strength": -1.1149280417234806,
+        "events": 108
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 35,
+        "shift_x_millipixel": -0.0009883776783681242,
+        "shift_y_millipixel": -0.06906655568172937,
+        "strength": 3.700431491121339
+      },
+      {
+        "quarter": 14,
+        "events": 34,
+        "shift_x_millipixel": 0.010357627957091609,
+        "shift_y_millipixel": 0.036915912517088145,
+        "strength": 1.1365852955438167
+      },
+      {
+        "quarter": 15,
+        "events": 37,
+        "shift_x_millipixel": 0.05857596647729224,
+        "shift_y_millipixel": -0.015600025733419898,
+        "strength": 2.825010987281533
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010057494/kplr010057494-2012179063303_llc.fits",
+        "sha256": "25e6428c6fefc861d27c30b00faded2cd58c5a14c8278d32cea42761eac836ae",
+        "samples": 3828,
+        "noise_ppm": 205.23084521587606,
+        "retained": 3828,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010057494/kplr010057494-2012277125453_llc.fits",
+        "sha256": "d8113b568b524bf6a92693ef5f11f97c2248794cbfe0465e7703cc338d31a8ee",
+        "samples": 3768,
+        "noise_ppm": 255.11594541125322,
+        "retained": 3768,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010057494/kplr010057494-2013011073258_llc.fits",
+        "sha256": "17a163137bb7ea33726c7bf44e7730a41beb38f2dac60006d53c5721c91b9d5d",
+        "samples": 4024,
+        "noise_ppm": 209.646339030786,
+        "retained": 4024,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 2.41810158,
+      "epoch_bkjd": 132.38894,
+      "duration_hours": 2.144
+    },
+    "primary_depth_ppm": 25.762225871528432,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7604328,
+    "koi": "K02458.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7697477023253355,
+      "log_depth_ppm": 5.474762096066256,
+      "primary_strength": 7.839549370862198,
+      "odd_even_strength": 0.6944718527257897,
+      "secondary_ratio": 0.34374215729528934,
+      "secondary_strength": 2.418192492207418,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.8117647058823529,
+      "centroid_strength": 3.956641498048416,
+      "centroid_quarters": 3.0,
+      "event_count": 85.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 30,
+        "depth_ppm": 222.3387917732189,
+        "strength": 3.6545736080444957
+      },
+      {
+        "quarter": 14,
+        "events": 27,
+        "depth_ppm": 287.4471162037095,
+        "strength": 6.838846366239592
+      },
+      {
+        "quarter": 15,
+        "events": 28,
+        "depth_ppm": 231.83541703492017,
+        "strength": 4.625127203351304
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 81.67097024114334,
+        "strength": 2.418192492207418,
+        "events": 89
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -62.40180701372333,
+        "strength": -1.929953179410423,
+        "events": 88
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -18.838398893106234,
+        "strength": -0.4803601057292394,
+        "events": 90
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -0.6288445917324026,
+        "strength": -0.018823134924684497,
+        "events": 91
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 44.89202300600459,
+        "strength": 1.2704077976117651,
+        "events": 90
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 30,
+        "shift_x_millipixel": -0.21004933262247505,
+        "shift_y_millipixel": -0.12831774269272955,
+        "strength": 3.956641498048416
+      },
+      {
+        "quarter": 14,
+        "events": 27,
+        "shift_x_millipixel": -0.17789221470820848,
+        "shift_y_millipixel": 0.044899616341353976,
+        "strength": 2.596192101950639
+      },
+      {
+        "quarter": 15,
+        "events": 28,
+        "shift_x_millipixel": -0.05797917231120664,
+        "shift_y_millipixel": -0.08382510225146689,
+        "strength": 1.3559049987306793
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007604328/kplr007604328-2012179063303_llc.fits",
+        "sha256": "5ca4c967e186d98fd73dcff87228cc621bc70c2797601e8395121462017d407c",
+        "samples": 3938,
+        "noise_ppm": 464.1973699584215,
+        "retained": 3938,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007604328/kplr007604328-2012277125453_llc.fits",
+        "sha256": "76440271b4d56f051d998ae8ac1e6de957eeb1b5df9b4ddd4b1fce7f628e914c",
+        "samples": 3996,
+        "noise_ppm": 418.13378104806,
+        "retained": 3996,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007604328/kplr007604328-2013011073258_llc.fits",
+        "sha256": "889af77fa2c1a0e562fe4f8dc2f9f5e3a4029658d2568c2be2ec9218740458b0",
+        "samples": 4132,
+        "noise_ppm": 481.25676174992583,
+        "retained": 4131,
+        "removed_positive": 1
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 2.936587946,
+      "epoch_bkjd": 133.03618,
+      "duration_hours": 1.8952
+    },
+    "primary_depth_ppm": 237.59369779885463,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 6387542,
+    "koi": "K01626.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7472518158707083,
+      "log_depth_ppm": 5.8432996515103905,
+      "primary_strength": 13.478085507806783,
+      "odd_even_strength": 0.0004231251461006214,
+      "secondary_ratio": 0.06952844386568688,
+      "secondary_strength": 1.092595260365156,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9405940594059405,
+      "centroid_strength": 2.363006887232438,
+      "centroid_quarters": 3.0,
+      "event_count": 101.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 33,
+        "depth_ppm": 294.121214144738,
+        "strength": 7.86728155937505
+      },
+      {
+        "quarter": 14,
+        "events": 33,
+        "depth_ppm": 353.53430004858575,
+        "strength": 9.869168032971537
+      },
+      {
+        "quarter": 15,
+        "events": 35,
+        "depth_ppm": 362.23221644354766,
+        "strength": 6.982970517644083
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 7.702232796197306,
+        "strength": 0.29395159157639356,
+        "events": 104
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -8.655682851910207,
+        "strength": -0.3543572473723821,
+        "events": 107
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 23.911914141083734,
+        "strength": 1.092595260365156,
+        "events": 107
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -62.33922040854711,
+        "strength": -3.04128373199543,
+        "events": 106
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -2.1135368564462187,
+        "strength": -0.08365907736306193,
+        "events": 104
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 33,
+        "shift_x_millipixel": 0.015644541917936294,
+        "shift_y_millipixel": 0.13466489212987653,
+        "strength": 2.363006887232438
+      },
+      {
+        "quarter": 14,
+        "events": 33,
+        "shift_x_millipixel": 0.03373082029156649,
+        "shift_y_millipixel": 0.008863795528668561,
+        "strength": 0.6806542475809504
+      },
+      {
+        "quarter": 15,
+        "events": 35,
+        "shift_x_millipixel": -0.019910015680579818,
+        "shift_y_millipixel": 0.05491857825745683,
+        "strength": 1.14243500867058
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006387542/kplr006387542-2012179063303_llc.fits",
+        "sha256": "fe09d736cee8d1d9805f427c181f77070e22f21cdafa2a76641f619555e81abd",
+        "samples": 3883,
+        "noise_ppm": 465.970637094255,
+        "retained": 3883,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006387542/kplr006387542-2012277125453_llc.fits",
+        "sha256": "81a7771d465d0a012f1e921a6f5a9ada6311de1d4c0c3ee6aa3f43649309d766",
+        "samples": 4071,
+        "noise_ppm": 446.0557193572505,
+        "retained": 4071,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006387542/kplr006387542-2013011073258_llc.fits",
+        "sha256": "d3995b00085260f99b9c658f01e6be241e89b66eca176913d2ef1cde76cd375f",
+        "samples": 3272,
+        "noise_ppm": 526.4068168407305,
+        "retained": 3272,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 2.53475568,
+      "epoch_bkjd": 132.68024,
+      "duration_hours": 4.5716
+    },
+    "primary_depth_ppm": 343.91556622892506,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7458762,
+    "koi": "K00887.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.8210246722358454,
+      "log_depth_ppm": 6.164227334268086,
+      "primary_strength": 15.088657895470075,
+      "odd_even_strength": 0.5553865934573654,
+      "secondary_ratio": 0.09791961989139471,
+      "secondary_strength": 1.0904691881839073,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 3.2245080458724753,
+      "centroid_quarters": 3.0,
+      "event_count": 37.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 13,
+        "depth_ppm": 468.1538902885363,
+        "strength": 9.276998261376061
+      },
+      {
+        "quarter": 14,
+        "events": 12,
+        "depth_ppm": 505.82527735495984,
+        "strength": 7.965737126901712
+      },
+      {
+        "quarter": 15,
+        "events": 12,
+        "depth_ppm": 466.4355813807364,
+        "strength": 10.70690844308524
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -19.631463101910107,
+        "strength": -0.5851323877575658,
+        "events": 36
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -41.80580232507336,
+        "strength": -1.2779837547739572,
+        "events": 34
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -63.97577587702319,
+        "strength": -2.475795025157753,
+        "events": 34
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 46.456362641333904,
+        "strength": 1.0904691881839073,
+        "events": 35
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -41.91390489272084,
+        "strength": -1.2532362983334833,
+        "events": 37
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 13,
+        "shift_x_millipixel": -0.10205782416505826,
+        "shift_y_millipixel": -0.06700545054627582,
+        "strength": 2.0198577215227824
+      },
+      {
+        "quarter": 14,
+        "events": 12,
+        "shift_x_millipixel": -0.11770192884341668,
+        "shift_y_millipixel": 0.1952672641323261,
+        "strength": 3.2245080458724753
+      },
+      {
+        "quarter": 15,
+        "events": 12,
+        "shift_x_millipixel": -0.012117884352846886,
+        "shift_y_millipixel": 0.10866876652926294,
+        "strength": 2.0511596335270705
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007458762/kplr007458762-2012179063303_llc.fits",
+        "sha256": "fb98a2cf13051a15ef18cd7361b302746247e9175f0297c3d3b2d635f9aeaa2b",
+        "samples": 3884,
+        "noise_ppm": 318.5895865270774,
+        "retained": 3884,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007458762/kplr007458762-2012277125453_llc.fits",
+        "sha256": "8ff6552f78d1ae7d3734a0f3ae507ee79d5e089ce3cb26ac44db0f8c6a8a4f67",
+        "samples": 3999,
+        "noise_ppm": 317.3619068819096,
+        "retained": 3999,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007458762/kplr007458762-2013011073258_llc.fits",
+        "sha256": "04aa6231adee3f2feba4ed65c59924652cd575cbbdb0cde6a83ee28fb1ba69eb",
+        "samples": 4209,
+        "noise_ppm": 288.74719171605324,
+        "retained": 4209,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 7.41113177,
+      "epoch_bkjd": 175.34754,
+      "duration_hours": 2.5242
+    },
+    "primary_depth_ppm": 474.43364969002033,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 6871071,
+    "koi": "K02220.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7678207161661211,
+      "log_depth_ppm": 5.0375283780363675,
+      "primary_strength": 9.915012662098835,
+      "odd_even_strength": 0.9246367614103177,
+      "secondary_ratio": 0.21241734607788934,
+      "secondary_strength": 1.7163036282334727,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9411764705882353,
+      "centroid_strength": 1.7770879339532317,
+      "centroid_quarters": 3.0,
+      "event_count": 51.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 16,
+        "depth_ppm": 163.6466897905753,
+        "strength": 4.879158040908289
+      },
+      {
+        "quarter": 14,
+        "events": 17,
+        "depth_ppm": 125.64315890517541,
+        "strength": 4.339735711464391
+      },
+      {
+        "quarter": 15,
+        "events": 18,
+        "depth_ppm": 208.25499779547619,
+        "strength": 6.712255766417952
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -28.90785253872874,
+        "strength": -1.4596815579950915,
+        "events": 52
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -5.195783005840227,
+        "strength": -0.2581060948020548,
+        "events": 52
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 5.898460651632131,
+        "strength": 0.27705898700073206,
+        "events": 54
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 32.51869430168086,
+        "strength": 1.7163036282334727,
+        "events": 54
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 10.030020568985165,
+        "strength": 0.6461586627822322,
+        "events": 55
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 16,
+        "shift_x_millipixel": 0.029659777496249262,
+        "shift_y_millipixel": -0.06958006952118012,
+        "strength": 1.7770879339532317
+      },
+      {
+        "quarter": 14,
+        "events": 17,
+        "shift_x_millipixel": -0.021808436088122107,
+        "shift_y_millipixel": -0.01032464433592395,
+        "strength": 0.5994598072081357
+      },
+      {
+        "quarter": 15,
+        "events": 18,
+        "shift_x_millipixel": 0.03843750276644187,
+        "shift_y_millipixel": 0.008935260893849772,
+        "strength": 0.8304659352427256
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006871071/kplr006871071-2012179063303_llc.fits",
+        "sha256": "53fd30c1160e70a273f63d4dd448aa3a886ddc9c60f96c0797830ff978bb4f21",
+        "samples": 3881,
+        "noise_ppm": 267.4693440930832,
+        "retained": 3881,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006871071/kplr006871071-2012277125453_llc.fits",
+        "sha256": "80174bda43757513363480e56f7bad293c25e9b70ae7d6267fb9eb3ace6389cf",
+        "samples": 3976,
+        "noise_ppm": 262.3208698984847,
+        "retained": 3976,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006871071/kplr006871071-2013011073258_llc.fits",
+        "sha256": "74d5d0c2e17150b045f64ebfb90726a90809322522859db1452a8e4d61495c6a",
+        "samples": 4256,
+        "noise_ppm": 255.5963689876785,
+        "retained": 4256,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 5.02818253,
+      "epoch_bkjd": 134.10891,
+      "duration_hours": 3.526
+    },
+    "primary_depth_ppm": 153.08869497765443,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7977197,
+    "koi": "K00459.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.8097403774077423,
+      "log_depth_ppm": 4.750158611104513,
+      "primary_strength": 9.622353733362782,
+      "odd_even_strength": 1.4219526778320153,
+      "secondary_ratio": 0.04740030217342537,
+      "secondary_strength": 0.2654186230326758,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9459459459459459,
+      "centroid_strength": 6.851890812220122,
+      "centroid_quarters": 3.0,
+      "event_count": 37.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 11,
+        "depth_ppm": 118.77751259947722,
+        "strength": 11.04166996237019
+      },
+      {
+        "quarter": 14,
+        "events": 13,
+        "depth_ppm": 127.31773600516138,
+        "strength": 4.407914816761385
+      },
+      {
+        "quarter": 15,
+        "events": 13,
+        "depth_ppm": 93.70601903735398,
+        "strength": 4.477053627293192
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -4.751111663370278,
+        "strength": -0.2633303250207908,
+        "events": 36
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -22.10155444287709,
+        "strength": -1.4698343411040027,
+        "events": 38
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -9.929241181150239,
+        "strength": -0.7070509350737547,
+        "events": 39
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 5.432198767252316,
+        "strength": 0.2654186230326758,
+        "events": 37
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 0.2620294083932606,
+        "strength": 0.01598911268762091,
+        "events": 40
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 11,
+        "shift_x_millipixel": 0.045919853619125206,
+        "shift_y_millipixel": 0.020930055427470506,
+        "strength": 0.927689808701425
+      },
+      {
+        "quarter": 14,
+        "events": 13,
+        "shift_x_millipixel": 0.01863218324160698,
+        "shift_y_millipixel": 0.013646089939811645,
+        "strength": 0.3859520262788602
+      },
+      {
+        "quarter": 15,
+        "events": 13,
+        "shift_x_millipixel": -0.09950604601272062,
+        "shift_y_millipixel": -0.08398721649882646,
+        "strength": 6.851890812220122
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007977197/kplr007977197-2012179063303_llc.fits",
+        "sha256": "69c0ed11e44125f660044e80234ffb3a756af88b9ebbddddbc2768a6b32e57a3",
+        "samples": 3888,
+        "noise_ppm": 190.90995443328444,
+        "retained": 3888,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007977197/kplr007977197-2012277125453_llc.fits",
+        "sha256": "7118ae5ff79333acfe5e3cf35c49aa4d723d7bd8fb6c886ef3a25801b572e5e6",
+        "samples": 4005,
+        "noise_ppm": 217.60210626042854,
+        "retained": 4005,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007977197/kplr007977197-2013011073258_llc.fits",
+        "sha256": "2c63bb66b7152cfd2a9e6d78e28515a60f87264892807bb44b51c0658030f174",
+        "samples": 4235,
+        "noise_ppm": 187.60047355109563,
+        "retained": 4235,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 6.91986988,
+      "epoch_bkjd": 134.11594,
+      "duration_hours": 3.4253
+    },
+    "primary_depth_ppm": 114.60261893220247,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7455287,
+    "koi": "K00886.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7831408515938537,
+      "log_depth_ppm": 6.684579306472182,
+      "primary_strength": 7.427630978707389,
+      "odd_even_strength": 0.836258100744502,
+      "secondary_ratio": 0.09646481669979623,
+      "secondary_strength": 1.0719250036872865,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9310344827586207,
+      "centroid_strength": 1.8843876430539421,
+      "centroid_quarters": 3.0,
+      "event_count": 29.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "depth_ppm": 734.3202409529348,
+        "strength": 9.440323138208935
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "depth_ppm": 666.4578865849257,
+        "strength": 2.893741389794248
+      },
+      {
+        "quarter": 15,
+        "events": 11,
+        "depth_ppm": 1143.8396949293717,
+        "strength": 9.38145535761225
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -26.609598263727108,
+        "strength": -0.3429724019557282,
+        "events": 31
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 77.07288657993195,
+        "strength": 1.0719250036872865,
+        "events": 32
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 14.01458488070606,
+        "strength": 0.2640382085013753,
+        "events": 29
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -27.176229490555315,
+        "strength": -0.4258496400668612,
+        "events": 29
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -128.6560007872084,
+        "strength": -2.020940775587296,
+        "events": 28
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "shift_x_millipixel": 0.11110514594747656,
+        "shift_y_millipixel": 0.08735180453811608,
+        "strength": 1.8843876430539421
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "shift_x_millipixel": 0.11736709939214052,
+        "shift_y_millipixel": 0.32051704731372865,
+        "strength": 1.5191231804839314
+      },
+      {
+        "quarter": 15,
+        "events": 11,
+        "shift_x_millipixel": -0.036035050470673013,
+        "shift_y_millipixel": -0.08956822131267472,
+        "strength": 0.4895958830544348
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007455287/kplr007455287-2012179063303_llc.fits",
+        "sha256": "6e6326d16ab3c57759b9c1f88a364a55c032853d36425d54256ecc1d4b2065dd",
+        "samples": 3924,
+        "noise_ppm": 549.9917873366772,
+        "retained": 3924,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007455287/kplr007455287-2012277125453_llc.fits",
+        "sha256": "d5db1dcfb00e71a1d87885f525ab8228c85e06b5d1133b959d3f181459450a2e",
+        "samples": 2190,
+        "noise_ppm": 699.235256876366,
+        "retained": 2190,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007455287/kplr007455287-2013011073258_llc.fits",
+        "sha256": "0f88459a938068e85b3e42eb954fe8ad4472706e00b57c97a1908c5f82a559a2",
+        "samples": 4228,
+        "noise_ppm": 568.0966617502135,
+        "retained": 4228,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 8.01078456,
+      "epoch_bkjd": 170.20739,
+      "duration_hours": 2.312
+    },
+    "primary_depth_ppm": 798.9740634638531,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 11705004,
+    "koi": "K02199.01",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.807236434028712,
+      "log_depth_ppm": 6.1203449652715864,
+      "primary_strength": 3.7227698011403736,
+      "odd_even_strength": 0.8294617451216905,
+      "secondary_ratio": 0.3445938954400632,
+      "secondary_strength": 2.797615932227167,
+      "quarter_agreement": 0.6666666666666666,
+      "event_agreement": 0.7741935483870968,
+      "centroid_strength": 1.669116215507235,
+      "centroid_quarters": 3.0,
+      "event_count": 31.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "depth_ppm": 867.8027625957096,
+        "strength": 4.550979241284272
+      },
+      {
+        "quarter": 14,
+        "events": 10,
+        "depth_ppm": 440.3691663628084,
+        "strength": 1.7509799391042589
+      },
+      {
+        "quarter": 15,
+        "events": 11,
+        "depth_ppm": 41.467720834520435,
+        "strength": 0.3236114101972037
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 47.457844735587784,
+        "strength": 0.5105101254419053,
+        "events": 29
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 156.4530835052036,
+        "strength": 2.797615932227167,
+        "events": 27
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 128.81886116122843,
+        "strength": 1.5764858356046387,
+        "events": 31
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -63.0428781380199,
+        "strength": -1.0337812885044766,
+        "events": 30
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 28.907456598836756,
+        "strength": 0.43815306933383485,
+        "events": 26
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "shift_x_millipixel": 0.16834087886152815,
+        "shift_y_millipixel": 0.18796540092580472,
+        "strength": 1.669116215507235
+      },
+      {
+        "quarter": 14,
+        "events": 10,
+        "shift_x_millipixel": -0.09080337271694106,
+        "shift_y_millipixel": -0.06914446026939913,
+        "strength": 0.5306509411265988
+      },
+      {
+        "quarter": 15,
+        "events": 11,
+        "shift_x_millipixel": 0.04377695231383427,
+        "shift_y_millipixel": 0.05056860186414269,
+        "strength": 0.8719247596359656
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011705004/kplr011705004-2012179063303_llc.fits",
+        "sha256": "580e9ab1c34702be453902d1c210cf8a275fa68aaadb639d639cfdc23eb89da0",
+        "samples": 3957,
+        "noise_ppm": 680.0628671515907,
+        "retained": 3957,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011705004/kplr011705004-2012277125453_llc.fits",
+        "sha256": "995e5a8b47aecd2d9ca13aa328e889b43b53807fe78c3ca68fdba12680795930",
+        "samples": 4048,
+        "noise_ppm": 736.2183359767819,
+        "retained": 4048,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0117/011705004/kplr011705004-2013011073258_llc.fits",
+        "sha256": "7b03420b7a18a3eeb7c333105417576338e182eebe6c8e992cf766c46b2e8530",
+        "samples": 4260,
+        "noise_ppm": 624.4192350446687,
+        "retained": 4260,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 9.03326435,
+      "epoch_bkjd": 137.17738,
+      "duration_hours": 2.857
+    },
+    "primary_depth_ppm": 454.0216340901959,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3661886,
+    "koi": "K02279.02",
+    "group": "planet",
+    "split": "calibration",
+    "label": 1,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6852719435769307,
+      "log_depth_ppm": 5.287349958488881,
+      "primary_strength": 5.531933987771296,
+      "odd_even_strength": 0.18180796834611704,
+      "secondary_ratio": 0.3000187242326577,
+      "secondary_strength": 3.0708077527485425,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 5.070542896170812,
+      "centroid_quarters": 2.0,
+      "event_count": 13.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 6,
+        "depth_ppm": 210.00021405065405,
+        "strength": 3.5778321888909392
+      },
+      {
+        "quarter": 15,
+        "events": 7,
+        "depth_ppm": 196.81850293895576,
+        "strength": 11.23305682023499
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 13.526908717670372,
+        "strength": 0.6626014915828822,
+        "events": 14
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 12.834609913636719,
+        "strength": 0.4134552567365645,
+        "events": 13
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 71.2169373599525,
+        "strength": 1.930392077502315,
+        "events": 14
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 17.318584285608285,
+        "strength": 0.9799233716164155,
+        "events": 15
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 59.0492361571271,
+        "strength": 3.0708077527485425,
+        "events": 15
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 6,
+        "shift_x_millipixel": -0.08955305997915275,
+        "shift_y_millipixel": -0.07439785622409545,
+        "strength": 5.070542896170812
+      },
+      {
+        "quarter": 15,
+        "events": 7,
+        "shift_x_millipixel": -0.12781243731296854,
+        "shift_y_millipixel": 0.13931782336840115,
+        "strength": 3.5443913814121917
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0036/003661886/kplr003661886-2012179063303_llc.fits",
+        "sha256": "6a5ef92b9794e30ecbc095914897d1404d8ff4d5d84a0da6ac8a2923bb37ebff",
+        "samples": 3822,
+        "noise_ppm": 196.84638959270052,
+        "retained": 3822,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0036/003661886/kplr003661886-2013011073258_llc.fits",
+        "sha256": "1801b270bc25bc98547e767651b46248ea320d14faf4853865b06c5222136002",
+        "samples": 4187,
+        "noise_ppm": 195.9427301403198,
+        "retained": 4187,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 14,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr003661886-2012277125453_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 12.50945798,
+      "epoch_bkjd": 136.99217,
+      "duration_hours": 3.479
+    },
+    "primary_depth_ppm": 196.81850293895576,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3547315,
+    "koi": "K03736.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.26372451024612775,
+      "log_depth_ppm": 10.076484504592468,
+      "primary_strength": 35.300295928364655,
+      "odd_even_strength": 7.907789981246746,
+      "secondary_ratio": 0.0,
+      "secondary_strength": -6.712787555436352,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 63.68948123592529,
+      "centroid_quarters": 3.0,
+      "event_count": 379.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large odd/even depth difference",
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 124,
+        "depth_ppm": 41570.43905433622,
+        "strength": 34.36605033077954
+      },
+      {
+        "quarter": 14,
+        "events": 136,
+        "depth_ppm": 16970.713204887496,
+        "strength": 38.49580424403044
+      },
+      {
+        "quarter": 15,
+        "events": 119,
+        "depth_ppm": 24893.39520629774,
+        "strength": 21.923359084086066
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.375,
+        "depth_ppm": -903.867693582694,
+        "strength": -6.712787555436352,
+        "events": 382
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -1185.8463432800615,
+        "strength": -7.67622915803862,
+        "events": 378
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -1097.3131507171497,
+        "strength": -10.38784151080617,
+        "events": 369
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 124,
+        "shift_x_millipixel": 1.8890299299414437,
+        "shift_y_millipixel": 0.9784068039948579,
+        "strength": 40.51019335231249
+      },
+      {
+        "quarter": 14,
+        "events": 136,
+        "shift_x_millipixel": 1.6456420697181784,
+        "shift_y_millipixel": 1.5882891269711763,
+        "strength": 63.68948123592529
+      },
+      {
+        "quarter": 15,
+        "events": 119,
+        "shift_x_millipixel": 1.3949918818525475,
+        "shift_y_millipixel": 1.731600966309088,
+        "strength": 32.27107780756463
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0035/003547315/kplr003547315-2012179063303_llc.fits",
+        "sha256": "5e74944f4d7377f822aafaf40f60a9616ba0b11ae6d8069540f38e04f1d33eb6",
+        "samples": 3114,
+        "noise_ppm": 9149.731813800694,
+        "retained": 3114,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0035/003547315/kplr003547315-2012277125453_llc.fits",
+        "sha256": "e94e975b46be9fb5050c4d9b2aef9fca74ca58d2960929305c66f1d9b7a883e8",
+        "samples": 4111,
+        "noise_ppm": 5602.988712958452,
+        "retained": 4111,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0035/003547315/kplr003547315-2013011073258_llc.fits",
+        "sha256": "494785d6731e97767d50e78e2a440b8894a03837878239b1bba304179d9a61ac",
+        "samples": 2886,
+        "noise_ppm": 5597.929588673123,
+        "retained": 2886,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.64234865,
+      "epoch_bkjd": 131.911078,
+      "duration_hours": 2.1184
+    },
+    "primary_depth_ppm": 23776.24962985292,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 5621294,
+    "koi": "K06606.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 4.443013314469497e-12,
+      "log_depth_ppm": 12.076390279817904,
+      "primary_strength": 100.0,
+      "odd_even_strength": 0.24105308744201856,
+      "secondary_ratio": 0.11119605388820908,
+      "secondary_strength": 78.43309135701004,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 99.46476880436225,
+      "centroid_quarters": 3.0,
+      "event_count": 281.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 91,
+        "depth_ppm": 177332.69080751363,
+        "strength": 100.0
+      },
+      {
+        "quarter": 14,
+        "events": 94,
+        "depth_ppm": 175186.34557995727,
+        "strength": 100.0
+      },
+      {
+        "quarter": 15,
+        "events": 96,
+        "depth_ppm": 174067.6977534679,
+        "strength": 53.40194499470272
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.5,
+        "depth_ppm": 19534.241970105726,
+        "strength": 78.43309135701004,
+        "events": 285
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 91,
+        "shift_x_millipixel": -2.2874316657635063,
+        "shift_y_millipixel": -3.1100090342874864,
+        "strength": 99.46476880436225
+      },
+      {
+        "quarter": 14,
+        "events": 94,
+        "shift_x_millipixel": -2.520823743935807,
+        "shift_y_millipixel": -3.5411303170747033,
+        "strength": 78.34879682716425
+      },
+      {
+        "quarter": 15,
+        "events": 96,
+        "shift_x_millipixel": -1.3945821261387437,
+        "shift_y_millipixel": -3.075364841976125,
+        "strength": 52.132621361862164
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005621294/kplr005621294-2012179063303_llc.fits",
+        "sha256": "38dae0f3472f5025ddbd5a1f7d5c2219a94281b4f703fa962718edf210268c55",
+        "samples": 3942,
+        "noise_ppm": 21762.458863501273,
+        "retained": 3942,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005621294/kplr005621294-2012277125453_llc.fits",
+        "sha256": "6dab42f7c3ee9fc4368bf580b267732d99abfbc919f6b54b541398ffdeb97fc4",
+        "samples": 4139,
+        "noise_ppm": 22240.651452094342,
+        "retained": 4139,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005621294/kplr005621294-2013011073258_llc.fits",
+        "sha256": "d8ecd7a040a48ed4fa87a7ec69983681fc5a23681e9347a7b2024d90d2a76983",
+        "samples": 4075,
+        "noise_ppm": 21717.484159344993,
+        "retained": 4075,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.938905082,
+      "epoch_bkjd": 131.8411582,
+      "duration_hours": 5.00453
+    },
+    "primary_depth_ppm": 175673.87768764232,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 11099351,
+    "koi": "K06234.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.009996094638967066,
+      "log_depth_ppm": 7.982389348653903,
+      "primary_strength": 42.722927671076654,
+      "odd_even_strength": 1.2039685345123206,
+      "secondary_ratio": 0.20378911422247603,
+      "secondary_strength": 23.36382881810958,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 5.282058561509453,
+      "centroid_quarters": 2.0,
+      "event_count": 71.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 36,
+        "depth_ppm": 3120.188713444716,
+        "strength": 45.920605052008376
+      },
+      {
+        "quarter": 14,
+        "events": 35,
+        "depth_ppm": 2680.307038807284,
+        "strength": 23.833949581692444
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -19.862051150898452,
+        "strength": -1.341646402503098,
+        "events": 71
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -22.682250540556616,
+        "strength": -1.5077096240456214,
+        "events": 72
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 596.6784114964652,
+        "strength": 23.36382881810958,
+        "events": 71
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -28.03509572490981,
+        "strength": -1.9613020250583901,
+        "events": 73
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 9.13453179096635,
+        "strength": 0.9186514620595512,
+        "events": 71
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 36,
+        "shift_x_millipixel": 0.007457627134499489,
+        "shift_y_millipixel": 0.1391157628347628,
+        "strength": 5.282058561509453
+      },
+      {
+        "quarter": 14,
+        "events": 35,
+        "shift_x_millipixel": 0.03265447924150067,
+        "shift_y_millipixel": 0.15998465255506744,
+        "strength": 2.8917598781412077
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011099351/kplr011099351-2012179063303_llc.fits",
+        "sha256": "92bcec266e5bd3ee6adce697abf6ce263284446c29a28adf090d696baf75a994",
+        "samples": 3633,
+        "noise_ppm": 361.44753258296885,
+        "retained": 3633,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011099351/kplr011099351-2012277125453_llc.fits",
+        "sha256": "beca0ad0870c090ff1c1bebe5ce329d2a306f48848e0ebb970c504096c9167a4",
+        "samples": 3510,
+        "noise_ppm": 360.500772356616,
+        "retained": 3510,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr011099351-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 2.37795507,
+      "epoch_bkjd": 132.557333,
+      "duration_hours": 2.4329
+    },
+    "primary_depth_ppm": 2927.9209234163163,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3973002,
+    "koi": "K06376.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.01516056918676533,
+      "log_depth_ppm": 10.573881039468382,
+      "primary_strength": 56.49479125416165,
+      "odd_even_strength": 17.176589997738198,
+      "secondary_ratio": 0.0027180629376458982,
+      "secondary_strength": 2.3232207691403164,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 21.670467263933844,
+      "centroid_quarters": 2.0,
+      "event_count": 90.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Large odd/even depth difference",
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 45,
+        "depth_ppm": 38428.27631263412,
+        "strength": 40.69590279373293
+      },
+      {
+        "quarter": 15,
+        "events": 45,
+        "depth_ppm": 42077.24245877109,
+        "strength": 51.16258891481126
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 46.915787922263696,
+        "strength": 0.9686268669851333,
+        "events": 89
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 48.9928221336089,
+        "strength": 1.0516457196846472,
+        "events": 87
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 106.27389281991917,
+        "strength": 2.3232207691403164,
+        "events": 87
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -36.64671323400093,
+        "strength": -0.7583323316436174,
+        "events": 87
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -104.75939983289884,
+        "strength": -2.002205791022391,
+        "events": 91
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 45,
+        "shift_x_millipixel": -1.861182671405004,
+        "shift_y_millipixel": 0.15380589215396867,
+        "strength": 21.670467263933844
+      },
+      {
+        "quarter": 15,
+        "events": 45,
+        "shift_x_millipixel": -1.1130529452429982,
+        "shift_y_millipixel": -0.512148562506809,
+        "strength": 19.653650304125424
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0039/003973002/kplr003973002-2012179063303_llc.fits",
+        "sha256": "f994bf6e1a3e3f7a81a724dd772b8bfe822490c91bdca1613cdbaa71b4ddf82c",
+        "samples": 3927,
+        "noise_ppm": 877.6151392707559,
+        "retained": 3917,
+        "removed_positive": 10
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0039/003973002/kplr003973002-2013011073258_llc.fits",
+        "sha256": "bfdeb2e9a5122e908d6b21d964c18d34ba4309f3104bf599e6d18ada074c34ab",
+        "samples": 4244,
+        "noise_ppm": 1046.9302715494991,
+        "retained": 4244,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 14,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr003973002-2012277125453_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 1.992098705,
+      "epoch_bkjd": 132.891052,
+      "duration_hours": 4.03833
+    },
+    "primary_depth_ppm": 39099.12877586363,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 8453191,
+    "koi": "K07043.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.30404335113372105,
+      "log_depth_ppm": 11.30723011954531,
+      "primary_strength": 54.891356464445046,
+      "odd_even_strength": 11.90197160526835,
+      "secondary_ratio": 0.00030676138980281786,
+      "secondary_strength": 0.8260975590523473,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 44.009276349840746,
+      "centroid_quarters": 3.0,
+      "event_count": 47.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large odd/even depth difference",
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 16,
+        "depth_ppm": 79422.50879140462,
+        "strength": 24.194490980377445
+      },
+      {
+        "quarter": 14,
+        "events": 16,
+        "depth_ppm": 83314.98118429165,
+        "strength": 45.09676686881816
+      },
+      {
+        "quarter": 15,
+        "events": 15,
+        "depth_ppm": 86934.88449120994,
+        "strength": 36.07315167630368
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 11.694211124235743,
+        "strength": 0.37827481263070384,
+        "events": 47
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 4.110249327560211,
+        "strength": 0.1739208140022182,
+        "events": 47
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 7.106339064033573,
+        "strength": 0.23758273527227977,
+        "events": 46
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 24.972556731728268,
+        "strength": 0.8260975590523473,
+        "events": 43
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 21.507713854007626,
+        "strength": 0.6772650069115457,
+        "events": 44
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 16,
+        "shift_x_millipixel": 1.543154753107956,
+        "shift_y_millipixel": 1.0242844435310872,
+        "strength": 30.310815306168237
+      },
+      {
+        "quarter": 14,
+        "events": 16,
+        "shift_x_millipixel": 1.5297469115580498,
+        "shift_y_millipixel": 7.81649809741225,
+        "strength": 25.986798219851995
+      },
+      {
+        "quarter": 15,
+        "events": 15,
+        "shift_x_millipixel": -2.780613908498708,
+        "shift_y_millipixel": 25.009469608619384,
+        "strength": 44.009276349840746
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0084/008453191/kplr008453191-2012179063303_llc.fits",
+        "sha256": "262904e8b69440deaacc80b0efd8ec7d3f174bd0e0df31115de84da1fcd37946",
+        "samples": 3982,
+        "noise_ppm": 324.341169442615,
+        "retained": 3980,
+        "removed_positive": 2
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0084/008453191/kplr008453191-2012277125453_llc.fits",
+        "sha256": "af2c682a2a9a328ea6cfb95f8670ae70f150bd5daaaf423644f4cc0b66cf50cc",
+        "samples": 4023,
+        "noise_ppm": 257.8587470706777,
+        "retained": 4023,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0084/008453191/kplr008453191-2013011073258_llc.fits",
+        "sha256": "9578bc7c588dffa4cd81b17075ac98c7c2397b3b41e44272a1d5aa570f0c6884",
+        "samples": 3828,
+        "noise_ppm": 193.78981017937528,
+        "retained": 3828,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 5.776764285,
+      "epoch_bkjd": 131.5421677,
+      "duration_hours": 6.99715
+    },
+    "primary_depth_ppm": 81407.10520245164,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 8504570,
+    "koi": "K07048.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 3.7459383514467287e-10,
+      "log_depth_ppm": 11.46617902596564,
+      "primary_strength": 50.33143763822512,
+      "odd_even_strength": 0.9169285370882907,
+      "secondary_ratio": 0.3331076676152875,
+      "secondary_strength": 56.49402827537038,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 5.085656526906225,
+      "centroid_quarters": 3.0,
+      "event_count": 60.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Strong off-primary dip"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 22,
+        "depth_ppm": 93917.67434061185,
+        "strength": 59.20655733450616
+      },
+      {
+        "quarter": 14,
+        "events": 16,
+        "depth_ppm": 91102.94532813942,
+        "strength": 8.846655785420518
+      },
+      {
+        "quarter": 15,
+        "events": 22,
+        "depth_ppm": 98615.7119874757,
+        "strength": 38.80639140982485
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -1431.1441799907398,
+        "strength": -12.520690374758145,
+        "events": 60
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -212.24553365539745,
+        "strength": -1.3351079251672717,
+        "events": 61
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 31789.109204379634,
+        "strength": 56.49402827537038,
+        "events": 62
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -120.03378871816572,
+        "strength": -0.8236215575238742,
+        "events": 59
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -1091.970753488325,
+        "strength": -8.556257060919611,
+        "events": 61
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 22,
+        "shift_x_millipixel": 0.005638885443914887,
+        "shift_y_millipixel": 0.09460101819058764,
+        "strength": 5.085656526906225
+      },
+      {
+        "quarter": 14,
+        "events": 16,
+        "shift_x_millipixel": 0.15466844297051807,
+        "shift_y_millipixel": -0.1834505947613252,
+        "strength": 3.8790028832288965
+      },
+      {
+        "quarter": 15,
+        "events": 22,
+        "shift_x_millipixel": -0.12950233250208498,
+        "shift_y_millipixel": -0.1119688963626686,
+        "strength": 3.9120488448039255
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0085/008504570/kplr008504570-2012179063303_llc.fits",
+        "sha256": "9256d2ab38000b3e59dd5a3704d5b5add3254a721511a738dd1b4b7775dbd094",
+        "samples": 3955,
+        "noise_ppm": 3739.0283846795296,
+        "retained": 3955,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0085/008504570/kplr008504570-2012277125453_llc.fits",
+        "sha256": "581434b5e93729f99e55f863e6d582cfec2da55fbe19269bfcfa9414e99f3d21",
+        "samples": 2150,
+        "noise_ppm": 3795.3519000112915,
+        "retained": 2150,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0085/008504570/kplr008504570-2013011073258_llc.fits",
+        "sha256": "35675d25bca302e08ab813427537049a2da1547b4a7424583b139ade4bbd7ee3",
+        "samples": 4167,
+        "noise_ppm": 3693.7431754839417,
+        "retained": 4167,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 4.00770453,
+      "epoch_bkjd": 134.8009815,
+      "duration_hours": 5.50884
+    },
+    "primary_depth_ppm": 95431.9347613862,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 10345478,
+    "koi": "K00737.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6887704925728373,
+      "log_depth_ppm": 7.8218439522718946,
+      "primary_strength": 21.152645917795542,
+      "odd_even_strength": 0.5969619385486523,
+      "secondary_ratio": 0.042184346602553505,
+      "secondary_strength": 2.6199818327639304,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 3.6019687280261325,
+      "centroid_quarters": 3.0,
+      "event_count": 18.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 7,
+        "depth_ppm": 2623.6337676284193,
+        "strength": 38.7086448609458
+      },
+      {
+        "quarter": 14,
+        "events": 6,
+        "depth_ppm": 2635.1887176420673,
+        "strength": 18.20774771403254
+      },
+      {
+        "quarter": 15,
+        "events": 5,
+        "depth_ppm": 1955.0829341415943,
+        "strength": 30.962161780118056
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 15.868256112883117,
+        "strength": 0.28877281180884296,
+        "events": 18
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 105.18670665893293,
+        "strength": 2.6199818327639304,
+        "events": 19
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 46.18148696661217,
+        "strength": 0.6435063337320444,
+        "events": 19
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -40.42457644121144,
+        "strength": -0.8131485509559814,
+        "events": 18
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -18.082901949822983,
+        "strength": -0.259910368240353,
+        "events": 19
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 7,
+        "shift_x_millipixel": -0.046424647905496386,
+        "shift_y_millipixel": -0.013975163369650545,
+        "strength": 0.42964142379357545
+      },
+      {
+        "quarter": 14,
+        "events": 6,
+        "shift_x_millipixel": -0.15540014733872454,
+        "shift_y_millipixel": 0.1575208592043964,
+        "strength": 3.6019687280261325
+      },
+      {
+        "quarter": 15,
+        "events": 5,
+        "shift_x_millipixel": 0.12423782560588847,
+        "shift_y_millipixel": 0.06096210410078129,
+        "strength": 0.5511403341701834
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0103/010345478/kplr010345478-2012179063303_llc.fits",
+        "sha256": "4f61b90ba5c1d2c0a67bb78808dbd5217a7ccd5977303fa0f848dbbb40064ff6",
+        "samples": 3961,
+        "noise_ppm": 471.01356171770755,
+        "retained": 3961,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0103/010345478/kplr010345478-2012277125453_llc.fits",
+        "sha256": "fac7f821a2acdd5ea034e12903edd6d6d136bd660e1dcfcb6adabd219602dc6c",
+        "samples": 4040,
+        "noise_ppm": 506.08985157759025,
+        "retained": 4040,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0103/010345478/kplr010345478-2013011073258_llc.fits",
+        "sha256": "db898cc5d9cb71b01b0ebaf8e64d1745bc3a83b1ada6620bd22b7c8203d99162",
+        "samples": 4205,
+        "noise_ppm": 513.8507728415353,
+        "retained": 4205,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 14.49839316,
+      "epoch_bkjd": 182.679596,
+      "duration_hours": 3.7343
+    },
+    "primary_depth_ppm": 2493.5009104198325,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 9963461,
+    "koi": "K01538.01",
+    "group": "eclipse",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.06495591386190284,
+      "log_depth_ppm": 11.479642421942708,
+      "primary_strength": 66.77895298868876,
+      "odd_even_strength": 1.015627808994287,
+      "secondary_ratio": 0.009326496899419754,
+      "secondary_strength": 3.501761223489,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 44.014139855351814,
+      "centroid_quarters": 2.0,
+      "event_count": 17.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 9,
+        "depth_ppm": 97424.44707127762,
+        "strength": 73.77039962194499
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "depth_ppm": 95575.24962782845,
+        "strength": 37.48397301554998
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -385.76160976125374,
+        "strength": -1.2709135097994553,
+        "events": 18
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -67.97413779582872,
+        "strength": -0.32763621685060934,
+        "events": 16
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 51.39822118085946,
+        "strength": 0.17194307192584626,
+        "events": 18
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 902.109836432352,
+        "strength": 3.501761223489,
+        "events": 16
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 301.55201856030266,
+        "strength": 1.2882066202390092,
+        "events": 16
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 9,
+        "shift_x_millipixel": 2.7052252639805374,
+        "shift_y_millipixel": 0.010135426123270008,
+        "strength": 24.33523255423614
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "shift_x_millipixel": 14.764580730798116,
+        "shift_y_millipixel": -0.4250401174061835,
+        "strength": 44.014139855351814
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009963461/kplr009963461-2012179063303_llc.fits",
+        "sha256": "196b80e4fe7cbe1d661cf236738e8744c45bc5f859c567583b35bb1fb5654783",
+        "samples": 3938,
+        "noise_ppm": 1015.8100348327389,
+        "retained": 3938,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009963461/kplr009963461-2012277125453_llc.fits",
+        "sha256": "27e5666c8d4b12bb4ac69529ce8b133eabd38692fabf103a0e12fbd3108a9242",
+        "samples": 3999,
+        "noise_ppm": 986.196590469036,
+        "retained": 3999,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr009963461-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 10.581581895,
+      "epoch_bkjd": 183.008458,
+      "duration_hours": 6.66929
+    },
+    "primary_depth_ppm": 96725.47432986084,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 2694632,
+    "koi": "K04600.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.7151783433106087,
+      "log_depth_ppm": 1.879544979869411,
+      "primary_strength": 0.885046895820444,
+      "odd_even_strength": 1.3020242481002169,
+      "secondary_ratio": 0.9053153651183976,
+      "secondary_strength": 1.4470759853022714,
+      "quarter_agreement": 0.0,
+      "event_agreement": 0.5173611111111112,
+      "centroid_strength": 27.793575598999826,
+      "centroid_quarters": 3.0,
+      "event_count": 288.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Primary dip not consistently supported in at least two quarters",
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 92,
+        "depth_ppm": 1.3511276188149512,
+        "strength": 0.15080665845665397
+      },
+      {
+        "quarter": 14,
+        "events": 98,
+        "depth_ppm": 21.934139307289158,
+        "strength": 1.4888021263124294
+      },
+      {
+        "quarter": 15,
+        "events": 98,
+        "depth_ppm": -0.0752017208782707,
+        "strength": -0.0074917094679552605
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.5,
+        "depth_ppm": 9.053153651183976,
+        "strength": 1.4470759853022714,
+        "events": 287
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 92,
+        "shift_x_millipixel": 0.3451765677766616,
+        "shift_y_millipixel": -0.45357910607890517,
+        "strength": 27.793575598999826
+      },
+      {
+        "quarter": 14,
+        "events": 98,
+        "shift_x_millipixel": 0.43815548173142815,
+        "shift_y_millipixel": -0.3715559489592124,
+        "strength": 13.467442347084546
+      },
+      {
+        "quarter": 15,
+        "events": 98,
+        "shift_x_millipixel": 0.2471837984501235,
+        "shift_y_millipixel": -0.03906863230440649,
+        "strength": 10.32958141158037
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002694632/kplr002694632-2012179063303_llc.fits",
+        "sha256": "55cd59f141d634bae3f25a41affe7a54f491ceb3e0821bb3e3fb4d77cf5a28d1",
+        "samples": 3737,
+        "noise_ppm": 158.49591190713602,
+        "retained": 3737,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002694632/kplr002694632-2012277125453_llc.fits",
+        "sha256": "ac4a9b61da38ad6221e36789ba0623462055979d55fdc714378ff821de0101f9",
+        "samples": 3777,
+        "noise_ppm": 258.1167532238417,
+        "retained": 3776,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0026/002694632/kplr002694632-2013011073258_llc.fits",
+        "sha256": "6f95d6cafa57187481db08c4061263dd30a73d927735c45fce6a550c5d3a9000",
+        "samples": 4072,
+        "noise_ppm": 190.6238435064115,
+        "retained": 4052,
+        "removed_positive": 20
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.92225589,
+      "epoch_bkjd": 131.8088,
+      "duration_hours": 4.227
+    },
+    "primary_depth_ppm": 5.55052356387975,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 10613718,
+    "koi": "K07350.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.08292588728848488,
+      "log_depth_ppm": 8.32952563341251,
+      "primary_strength": 56.90336470369903,
+      "odd_even_strength": 6.80560557425055,
+      "secondary_ratio": 0.00034737748242958885,
+      "secondary_strength": 0.11660720691509341,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 10.93009214647818,
+      "centroid_quarters": 2.0,
+      "event_count": 280.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Large odd/even depth difference",
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 139,
+        "depth_ppm": 4069.4270869238158,
+        "strength": 42.927020625921955
+      },
+      {
+        "quarter": 14,
+        "events": 141,
+        "depth_ppm": 4217.0309019060605,
+        "strength": 39.75663839090536
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -4.304569399038449,
+        "strength": -0.3357700871022872,
+        "events": 288
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -44.86597236419421,
+        "strength": -3.231125384606236,
+        "events": 277
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -46.40074248923875,
+        "strength": -3.5940472473470684,
+        "events": 282
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -4.147020305766969,
+        "strength": -0.35750767167249803,
+        "events": 284
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 1.4393416105651369,
+        "strength": 0.11660720691509341,
+        "events": 279
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 139,
+        "shift_x_millipixel": -0.008115308048672887,
+        "shift_y_millipixel": -0.14929557721643505,
+        "strength": 10.638851637984171
+      },
+      {
+        "quarter": 14,
+        "events": 141,
+        "shift_x_millipixel": 0.030591774873300892,
+        "shift_y_millipixel": -0.2334612695449323,
+        "strength": 10.93009214647818
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010613718/kplr010613718-2012179063303_llc.fits",
+        "sha256": "3775ca8f859adfd219788edcc184d5860df189ca81881fa9388625f28bbcc38a",
+        "samples": 3930,
+        "noise_ppm": 471.7201277683906,
+        "retained": 3916,
+        "removed_positive": 14
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010613718/kplr010613718-2012277125453_llc.fits",
+        "sha256": "93443cacc34c3c074eaeadcf46626dd34e284768c233d9ed13335e516372b211",
+        "samples": 3991,
+        "noise_ppm": 437.6295304833329,
+        "retained": 3989,
+        "removed_positive": 2
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr010613718-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 0.587938916,
+      "epoch_bkjd": 132.057929,
+      "duration_hours": 1.40211
+    },
+    "primary_depth_ppm": 4143.451096767281,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 5814635,
+    "koi": "K06136.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.001071286820203951,
+      "log_depth_ppm": 5.846028729961974,
+      "primary_strength": 6.570691055351852,
+      "odd_even_strength": 0.013142727585578317,
+      "secondary_ratio": 1.0951845279492647,
+      "secondary_strength": 8.185201109963309,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.8636363636363636,
+      "centroid_strength": 1.7837533659277618,
+      "centroid_quarters": 3.0,
+      "event_count": 66.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Strong off-primary dip"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 22,
+        "depth_ppm": 376.21622830383285,
+        "strength": 3.312993029002104
+      },
+      {
+        "quarter": 14,
+        "events": 21,
+        "depth_ppm": 345.94740637805546,
+        "strength": 3.891937497412312
+      },
+      {
+        "quarter": 15,
+        "events": 23,
+        "depth_ppm": 339.30676976534625,
+        "strength": 4.548381852437906
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -23.771523527171823,
+        "strength": -0.7052301959482882,
+        "events": 69
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 419.3272641999646,
+        "strength": 3.669354991262648,
+        "events": 64
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -176.49630939930995,
+        "strength": -8.232670028353295,
+        "events": 65
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 377.683314029098,
+        "strength": 8.185201109963309,
+        "events": 69
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 0.0,
+        "strength": 0.0,
+        "events": 68
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 22,
+        "shift_x_millipixel": 0.0027841894052471616,
+        "shift_y_millipixel": 0.0357530546466478,
+        "strength": 1.1506661552535604
+      },
+      {
+        "quarter": 14,
+        "events": 21,
+        "shift_x_millipixel": -0.06789681015106908,
+        "shift_y_millipixel": 0.02064569844151265,
+        "strength": 1.7837533659277618
+      },
+      {
+        "quarter": 15,
+        "events": 23,
+        "shift_x_millipixel": 0.0060272193422861164,
+        "shift_y_millipixel": 0.053229359536999254,
+        "strength": 1.7219998206956173
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005814635/kplr005814635-2012179063303_llc.fits",
+        "sha256": "3390da3cdc33e42d89b3f089ba2277a60c14c45b52d2e821c831d62394080cb8",
+        "samples": 3680,
+        "noise_ppm": 1227.1047403917303,
+        "retained": 3680,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005814635/kplr005814635-2012277125453_llc.fits",
+        "sha256": "8d1d7a47660ba41788777a8e1c1f864dee6a2e842d87e45ad004001d41ea01f5",
+        "samples": 3860,
+        "noise_ppm": 1405.1137517673467,
+        "retained": 3860,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0058/005814635/kplr005814635-2013011073258_llc.fits",
+        "sha256": "6372896bc7ef48ecd2c711045652c305a2a914a0c6dc472f1127f926f57b455c",
+        "samples": 4067,
+        "noise_ppm": 1224.8277270620702,
+        "retained": 4067,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 3.86963822,
+      "epoch_bkjd": 131.6242,
+      "duration_hours": 2.29
+    },
+    "primary_depth_ppm": 344.85815348059276,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3834317,
+    "koi": "K04203.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.21348526173147955,
+      "log_depth_ppm": 5.207046927531223,
+      "primary_strength": 19.735638704956276,
+      "odd_even_strength": 0.9803897107556698,
+      "secondary_ratio": 0.0,
+      "secondary_strength": -12.836598583266234,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9435483870967742,
+      "centroid_strength": 1.1583453044381375,
+      "centroid_quarters": 3.0,
+      "event_count": 124.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 41,
+        "depth_ppm": 235.32123534530936,
+        "strength": 12.110499051785803
+      },
+      {
+        "quarter": 14,
+        "events": 41,
+        "depth_ppm": 168.92284657676893,
+        "strength": 12.98442110950124
+      },
+      {
+        "quarter": 15,
+        "events": 42,
+        "depth_ppm": 173.8067669797283,
+        "strength": 11.85163772036094
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.5,
+        "depth_ppm": -117.90441453304878,
+        "strength": -12.836598583266234,
+        "events": 122
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 41,
+        "shift_x_millipixel": -0.005854701498719805,
+        "shift_y_millipixel": 0.1248997638185756,
+        "strength": 0.41591662199040713
+      },
+      {
+        "quarter": 14,
+        "events": 41,
+        "shift_x_millipixel": 0.1417338612554886,
+        "shift_y_millipixel": -0.016892328176254523,
+        "strength": 1.1583453044381375
+      },
+      {
+        "quarter": 15,
+        "events": 42,
+        "shift_x_millipixel": -0.028541871415654896,
+        "shift_y_millipixel": 0.11432529453259122,
+        "strength": 0.8628866065916296
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003834317/kplr003834317-2012179063303_llc.fits",
+        "sha256": "6012dbe5ebc3fd68574f53d2835ade22820e30b52411bec519e4e44b7d0ea58d",
+        "samples": 3438,
+        "noise_ppm": 139.64623343529655,
+        "retained": 3438,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003834317/kplr003834317-2012277125453_llc.fits",
+        "sha256": "7b030b9911b90b86bb42ea5dd14fea05d6a8e0fdc8d6556c9344616205af89bb",
+        "samples": 3839,
+        "noise_ppm": 136.98343749235846,
+        "retained": 3839,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003834317/kplr003834317-2013011073258_llc.fits",
+        "sha256": "61223513d0e3acb9a0cc897e350ddd95980695f793100855ea3d5a3829308d75",
+        "samples": 3557,
+        "noise_ppm": 151.25868272112203,
+        "retained": 3557,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 2.18079098,
+      "epoch_bkjd": 132.39262,
+      "duration_hours": 12.130000000000003
+    },
+    "primary_depth_ppm": 181.55416573439885,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 12021943,
+    "koi": "K08075.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6926167115766039,
+      "log_depth_ppm": 3.2470888289802704,
+      "primary_strength": 2.2786049263378647,
+      "odd_even_strength": 0.35499355747969524,
+      "secondary_ratio": 0.6047702657078036,
+      "secondary_strength": 1.349826468616586,
+      "quarter_agreement": 0.6666666666666666,
+      "event_agreement": 0.6363636363636364,
+      "centroid_strength": 4.524095043406842,
+      "centroid_quarters": 3.0,
+      "event_count": 44.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 15,
+        "depth_ppm": 46.792546289864404,
+        "strength": 3.266067597947834
+      },
+      {
+        "quarter": 14,
+        "events": 14,
+        "depth_ppm": 34.83883683041977,
+        "strength": 2.040184365766152
+      },
+      {
+        "quarter": 15,
+        "events": 15,
+        "depth_ppm": -18.86272660384103,
+        "strength": -1.8723964741689805
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 14.947120281161297,
+        "strength": 1.349826468616586,
+        "events": 44
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -10.089104290900153,
+        "strength": -0.7258315060927324,
+        "events": 43
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 10.434416381405187,
+        "strength": 0.9156063891580256,
+        "events": 44
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 0.4097098613708994,
+        "strength": 0.050817311660554955,
+        "events": 45
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -5.703900708198262,
+        "strength": -0.736236666958271,
+        "events": 44
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 15,
+        "shift_x_millipixel": 0.031961197464625,
+        "shift_y_millipixel": 0.11232954625484126,
+        "strength": 0.5806248349300884
+      },
+      {
+        "quarter": 14,
+        "events": 14,
+        "shift_x_millipixel": 0.19739191145617951,
+        "shift_y_millipixel": 0.12303156449888775,
+        "strength": 1.3265614923307245
+      },
+      {
+        "quarter": 15,
+        "events": 15,
+        "shift_x_millipixel": 0.02891574854402279,
+        "shift_y_millipixel": 0.34903893026694277,
+        "strength": 4.524095043406842
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012021943/kplr012021943-2012179063303_llc.fits",
+        "sha256": "aa21a0756625962394b481e1f3044a40f869c89a0c0a5c513b41e967da8e4aed",
+        "samples": 3815,
+        "noise_ppm": 171.1536339613671,
+        "retained": 3815,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012021943/kplr012021943-2012277125453_llc.fits",
+        "sha256": "609e3131a9bb90342a6d4abf219a73dcd991d9f5825f5eaeffb331661620d973",
+        "samples": 3892,
+        "noise_ppm": 178.79815733070433,
+        "retained": 3892,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012021943/kplr012021943-2013011073258_llc.fits",
+        "sha256": "4145f41c23cf993ae1f0eb032445bcae24f2a84a4923a8dfacc338e674eb8d31",
+        "samples": 3976,
+        "noise_ppm": 174.2338865963574,
+        "retained": 3976,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 6.0962602,
+      "epoch_bkjd": 134.9875,
+      "duration_hours": 10.4
+    },
+    "primary_depth_ppm": 24.71536900655602,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 7421876,
+    "koi": "K06876.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.15560912659076795,
+      "log_depth_ppm": 3.8739755398804685,
+      "primary_strength": 5.313884224483272,
+      "odd_even_strength": 0.5401449519859467,
+      "secondary_ratio": 0.6784699646472035,
+      "secondary_strength": 3.762035673872551,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.7894736842105263,
+      "centroid_strength": 2.3863115756332203,
+      "centroid_quarters": 3.0,
+      "event_count": 57.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 19,
+        "depth_ppm": 81.30081011487044,
+        "strength": 6.259178846905289
+      },
+      {
+        "quarter": 14,
+        "events": 19,
+        "depth_ppm": 42.731404881646284,
+        "strength": 1.8296912456578684
+      },
+      {
+        "quarter": 15,
+        "events": 19,
+        "depth_ppm": 37.1618626532344,
+        "strength": 3.2950448569988606
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -4.344329229966082,
+        "strength": -0.5392888159647486,
+        "events": 60
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -14.774745701329195,
+        "strength": -2.349560007257401,
+        "events": 62
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 31.97857066283838,
+        "strength": 3.762035673872551,
+        "events": 61
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -1.628539136044882,
+        "strength": -0.1356874693367324,
+        "events": 60
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -29.935197590758023,
+        "strength": -2.653751278882278,
+        "events": 59
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 19,
+        "shift_x_millipixel": -0.008350724499450735,
+        "shift_y_millipixel": -0.15539620881099836,
+        "strength": 1.808000066536088
+      },
+      {
+        "quarter": 14,
+        "events": 19,
+        "shift_x_millipixel": 0.11880316350243447,
+        "shift_y_millipixel": 0.25617754522500036,
+        "strength": 2.3863115756332203
+      },
+      {
+        "quarter": 15,
+        "events": 19,
+        "shift_x_millipixel": 0.002206266344728647,
+        "shift_y_millipixel": -0.02356590937324654,
+        "strength": 0.2936235588085457
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007421876/kplr007421876-2012179063303_llc.fits",
+        "sha256": "89c3d53790b3855dc659706b53cd85e96d77c0f52957c54bc1f6b9e9d50f95c6",
+        "samples": 3942,
+        "noise_ppm": 112.22090415418172,
+        "retained": 3942,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007421876/kplr007421876-2012277125453_llc.fits",
+        "sha256": "914d93f170614de32148cd8e3d8044154f03774d193748d3e46fe6b208bb1d50",
+        "samples": 3876,
+        "noise_ppm": 115.85278596817288,
+        "retained": 3876,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0074/007421876/kplr007421876-2013011073258_llc.fits",
+        "sha256": "94713e33717607eadfad338260cc4e872d6421c750100c7aac4a1aab40bc425e",
+        "samples": 4106,
+        "noise_ppm": 105.65354941268724,
+        "retained": 4102,
+        "removed_positive": 4
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 4.50279037,
+      "epoch_bkjd": 134.1343,
+      "duration_hours": 6.719999999999999
+    },
+    "primary_depth_ppm": 47.13336231393362,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 4141587,
+    "koi": "K07684.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.3513970365869917,
+      "log_depth_ppm": 4.257061104515393,
+      "primary_strength": 1.0055292187381946,
+      "odd_even_strength": 0.506059989748023,
+      "secondary_ratio": 1.1665299397481148,
+      "secondary_strength": 0.624394044580317,
+      "quarter_agreement": 0.0,
+      "event_agreement": 0.52,
+      "centroid_strength": 1.191307757594159,
+      "centroid_quarters": 3.0,
+      "event_count": 25.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Primary dip not consistently supported in at least two quarters"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 9,
+        "depth_ppm": -77.60461982503352,
+        "strength": -0.45684311806207706
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "depth_ppm": 9.120317351979379,
+        "strength": 0.05261708165570706
+      },
+      {
+        "quarter": 15,
+        "events": 8,
+        "depth_ppm": 122.7930609752903,
+        "strength": 1.410891587812727
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 41.98231636626248,
+        "strength": 0.4116604668496693,
+        "events": 25
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 81.19303362041919,
+        "strength": 0.624394044580317,
+        "events": 23
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -260.7132827051051,
+        "strength": -3.1299598880815322,
+        "events": 25
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -92.29349263023545,
+        "strength": -1.0615437723659988,
+        "events": 28
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -14.708110856187506,
+        "strength": -0.11123266798491958,
+        "events": 27
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 9,
+        "shift_x_millipixel": -0.02162493103696761,
+        "shift_y_millipixel": -0.037959993619551824,
+        "strength": 1.191307757594159
+      },
+      {
+        "quarter": 14,
+        "events": 8,
+        "shift_x_millipixel": 6.716163625242189e-05,
+        "shift_y_millipixel": -0.10060976455861237,
+        "strength": 0.7895798346296564
+      },
+      {
+        "quarter": 15,
+        "events": 8,
+        "shift_x_millipixel": -0.007969295211296412,
+        "shift_y_millipixel": 0.016614248011137533,
+        "strength": 0.28489699924473616
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0041/004141587/kplr004141587-2012179063303_llc.fits",
+        "sha256": "0e2535bbaefe3dd3a630cf3ced4146b557a251ec501728966120e75ccb0d9772",
+        "samples": 3888,
+        "noise_ppm": 591.7239631995404,
+        "retained": 3888,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0041/004141587/kplr004141587-2012277125453_llc.fits",
+        "sha256": "a81985f5bd2000417cbf86eb50168351a99a6aa53fb3b225934d7261b7851bec",
+        "samples": 3761,
+        "noise_ppm": 577.9794124008388,
+        "retained": 3761,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0041/004141587/kplr004141587-2013011073258_llc.fits",
+        "sha256": "58607ca78cc40dc0cd42e5df2001c229b615554ef43f0fba4dcba1008c795dc0",
+        "samples": 4121,
+        "noise_ppm": 599.3283179036321,
+        "retained": 4121,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 10.2239787,
+      "epoch_bkjd": 135.4415,
+      "duration_hours": 1.814
+    },
+    "primary_depth_ppm": 69.60218581097965,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 6301030,
+    "koi": "K06027.01",
+    "group": "not_transit_like",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.00016901347886148842,
+      "log_depth_ppm": 12.1965562039792,
+      "primary_strength": 44.31254133517687,
+      "odd_even_strength": 0.32643179407361134,
+      "secondary_ratio": 0.002271657953166299,
+      "secondary_strength": 1.6929771496076533,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 45.89668609976375,
+      "centroid_quarters": 3.0,
+      "event_count": 24.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 8,
+        "depth_ppm": 204972.6845836715,
+        "strength": 31.76158308953572
+      },
+      {
+        "quarter": 14,
+        "events": 7,
+        "depth_ppm": 193688.022605069,
+        "strength": 16.295692880646918
+      },
+      {
+        "quarter": 15,
+        "events": 9,
+        "depth_ppm": 200846.31062227397,
+        "strength": 29.1620823422753
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -540.9513015163236,
+        "strength": -3.22941932670705,
+        "events": 20
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -210.43137997911464,
+        "strength": -1.2554279644486486,
+        "events": 21
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -3.74622139331926,
+        "strength": -0.03303129257320329,
+        "events": 22
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -436.2623411188205,
+        "strength": -2.167606524464023,
+        "events": 23
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 450.02620658213255,
+        "strength": 1.6929771496076533,
+        "events": 23
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 8,
+        "shift_x_millipixel": 12.454100475792984,
+        "shift_y_millipixel": 36.327095208491755,
+        "strength": 45.89668609976375
+      },
+      {
+        "quarter": 14,
+        "events": 7,
+        "shift_x_millipixel": 12.014946882857203,
+        "shift_y_millipixel": 39.40931639751,
+        "strength": 16.10033153110505
+      },
+      {
+        "quarter": 15,
+        "events": 9,
+        "shift_x_millipixel": 16.07241440984808,
+        "shift_y_millipixel": 33.91203444644475,
+        "strength": 24.826384870457776
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006301030/kplr006301030-2012179063303_llc.fits",
+        "sha256": "ed3b1920d5935494194ab4c4ec1f2cac6508cedf06fc40e21521ed3629aa3d35",
+        "samples": 3947,
+        "noise_ppm": 2923.627203651643,
+        "retained": 3947,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006301030/kplr006301030-2012277125453_llc.fits",
+        "sha256": "421ecf219a7fb9cf2d26df85b498085f584d57656b6781759166cbf62a18843f",
+        "samples": 4110,
+        "noise_ppm": 2708.3306321799146,
+        "retained": 4110,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0063/006301030/kplr006301030-2013011073258_llc.fits",
+        "sha256": "fb170dd50f67e9a744c575372adb0a43ceb7f784a89511f41a7506de3522b293",
+        "samples": 4320,
+        "noise_ppm": 2880.672770322716,
+        "retained": 4320,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 11.991000357,
+      "epoch_bkjd": 139.598337,
+      "duration_hours": 6.4648
+    },
+    "primary_depth_ppm": 198104.73929619274,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 5471566,
+    "koi": "K04863.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6835824191525327,
+      "log_depth_ppm": 4.232938751023846,
+      "primary_strength": 3.391743452682721,
+      "odd_even_strength": 1.0646178017054866,
+      "secondary_ratio": 0.5346809123467815,
+      "secondary_strength": 1.719824897693182,
+      "quarter_agreement": 0.6666666666666666,
+      "event_agreement": 0.620817843866171,
+      "centroid_strength": 3.8621350927185256,
+      "centroid_quarters": 3.0,
+      "event_count": 269.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 86,
+        "depth_ppm": 79.97022306044377,
+        "strength": 2.3134999071609985
+      },
+      {
+        "quarter": 14,
+        "events": 89,
+        "depth_ppm": 24.963005321898546,
+        "strength": 0.6418313616382125
+      },
+      {
+        "quarter": 15,
+        "events": 94,
+        "depth_ppm": 100.26990671341274,
+        "strength": 3.5675670054471156
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 15.07418653223791,
+        "strength": 0.7152931910001781,
+        "events": 271
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -14.602327281121319,
+        "strength": -0.7160300283210534,
+        "events": 275
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 36.31524527164531,
+        "strength": 1.719824897693182,
+        "events": 277
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -13.679877145705843,
+        "strength": -0.7810487598136697,
+        "events": 274
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -20.739763850030624,
+        "strength": -1.1078948792848085,
+        "events": 273
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 86,
+        "shift_x_millipixel": 0.2533066769956349,
+        "shift_y_millipixel": 0.020600993195785122,
+        "strength": 3.8621350927185256
+      },
+      {
+        "quarter": 14,
+        "events": 89,
+        "shift_x_millipixel": -0.015643271467524755,
+        "shift_y_millipixel": 0.06403575730473676,
+        "strength": 1.382295831200447
+      },
+      {
+        "quarter": 15,
+        "events": 94,
+        "shift_x_millipixel": 0.13866602216694446,
+        "shift_y_millipixel": 0.07191628895952817,
+        "strength": 3.8361155150112927
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0054/005471566/kplr005471566-2012179063303_llc.fits",
+        "sha256": "3b0277bf61a5e46cb7e1331f7f0229ba4ffd7f26933974b8d7c0e4452f77ba52",
+        "samples": 3909,
+        "noise_ppm": 672.8276166018719,
+        "retained": 3909,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0054/005471566/kplr005471566-2012277125453_llc.fits",
+        "sha256": "5b70d899401c687f3021b0a4d19ca3cd9eaaa6f45d921ca570ca0e5146db89d9",
+        "samples": 4089,
+        "noise_ppm": 690.2714725999028,
+        "retained": 4089,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0054/005471566/kplr005471566-2013011073258_llc.fits",
+        "sha256": "82dcab5631022f9519d16df1e28a01a76ede3ea5fe70d7dc5ec31a4601377cd0",
+        "samples": 4236,
+        "noise_ppm": 585.3315977605729,
+        "retained": 4236,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.9628348,
+      "epoch_bkjd": 132.1907,
+      "duration_hours": 2.259
+    },
+    "primary_depth_ppm": 67.91947203099724,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 8179190,
+    "koi": "K04196.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6930527514082317,
+      "log_depth_ppm": 3.1993333488748807,
+      "primary_strength": 3.0635140210886145,
+      "odd_even_strength": 1.7961085877451868,
+      "secondary_ratio": 1.3084373679964212,
+      "secondary_strength": 3.7180037616532196,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.5743589743589743,
+      "centroid_strength": 12.322920092517057,
+      "centroid_quarters": 3.0,
+      "event_count": 390.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 126,
+        "depth_ppm": 19.286371839677408,
+        "strength": 1.599720662178801
+      },
+      {
+        "quarter": 14,
+        "events": 132,
+        "depth_ppm": 35.27750708151589,
+        "strength": 2.647582852816035
+      },
+      {
+        "quarter": 15,
+        "events": 132,
+        "depth_ppm": 26.00454492340809,
+        "strength": 1.759680359505351
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 11.868003088222334,
+        "strength": 1.6861274293954502,
+        "events": 392
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -32.88097092540853,
+        "strength": -4.632952786960046,
+        "events": 392
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 30.76944998403608,
+        "strength": 3.7180037616532196,
+        "events": 393
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -20.351375398491854,
+        "strength": -2.6889353371286715,
+        "events": 396
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 23.253164405323545,
+        "strength": 3.0292111984310424,
+        "events": 390
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 126,
+        "shift_x_millipixel": 0.016400181380049617,
+        "shift_y_millipixel": 0.13652410683562266,
+        "strength": 11.570016751702664
+      },
+      {
+        "quarter": 14,
+        "events": 132,
+        "shift_x_millipixel": 0.012967941358965618,
+        "shift_y_millipixel": 0.1286479800342022,
+        "strength": 10.463415398629044
+      },
+      {
+        "quarter": 15,
+        "events": 132,
+        "shift_x_millipixel": 0.008352358975116658,
+        "shift_y_millipixel": 0.12877532731181418,
+        "strength": 12.322920092517057
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0081/008179190/kplr008179190-2012179063303_llc.fits",
+        "sha256": "bf3e7c8d608ae7f61cb13bdbbaac98297f70ac3f3dbb9e2ad45cec79f8e62c09",
+        "samples": 3922,
+        "noise_ppm": 350.2415417959173,
+        "retained": 3922,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0081/008179190/kplr008179190-2012277125453_llc.fits",
+        "sha256": "b3257e6f615ebaaa6f06a5a43785c282117e6bbb72fe922921f730c2e6df3701",
+        "samples": 3967,
+        "noise_ppm": 331.4605770998118,
+        "retained": 3967,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0081/008179190/kplr008179190-2013011073258_llc.fits",
+        "sha256": "b58a6ce57e195db8e76390f05b661e58ebd6a20319c4ea326d0a7c29d50638aa",
+        "samples": 4105,
+        "noise_ppm": 330.826152487808,
+        "retained": 4105,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 0.662457501,
+      "epoch_bkjd": 131.90556,
+      "duration_hours": 1.5270000000000001
+    },
+    "primary_depth_ppm": 23.516181008459426,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3328052,
+    "koi": "K03011.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.757206016846164,
+      "log_depth_ppm": 5.564225204784795,
+      "primary_strength": 10.670969121758786,
+      "odd_even_strength": 0.2269658475723465,
+      "secondary_ratio": 0.16359240835543123,
+      "secondary_strength": 1.5571151828587368,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.8347107438016529,
+      "centroid_strength": 3.8519302619275733,
+      "centroid_quarters": 3.0,
+      "event_count": 121.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 40,
+        "depth_ppm": 195.2364538740925,
+        "strength": 5.464664585314045
+      },
+      {
+        "quarter": 14,
+        "events": 37,
+        "depth_ppm": 264.1784231115496,
+        "strength": 4.263694689365687
+      },
+      {
+        "quarter": 15,
+        "events": 44,
+        "depth_ppm": 269.74434873991424,
+        "strength": 6.963917656982062
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 42.52142358729394,
+        "strength": 1.5571151828587368,
+        "events": 123
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 7.503593413504817,
+        "strength": 0.27099081390642205,
+        "events": 121
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 28.933892265409213,
+        "strength": 1.1145763803562654,
+        "events": 120
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -66.6852829612763,
+        "strength": -2.422430746698519,
+        "events": 121
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 12.544704541567198,
+        "strength": 0.41928294577871794,
+        "events": 122
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 40,
+        "shift_x_millipixel": -0.0815447939146452,
+        "shift_y_millipixel": -0.1601156027959405,
+        "strength": 3.382363413785489
+      },
+      {
+        "quarter": 14,
+        "events": 37,
+        "shift_x_millipixel": -0.2666039490009098,
+        "shift_y_millipixel": -0.1297906824220263,
+        "strength": 3.8519302619275733
+      },
+      {
+        "quarter": 15,
+        "events": 44,
+        "shift_x_millipixel": -0.006264395352673091,
+        "shift_y_millipixel": -0.03414173096416562,
+        "strength": 0.6945635073352954
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0033/003328052/kplr003328052-2012179063303_llc.fits",
+        "sha256": "d38346876dd9ac2f76f894559737638068bd5e1e4100ea484f03a131dc3727e3",
+        "samples": 3950,
+        "noise_ppm": 472.945055232641,
+        "retained": 3950,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0033/003328052/kplr003328052-2012277125453_llc.fits",
+        "sha256": "b3fde77aa2deb7239201aba61d32a85ebc50bc803f9800d24f20a1e1773a0cf6",
+        "samples": 2607,
+        "noise_ppm": 607.9265108309369,
+        "retained": 2607,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0033/003328052/kplr003328052-2013011073258_llc.fits",
+        "sha256": "6b0b31822c075a502768d74242d2b430f2c45ceacb999f8ff5108fceb4c2e58f",
+        "samples": 4128,
+        "noise_ppm": 518.5504684263736,
+        "retained": 4128,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 2.11547854,
+      "epoch_bkjd": 132.0118,
+      "duration_hours": 3.665
+    },
+    "primary_depth_ppm": 259.9229635088518,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 12506342,
+    "koi": "K07538.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6835581207328485,
+      "log_depth_ppm": 5.322727681837453,
+      "primary_strength": 3.7053549224266593,
+      "odd_even_strength": 1.3748163386327894,
+      "secondary_ratio": 0.18320671104736147,
+      "secondary_strength": 1.0539207728853979,
+      "quarter_agreement": 0.6666666666666666,
+      "event_agreement": 0.5981308411214953,
+      "centroid_strength": 36.98477805315582,
+      "centroid_quarters": 3.0,
+      "event_count": 214.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 69,
+        "depth_ppm": 897.1812199236595,
+        "strength": 10.765434811862484
+      },
+      {
+        "quarter": 14,
+        "events": 72,
+        "depth_ppm": 136.75884289052198,
+        "strength": 1.7521997675967271
+      },
+      {
+        "quarter": 15,
+        "events": 73,
+        "depth_ppm": -258.1269763727301,
+        "strength": -3.426785432638749
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -12.554597908442933,
+        "strength": -0.3308232354539327,
+        "events": 210
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -22.943831053057195,
+        "strength": -0.6260928355517967,
+        "events": 210
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -44.34724254639977,
+        "strength": -1.3460463674263783,
+        "events": 210
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 37.36356820421838,
+        "strength": 1.0539207728853979,
+        "events": 209
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -22.703551720598682,
+        "strength": -0.6051862087602078,
+        "events": 210
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 69,
+        "shift_x_millipixel": 5.833978499367731,
+        "shift_y_millipixel": -3.4062345677057237,
+        "strength": 36.98477805315582
+      },
+      {
+        "quarter": 14,
+        "events": 72,
+        "shift_x_millipixel": 2.0428697624765846,
+        "shift_y_millipixel": 0.6113050929172914,
+        "strength": 14.84190894369277
+      },
+      {
+        "quarter": 15,
+        "events": 73,
+        "shift_x_millipixel": 2.3960021524089825,
+        "shift_y_millipixel": -3.2124668030633075,
+        "strength": 33.87801420540602
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0125/012506342/kplr012506342-2012179063303_llc.fits",
+        "sha256": "5c79fa26392e4f5eb0f370fabde62b4b75620df3e84bd4b1f5e3c4021309b1ed",
+        "samples": 3932,
+        "noise_ppm": 752.6596836507836,
+        "retained": 3931,
+        "removed_positive": 1
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0125/012506342/kplr012506342-2012277125453_llc.fits",
+        "sha256": "5bdf22c1cb6226042404667636b5f336640b999b43aa776ddc230db6a15854c9",
+        "samples": 4054,
+        "noise_ppm": 733.9179400219612,
+        "retained": 4054,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0125/012506342/kplr012506342-2013011073258_llc.fits",
+        "sha256": "b698ed59ba71b47453549871b53c2ab82ecf79c2278eabe9d1e2efca76927591",
+        "samples": 4118,
+        "noise_ppm": 626.0369687176544,
+        "retained": 4118,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 1.22775105,
+      "epoch_bkjd": 132.56346,
+      "duration_hours": 1.602
+    },
+    "primary_depth_ppm": 203.94213722094156,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 12107008,
+    "koi": "K04297.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.8060801742965171,
+      "log_depth_ppm": 5.18416950173877,
+      "primary_strength": 8.673421934899972,
+      "odd_even_strength": 0.390231279547712,
+      "secondary_ratio": 0.14300459763372922,
+      "secondary_strength": 1.0913751539104644,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.9302325581395349,
+      "centroid_strength": 3.72039062664047,
+      "centroid_quarters": 3.0,
+      "event_count": 43.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 14,
+        "depth_ppm": 252.46792152944232,
+        "strength": 9.88930885410402
+      },
+      {
+        "quarter": 14,
+        "events": 15,
+        "depth_ppm": 128.62648332467865,
+        "strength": 3.5073992269055814
+      },
+      {
+        "quarter": 15,
+        "events": 14,
+        "depth_ppm": 76.97665058886693,
+        "strength": 3.973711761432412
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 25.372620253705236,
+        "strength": 1.0913751539104644,
+        "events": 44
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -26.239914151293675,
+        "strength": -1.681908543734892,
+        "events": 45
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 7.350960861435274,
+        "strength": 0.3753170626560352,
+        "events": 46
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 11.574154474169873,
+        "strength": 0.5595761774055631,
+        "events": 46
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -37.399202332144554,
+        "strength": -1.7098391919271336,
+        "events": 45
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 14,
+        "shift_x_millipixel": 0.07732031724572153,
+        "shift_y_millipixel": -0.010903912254889292,
+        "strength": 1.842574153373667
+      },
+      {
+        "quarter": 14,
+        "events": 15,
+        "shift_x_millipixel": -0.10513410120438493,
+        "shift_y_millipixel": -0.03107904512944515,
+        "strength": 2.409575907117581
+      },
+      {
+        "quarter": 15,
+        "events": 14,
+        "shift_x_millipixel": -0.1375033288013583,
+        "shift_y_millipixel": -0.013263722905776376,
+        "strength": 3.72039062664047
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0121/012107008/kplr012107008-2012179063303_llc.fits",
+        "sha256": "e33f1a03ad724c6625bb97f6774c36e78d3f4aca0d333c465702089c153dacc3",
+        "samples": 3674,
+        "noise_ppm": 276.82271317241657,
+        "retained": 3674,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0121/012107008/kplr012107008-2012277125453_llc.fits",
+        "sha256": "a180caec61e245fea2fbcae4c9844f3fc1ffb0cb1a43fc775ab33e5be60d2b0b",
+        "samples": 4126,
+        "noise_ppm": 209.95635674620704,
+        "retained": 4126,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0121/012107008/kplr012107008-2013011073258_llc.fits",
+        "sha256": "be6b392adab57454e60d5b345cd0dd47dbe59d52ce7a0e6fc24f912021f07d24",
+        "samples": 4254,
+        "noise_ppm": 222.39116074376224,
+        "retained": 4254,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 5.93725628,
+      "epoch_bkjd": 135.9371,
+      "duration_hours": 3.6389999999999993
+    },
+    "primary_depth_ppm": 177.42520641672587,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 3735634,
+    "koi": "K03615.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.08379917194889228,
+      "log_depth_ppm": 8.458370794876284,
+      "primary_strength": 9.261902004019252,
+      "odd_even_strength": 2.62650932547455,
+      "secondary_ratio": 0.0008010601980977693,
+      "secondary_strength": 0.24238558415752,
+      "quarter_agreement": 1.0,
+      "event_agreement": 1.0,
+      "centroid_strength": 20.933544609436627,
+      "centroid_quarters": 3.0,
+      "event_count": 51.0,
+      "quarter_count": 3.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 13,
+        "depth_ppm": 8495.000800276153,
+        "strength": 8.642600364502606
+      },
+      {
+        "quarter": 14,
+        "events": 18,
+        "depth_ppm": 2367.8214386770037,
+        "strength": 9.072559329815816
+      },
+      {
+        "quarter": 15,
+        "events": 20,
+        "depth_ppm": 5328.450749514602,
+        "strength": 12.766436333349848
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": -4.69283189441505,
+        "strength": -0.2511616539223414,
+        "events": 52
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -22.81674015330859,
+        "strength": -1.6976287347248709,
+        "events": 55
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -14.427649279641352,
+        "strength": -0.7487937725978011,
+        "events": 52
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": -23.9966773668554,
+        "strength": -1.773480969553137,
+        "events": 57
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 3.7756939550714907,
+        "strength": 0.24238558415752,
+        "events": 58
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 13,
+        "shift_x_millipixel": -30.603583158836045,
+        "shift_y_millipixel": -8.600722923290505,
+        "strength": 12.131943512004684
+      },
+      {
+        "quarter": 14,
+        "events": 18,
+        "shift_x_millipixel": -28.489892584360632,
+        "shift_y_millipixel": -1.0688061044419328,
+        "strength": 15.317720690633967
+      },
+      {
+        "quarter": 15,
+        "events": 20,
+        "shift_x_millipixel": -21.467672989018638,
+        "shift_y_millipixel": -5.752774765738877,
+        "strength": 20.933544609436627
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0037/003735634/kplr003735634-2012179063303_llc.fits",
+        "sha256": "cd31f5c6e992baec57e99dddd94685e0c2b7212b6d381d3244bc00e862927ede",
+        "samples": 2532,
+        "noise_ppm": 226.64811163303915,
+        "retained": 2532,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0037/003735634/kplr003735634-2012277125453_llc.fits",
+        "sha256": "aee80be9b75d5d32b3277af578c0025f327e39952e75795d2a4b8d933b521661",
+        "samples": 4014,
+        "noise_ppm": 231.81303188026635,
+        "retained": 4014,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 15,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0037/003735634/kplr003735634-2013011073258_llc.fits",
+        "sha256": "acc6e52adca225174a32adc75a4a7ba8102ab00214ada28e75309e7e7438cdca",
+        "samples": 4149,
+        "noise_ppm": 197.93187589742425,
+        "retained": 4143,
+        "removed_positive": 6
+      }
+    ],
+    "missing": [],
+    "timing": {
+      "period_days": 4.664188563,
+      "epoch_bkjd": 133.670244,
+      "duration_hours": 3.773
+    },
+    "primary_depth_ppm": 4713.371060049431,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 9850893,
+    "koi": "K01523.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.6464158746949827,
+      "log_depth_ppm": 5.807913871616023,
+      "primary_strength": 6.739106723360471,
+      "odd_even_strength": 0.41507647992495533,
+      "secondary_ratio": 0.3283648102697092,
+      "secondary_strength": 3.240143674580418,
+      "quarter_agreement": 0.5,
+      "event_agreement": 0.8,
+      "centroid_strength": 4.208326778017323,
+      "centroid_quarters": 2.0,
+      "event_count": 20.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Primary dip not consistently supported in at least two quarters"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "depth_ppm": 382.7880788408455,
+        "strength": 7.467093588127903
+      },
+      {
+        "quarter": 14,
+        "events": 10,
+        "depth_ppm": 113.30960251390576,
+        "strength": 1.011199799751277
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 38.51861738410345,
+        "strength": 0.7253645885230492,
+        "events": 20
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": -17.792096561941584,
+        "strength": -0.5210618598386061,
+        "events": 21
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": 108.99212148166026,
+        "strength": 3.240143674580418,
+        "events": 22
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 48.728514780466135,
+        "strength": 1.3982374215602,
+        "events": 20
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": 42.68064068513322,
+        "strength": 1.0086288106260488,
+        "events": 20
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "shift_x_millipixel": 0.023883365798837985,
+        "shift_y_millipixel": -0.2673005711812948,
+        "strength": 4.208326778017323
+      },
+      {
+        "quarter": 14,
+        "events": 10,
+        "shift_x_millipixel": -0.08870867011978589,
+        "shift_y_millipixel": -0.014438477251133008,
+        "strength": 0.6037688870368517
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009850893/kplr009850893-2012179063303_llc.fits",
+        "sha256": "e167290b397d4073ea5057505c575a7fbe25076a76e28070775a1384ccae09fc",
+        "samples": 3890,
+        "noise_ppm": 400.2053404595409,
+        "retained": 3890,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009850893/kplr009850893-2012277125453_llc.fits",
+        "sha256": "5928ec46926639266e0342482f9f4c3066f6ba79ebf591d15e04477090b6a4e6",
+        "samples": 3027,
+        "noise_ppm": 370.8246212249326,
+        "retained": 3027,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr009850893-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 8.48039789,
+      "epoch_bkjd": 135.85018,
+      "duration_hours": 6.248999999999999
+    },
+    "primary_depth_ppm": 331.9238787863332,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  },
+  {
+    "kepid": 9850957,
+    "koi": "K02446.01",
+    "group": "contamination",
+    "split": "calibration",
+    "label": 0,
+    "status": "measured",
+    "features": {
+      "cnn_score": 0.43195405918871954,
+      "log_depth_ppm": 5.189184746469679,
+      "primary_strength": 5.225562885854342,
+      "odd_even_strength": 0.3356025137928624,
+      "secondary_ratio": 0.2918978856119944,
+      "secondary_strength": 2.6748457411741207,
+      "quarter_agreement": 1.0,
+      "event_agreement": 0.8095238095238095,
+      "centroid_strength": 9.113966145955532,
+      "centroid_quarters": 2.0,
+      "event_count": 21.0,
+      "quarter_count": 2.0
+    },
+    "warnings": [
+      "Large flux-weighted centroid shift proxy"
+    ],
+    "quarter_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "depth_ppm": 305.6163910993559,
+        "strength": 6.143736920146189
+      },
+      {
+        "quarter": 14,
+        "events": 11,
+        "depth_ppm": 84.60486271655299,
+        "strength": 2.6541870849260327
+      }
+    ],
+    "secondary_checks": [
+      {
+        "phase": 0.25,
+        "depth_ppm": 52.051902381500256,
+        "strength": 2.6748457411741207,
+        "events": 20
+      },
+      {
+        "phase": 0.375,
+        "depth_ppm": 5.238546735841787,
+        "strength": 0.1873444362496394,
+        "events": 21
+      },
+      {
+        "phase": 0.5,
+        "depth_ppm": -1.1559700158203512,
+        "strength": -0.04159583272962247,
+        "events": 22
+      },
+      {
+        "phase": 0.625,
+        "depth_ppm": 13.99863837664439,
+        "strength": 0.3656961160332228,
+        "events": 20
+      },
+      {
+        "phase": 0.75,
+        "depth_ppm": -25.81433835890934,
+        "strength": -0.7187869870656552,
+        "events": 21
+      }
+    ],
+    "centroid_checks": [
+      {
+        "quarter": 13,
+        "events": 10,
+        "shift_x_millipixel": 0.38262061157467997,
+        "shift_y_millipixel": -0.16270222732828188,
+        "strength": 9.113966145955532
+      },
+      {
+        "quarter": 14,
+        "events": 11,
+        "shift_x_millipixel": -0.023122934010189056,
+        "shift_y_millipixel": 0.6263197648195273,
+        "strength": 4.834381437452299
+      }
+    ],
+    "sources": [
+      {
+        "quarter": 13,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009850957/kplr009850957-2012179063303_llc.fits",
+        "sha256": "4ecb6d7c34df1256551b2a18e1b1e173212cf25880dce2560a1d5a233fb3af86",
+        "samples": 3798,
+        "noise_ppm": 188.4108481155958,
+        "retained": 3798,
+        "removed_positive": 0
+      },
+      {
+        "quarter": 14,
+        "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009850957/kplr009850957-2012277125453_llc.fits",
+        "sha256": "e60892629e4036179a3df0f00fd109a3104700fdf77603010c5bde33335ba084",
+        "samples": 4065,
+        "noise_ppm": 160.305950040796,
+        "retained": 4065,
+        "removed_positive": 0
+      }
+    ],
+    "missing": [
+      {
+        "quarter": 15,
+        "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr009850957-2013011073258_llc.fits'"
+      }
+    ],
+    "timing": {
+      "period_days": 8.48031302,
+      "epoch_bkjd": 135.86745,
+      "duration_hours": 5.988
+    },
+    "primary_depth_ppm": 178.32230018510754,
+    "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf"
+  }
+]

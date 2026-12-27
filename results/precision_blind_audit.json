@@ -1,0 +1,1648 @@
+[
+  {
+    "kepid": 7120108,
+    "group": "planet",
+    "catalog_period": 1.025857984,
+    "label": 1,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.3385369395837,
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "samples": 12084,
+      "hit": true,
+      "rank": 1,
+      "matched_score": 0.7830776711808098,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.0258494493480503,
+          "epoch_bkjd": 1183.1646657227227,
+          "center_error_hours": 0.11066694534525112,
+          "match": true,
+          "score": 0.7830776711808098,
+          "strength": 17.08089769511261,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 82,
+              "depth_ppm": 195.15090667016065,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 85,
+              "depth_ppm": 187.8394520495874,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 87,
+              "depth_ppm": 209.8943193721281,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            203.10432254411205,
+            182.9600818179511
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 15.996532627016617,
+          "epoch_bkjd": 1192.8271657227228,
+          "center_error_hours": 10.425342401353994,
+          "match": false,
+          "score": 0.8019614420102147,
+          "strength": 7.161219397171468,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 6,
+              "depth_ppm": 146.33290793791832,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 5,
+              "depth_ppm": 138.21915762124436,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 5,
+              "depth_ppm": 79.81367307974274,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            92.50818064260314,
+            139.34425977024657
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 3.4949601228930365,
+          "epoch_bkjd": 1185.1271657227228,
+          "center_error_hours": 2.0305162866525635,
+          "match": false,
+          "score": null,
+          "strength": 6.633706219660726,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 25,
+              "depth_ppm": 52.45567613854085,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 26,
+              "depth_ppm": 51.38556621536728,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 27,
+              "depth_ppm": 68.56241537467334,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            46.91438622927979,
+            63.1578215670725
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 0.7830776711808098,
+        "log_depth_ppm": 5.20400437651846,
+        "primary_strength": 14.656054036784532,
+        "odd_even_strength": 1.9936202869439381,
+        "secondary_ratio": 0.20957632055838812,
+        "secondary_strength": 2.8338509495682866,
+        "quarter_agreement": 1.0,
+        "event_agreement": 0.8412017167381974,
+        "centroid_strength": 3.4612988623553624,
+        "centroid_quarters": 3.0,
+        "event_count": 233.0,
+        "quarter_count": 3.0
+      },
+      "warnings": [],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 75,
+          "depth_ppm": 177.28661893307017,
+          "strength": 8.398214825285073
+        },
+        {
+          "quarter": 14,
+          "events": 78,
+          "depth_ppm": 215.30902573280164,
+          "strength": 8.679586001723074
+        },
+        {
+          "quarter": 15,
+          "events": 80,
+          "depth_ppm": 170.66849019431453,
+          "strength": 8.472128645416321
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.25,
+          "depth_ppm": 5.650485385588766,
+          "strength": 0.44402312600889987,
+          "events": 231
+        },
+        {
+          "phase": 0.375,
+          "depth_ppm": -2.69127577662287,
+          "strength": -0.20569864820482217,
+          "events": 223
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": -8.627698935198547,
+          "strength": -0.6019074202988,
+          "events": 222
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": -9.83130244927577,
+          "strength": -0.7834183623095654,
+          "events": 228
+        },
+        {
+          "phase": 0.75,
+          "depth_ppm": 37.93322588979686,
+          "strength": 2.8338509495682866,
+          "events": 220
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 75,
+          "shift_x_millipixel": -0.006302952215264668,
+          "shift_y_millipixel": 0.032772932286206924,
+          "strength": 1.2234601708318942
+        },
+        {
+          "quarter": 14,
+          "events": 78,
+          "shift_x_millipixel": 0.013116014883962634,
+          "shift_y_millipixel": -0.07038719837737517,
+          "strength": 3.4612988623553624
+        },
+        {
+          "quarter": 15,
+          "events": 80,
+          "shift_x_millipixel": -0.07201283676749881,
+          "shift_y_millipixel": 0.016346640506981203,
+          "strength": 2.4784612140567366
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0071/007120108/kplr007120108-2012179063303_llc.fits",
+          "sha256": "01e32ab6f09fcc23ea5f3b2b5cad882b98b4027fd51f6206842797941bb8527e",
+          "samples": 3877,
+          "noise_ppm": 228.6472988414254,
+          "retained": 3877,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 14,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0071/007120108/kplr007120108-2012277125453_llc.fits",
+          "sha256": "9d3bf80ca5a37da1791febbd6a90c48cb65c238ba8e8546366d70208f71bfd1f",
+          "samples": 4065,
+          "noise_ppm": 257.47485937177345,
+          "retained": 4065,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0071/007120108/kplr007120108-2013011073258_llc.fits",
+          "sha256": "a5fda18d511a549f0d28b38fef4f1c4e8ddd3f9f4b5998c86b74b0ea7b37ad6b",
+          "samples": 4142,
+          "noise_ppm": 250.41861903192887,
+          "retained": 4142,
+          "removed_positive": 0
+        }
+      ],
+      "missing": [],
+      "timing": {
+        "period_days": 1.0258494493480503,
+        "epoch_bkjd": 1183.1646657227227,
+        "duration_hours": 1.0
+      },
+      "primary_depth_ppm": 180.9995794788688,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 0.7479935926085581,
+      "decision": "needs_review",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 0.7830776711808098,
+    "unmatched_candidates_not_validated": 2
+  },
+  {
+    "kepid": 11187436,
+    "group": "planet",
+    "catalog_period": 5.90741476,
+    "label": 1,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.3795091765933,
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "samples": 12241,
+      "hit": false,
+      "rank": null,
+      "matched_score": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 4.5566467328688205,
+          "epoch_bkjd": 1186.624171045112,
+          "center_error_hours": 28.06161036268454,
+          "match": false,
+          "score": 0.0759332072180478,
+          "strength": 93.81958911451389,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 18,
+              "depth_ppm": 5817.8230949200715,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 18,
+              "depth_ppm": 18195.063593435312,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 21,
+              "depth_ppm": 13128.911222815786,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            14660.419056671924,
+            13914.778092195435
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 4.556459244832742,
+          "epoch_bkjd": 1186.9575043784455,
+          "center_error_hours": 36.06161036268818,
+          "match": false,
+          "score": 0.030413655377345045,
+          "strength": 73.64522247474822,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 17,
+              "depth_ppm": 1243.902875386782,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 19,
+              "depth_ppm": 12990.533777166745,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 21,
+              "depth_ppm": 9885.09006754823,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            8420.835236320645,
+            7588.984062092963
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 4.556927993854891,
+          "epoch_bkjd": 1186.2908377117787,
+          "center_error_hours": 20.061610362691816,
+          "match": false,
+          "score": 0.015085380272582445,
+          "strength": 70.03672041521315,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 18,
+              "depth_ppm": 11065.791510731282,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 18,
+              "depth_ppm": 11450.428768282838,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 19,
+              "depth_ppm": 6133.393527926578,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            9617.822369645979,
+            10028.700454499218
+          ]
+        }
+      ]
+    },
+    "matched_vetting": null,
+    "matched_cnn_score": null,
+    "unmatched_candidates_not_validated": 3
+  },
+  {
+    "kepid": 4757331,
+    "group": "eclipse",
+    "catalog_period": 1.181046137,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.37954538175836,
+      "quarters": [
+        13,
+        15
+      ],
+      "samples": 8194,
+      "hit": true,
+      "rank": 1,
+      "matched_score": 0.272814505179821,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.181052871078752,
+          "epoch_bkjd": 1183.252687824176,
+          "center_error_hours": 0.031106539775162645,
+          "match": true,
+          "score": 0.272814505179821,
+          "strength": 196.70619461277346,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 74,
+              "depth_ppm": 38815.639152594784,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 76,
+              "depth_ppm": 37387.88570828588,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            31636.853980687385,
+            48208.66225557319
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 2.35310450340695,
+          "epoch_bkjd": 1184.8318544908427,
+          "center_error_hours": 9.523786172224472,
+          "match": false,
+          "score": 0.01622605262524252,
+          "strength": 33.98633017188644,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 36,
+              "depth_ppm": 8282.28165289313,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 38,
+              "depth_ppm": 5832.844648338442,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            5249.103270140498,
+            5401.870521166974
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 2.354405261367502,
+          "epoch_bkjd": 1184.5068544908427,
+          "center_error_hours": 1.723786172223381,
+          "match": false,
+          "score": 0.013447445953283123,
+          "strength": 31.872005526167793,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 35,
+              "depth_ppm": 11644.177646997323,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 39,
+              "depth_ppm": 4750.177297077274,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            4739.155352626867,
+            4920.933370250679
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 0.272814505179821,
+        "log_depth_ppm": 10.531611029404782,
+        "primary_strength": 52.590960433839534,
+        "odd_even_strength": 52.01174114662115,
+        "secondary_ratio": 0.0,
+        "secondary_strength": -1.1284473919026665,
+        "quarter_agreement": 1.0,
+        "event_agreement": 1.0,
+        "centroid_strength": 42.549538021178485,
+        "centroid_quarters": 2.0,
+        "event_count": 149.0,
+        "quarter_count": 2.0
+      },
+      "warnings": [
+        "Large odd/even depth difference",
+        "Large flux-weighted centroid shift proxy"
+      ],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 73,
+          "depth_ppm": 37480.81006731135,
+          "strength": 36.54991517395322
+        },
+        {
+          "quarter": 15,
+          "events": 76,
+          "depth_ppm": 37453.08915848727,
+          "strength": 38.08242885377616
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.25,
+          "depth_ppm": -231.58882225327028,
+          "strength": -2.8299579324738904,
+          "events": 149
+        },
+        {
+          "phase": 0.375,
+          "depth_ppm": -70.34294883453973,
+          "strength": -1.1284473919026665,
+          "events": 150
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": -91.73509314908124,
+          "strength": -1.1849958086428027,
+          "events": 147
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": -134.70012984395652,
+          "strength": -1.3935952829436375,
+          "events": 147
+        },
+        {
+          "phase": 0.75,
+          "depth_ppm": -151.0230347292474,
+          "strength": -2.167991032956878,
+          "events": 148
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 73,
+          "shift_x_millipixel": -1.2127413426696876,
+          "shift_y_millipixel": 1.2184767539338281,
+          "strength": 26.227178134053705
+        },
+        {
+          "quarter": 15,
+          "events": 76,
+          "shift_x_millipixel": -2.3557583295996665,
+          "shift_y_millipixel": -1.5163070046924076,
+          "strength": 42.549538021178485
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0047/004757331/kplr004757331-2012179063303_llc.fits",
+          "sha256": "5e1113b6faf542ac47531e5feae5c8f0a7a4d4637329ab03452d9b7ff0d164aa",
+          "samples": 3985,
+          "noise_ppm": 4226.2375703252355,
+          "retained": 3985,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0047/004757331/kplr004757331-2013011073258_llc.fits",
+          "sha256": "a93ee64c2e343a8a7803fad63437f43c5aeca33bd6627b7cba7936e838afc393",
+          "samples": 4209,
+          "noise_ppm": 4773.862783322089,
+          "retained": 4209,
+          "removed_positive": 0
+        }
+      ],
+      "missing": [
+        {
+          "quarter": 14,
+          "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr004757331-2012277125453_llc.fits'"
+        }
+      ],
+      "timing": {
+        "period_days": 1.181052871078752,
+        "epoch_bkjd": 1183.252687824176,
+        "duration_hours": 2.0
+      },
+      "primary_depth_ppm": 37480.81006731135,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 7.386871111462723e-05,
+      "decision": "likely_false_positive",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 0.272814505179821,
+    "unmatched_candidates_not_validated": 2
+  },
+  {
+    "kepid": 4445630,
+    "group": "eclipse",
+    "catalog_period": 5.627911313,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.3785755569115,
+      "quarters": [
+        13,
+        15
+      ],
+      "samples": 8101,
+      "hit": true,
+      "rank": 2,
+      "matched_score": 1.928749847963918e-22,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 2.8138636671635724,
+          "epoch_bkjd": 1185.528347431061,
+          "center_error_hours": 0.9659111985371638,
+          "match": false,
+          "score": 0.3624439371267822,
+          "strength": 15160.08551466991,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 32,
+              "depth_ppm": 331128.5309387599,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 31,
+              "depth_ppm": 324743.32653726067,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            329424.6459167961,
+            324406.53645322146
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 5.6278872714331705,
+          "epoch_bkjd": 1185.6576027102458,
+          "center_error_hours": 2.1362155018954,
+          "match": true,
+          "score": 1.928749847963918e-22,
+          "strength": 2362.2828238054617,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 15,
+              "depth_ppm": 157572.84538935756,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 15,
+              "depth_ppm": 157664.28511509617,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            157447.88143166967,
+            158622.28377779786
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 5.6278872714331705,
+          "epoch_bkjd": 1188.2013527102458,
+          "center_error_hours": 63.18621550189649,
+          "match": false,
+          "score": 1.928749847963918e-22,
+          "strength": 1507.1800084974464,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 16,
+              "depth_ppm": 108714.79213395802,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 15,
+              "depth_ppm": 100803.09375637797,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            107375.6254706949,
+            103422.83233320348
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 1.928749847963918e-22,
+        "log_depth_ppm": 9.690045664133716,
+        "primary_strength": 0.5176267333699963,
+        "odd_even_strength": 0.5084207883186043,
+        "secondary_ratio": 0.001789533354224406,
+        "secondary_strength": 1.1721871547154266,
+        "quarter_agreement": 0.0,
+        "event_agreement": 0.6,
+        "centroid_strength": 0.44507940345659847,
+        "centroid_quarters": 2.0,
+        "event_count": 30.0,
+        "quarter_count": 2.0
+      },
+      "warnings": [
+        "Primary dip not consistently supported in at least two quarters"
+      ],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 15,
+          "depth_ppm": 12152.99370548012,
+          "strength": 0.4254357912392116
+        },
+        {
+          "quarter": 15,
+          "events": 15,
+          "depth_ppm": 28743.696845161703,
+          "strength": 0.609174481082611
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.25,
+          "depth_ppm": -14.998819872463764,
+          "strength": -0.48519511629863643,
+          "events": 30
+        },
+        {
+          "phase": 0.375,
+          "depth_ppm": -11.549415537798202,
+          "strength": -0.47555809973575464,
+          "events": 30
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": -52549.640994432935,
+          "strength": -6.570868923250177,
+          "events": 33
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": 28.909879171812314,
+          "strength": 1.1721871547154266,
+          "events": 31
+        },
+        {
+          "phase": 0.75,
+          "depth_ppm": 14.892865462745597,
+          "strength": 0.6600859493658133,
+          "events": 32
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 15,
+          "shift_x_millipixel": 0.07953428451656919,
+          "shift_y_millipixel": -1.485486688011406,
+          "strength": 0.44507940345659847
+        },
+        {
+          "quarter": 15,
+          "events": 15,
+          "shift_x_millipixel": -0.660066540500992,
+          "shift_y_millipixel": 2.1921501410133715,
+          "strength": 0.36642331137920636
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0044/004445630/kplr004445630-2012179063303_llc.fits",
+          "sha256": "6e6f08b55df90060dec6f5da6d10a128000434106f7ba14316915e831b757f9e",
+          "samples": 3969,
+          "noise_ppm": 451.5499945211169,
+          "retained": 3969,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0044/004445630/kplr004445630-2013011073258_llc.fits",
+          "sha256": "62acb025c6f931fe2e4f100b18f4f2953558e7bc201f3f38ea0a4dd76d55b278",
+          "samples": 4132,
+          "noise_ppm": 355.3445864283925,
+          "retained": 4132,
+          "removed_positive": 0
+        }
+      ],
+      "missing": [
+        {
+          "quarter": 14,
+          "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr004445630-2012277125453_llc.fits'"
+        }
+      ],
+      "timing": {
+        "period_days": 5.6278872714331705,
+        "epoch_bkjd": 1185.6576027102458,
+        "duration_hours": 1.5
+      },
+      "primary_depth_ppm": 16154.982025658876,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 0.009538481265157682,
+      "decision": "likely_false_positive",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 1.928749847963918e-22,
+    "unmatched_candidates_not_validated": 2
+  },
+  {
+    "kepid": 10614845,
+    "group": "not_transit_like",
+    "catalog_period": 0.573762943,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 188.5653639221564,
+      "quarters": [
+        13,
+        14
+      ],
+      "samples": 7600,
+      "hit": false,
+      "rank": null,
+      "matched_score": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.1034398683381759,
+          "epoch_bkjd": 1183.7987470511969,
+          "center_error_hours": 6.826089859275577,
+          "match": false,
+          "score": null,
+          "strength": 41.74644851182178,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 79,
+              "depth_ppm": 2166.196270023457,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 81,
+              "depth_ppm": 1464.922157241144,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            1257.4247103979142,
+            1372.7015475691328
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 1.1033052389715228,
+          "epoch_bkjd": 1182.9221498056625,
+          "center_error_hours": 0.3238024881014825,
+          "match": false,
+          "score": 0.0016267490326049188,
+          "strength": 28.520273528405507,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 79,
+              "depth_ppm": 678.670354956723,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 79,
+              "depth_ppm": 604.9266282991961,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            433.798850778766,
+            398.0919140977868
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 1.1036757967620405,
+          "epoch_bkjd": 1183.571923791462,
+          "center_error_hours": 1.5004625390885318,
+          "match": false,
+          "score": 0.0013217338437100103,
+          "strength": 28.07960778316042,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 78,
+              "depth_ppm": 657.8051472789226,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 79,
+              "depth_ppm": 121.25426713049947,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            269.5601162795436,
+            200.03793009054638
+          ]
+        }
+      ]
+    },
+    "matched_vetting": null,
+    "matched_cnn_score": null,
+    "unmatched_candidates_not_validated": 3
+  },
+  {
+    "kepid": 7691527,
+    "group": "not_transit_like",
+    "catalog_period": 4.800232532,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 287.5214677983895,
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "samples": 9329,
+      "hit": true,
+      "rank": 1,
+      "matched_score": 6.636260591664647e-18,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 4.800324628271644,
+          "epoch_bkjd": 1187.0322918072343,
+          "center_error_hours": 0.03695761837682099,
+          "match": true,
+          "score": 6.636260591664647e-18,
+          "strength": 762.4930858439789,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 15,
+              "depth_ppm": 228156.14019604985,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 17,
+              "depth_ppm": 225036.88524887932,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 20,
+              "depth_ppm": 235234.38763226668,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            230054.80671650657,
+            225229.47412563243
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 4.8002202786815165,
+          "epoch_bkjd": 1184.4281251405675,
+          "center_error_hours": 52.668623149621354,
+          "match": false,
+          "score": 3.149278612069205e-14,
+          "strength": 655.1300711331622,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 19,
+              "depth_ppm": 168463.4449520937,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 16,
+              "depth_ppm": 153271.23282420097,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 18,
+              "depth_ppm": 170353.12401837515,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            167831.86304233634,
+            167203.02353322975
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 4.607611840640997,
+          "epoch_bkjd": 1183.9822918072343,
+          "center_error_hours": 41.968623149624264,
+          "match": false,
+          "score": 0.16428375175869983,
+          "strength": 31.79917589873837,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 20,
+              "depth_ppm": 2821.9267324719467,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 17,
+              "depth_ppm": 5219.799930968494,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 19,
+              "depth_ppm": 5380.067581152614,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            4216.364169609244,
+            4560.734587371385
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 6.636260591664647e-18,
+        "log_depth_ppm": 12.374735786568841,
+        "primary_strength": 100.0,
+        "odd_even_strength": 0.19097597762258392,
+        "secondary_ratio": 0.00020070065197930106,
+        "secondary_strength": 0.4240458617363758,
+        "quarter_agreement": 1.0,
+        "event_agreement": 1.0,
+        "centroid_strength": 72.26723456211768,
+        "centroid_quarters": 3.0,
+        "event_count": 44.0,
+        "quarter_count": 3.0
+      },
+      "warnings": [
+        "Large flux-weighted centroid shift proxy"
+      ],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 11,
+          "depth_ppm": 233862.753594762,
+          "strength": 52.52416812985891
+        },
+        {
+          "quarter": 14,
+          "events": 13,
+          "depth_ppm": 228133.32594820875,
+          "strength": 43.08492538875527
+        },
+        {
+          "quarter": 15,
+          "events": 20,
+          "depth_ppm": 237522.01210072235,
+          "strength": 100.0
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.25,
+          "depth_ppm": 47.51452762194464,
+          "strength": 0.4240458617363758,
+          "events": 52
+        },
+        {
+          "phase": 0.375,
+          "depth_ppm": -17.81633791508863,
+          "strength": -0.13010112178380684,
+          "events": 47
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": -722.0423126930165,
+          "strength": -3.9330788898523,
+          "events": 49
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": -33.945102385635195,
+          "strength": -0.4251329444403222,
+          "events": 48
+        },
+        {
+          "phase": 0.75,
+          "depth_ppm": -127.9641591573344,
+          "strength": -0.9177611070779385,
+          "events": 47
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 11,
+          "shift_x_millipixel": 5.715548769899215,
+          "shift_y_millipixel": -3.664961105698694,
+          "strength": 32.93236874828249
+        },
+        {
+          "quarter": 14,
+          "events": 13,
+          "shift_x_millipixel": 3.397436509203544,
+          "shift_y_millipixel": -2.3920332590421367,
+          "strength": 38.71263984508844
+        },
+        {
+          "quarter": 15,
+          "events": 20,
+          "shift_x_millipixel": 6.855436666626247,
+          "shift_y_millipixel": -6.370518532563096,
+          "strength": 72.26723456211768
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007691527/kplr007691527-2012179063303_llc.fits",
+          "sha256": "7d4a29fdf62c6c3996a8b2ce9c563dfd7a4f732a780b6d19fa99ef06caf04fd6",
+          "samples": 2752,
+          "noise_ppm": 4844.451817031038,
+          "retained": 2752,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 14,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007691527/kplr007691527-2012277125453_llc.fits",
+          "sha256": "4774eb7edc4017e2fcd9bd26a0822b21c67358b6633b38cd6c73de8f5dd3c847",
+          "samples": 2400,
+          "noise_ppm": 4031.9474922179757,
+          "retained": 2400,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007691527/kplr007691527-2013011073258_llc.fits",
+          "sha256": "c0a5588385bbfbdaa45a1d12f20e57a423387fe8ec4f1ecfc74a054b69ec83ea",
+          "samples": 4178,
+          "noise_ppm": 3183.4496185632056,
+          "retained": 4177,
+          "removed_positive": 1
+        }
+      ],
+      "missing": [],
+      "timing": {
+        "period_days": 4.800324628271644,
+        "epoch_bkjd": 1187.0322918072343,
+        "duration_hours": 2.0
+      },
+      "primary_depth_ppm": 236743.2649239474,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 0.04804699224422918,
+      "decision": "likely_false_positive",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 6.636260591664647e-18,
+    "unmatched_candidates_not_validated": 2
+  },
+  {
+    "kepid": 9099950,
+    "group": "contamination",
+    "catalog_period": 1.111362442,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.3798209223896,
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "samples": 12001,
+      "hit": true,
+      "rank": 1,
+      "matched_score": 0.08469219576287554,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 1.111335612543237,
+          "epoch_bkjd": 1183.6445535256528,
+          "center_error_hours": 0.11703855232889637,
+          "match": true,
+          "score": 0.08469219576287554,
+          "strength": 37.65215266650838,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 79,
+              "depth_ppm": 187.65506925422227,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 79,
+              "depth_ppm": 248.43706809496436,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 81,
+              "depth_ppm": 291.41512858044115,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            237.254426803446,
+            179.10213094812778
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 1.1113802262797652,
+          "epoch_bkjd": 1183.0987201923194,
+          "center_error_hours": 13.21703855232926,
+          "match": false,
+          "score": 0.0036119934753484893,
+          "strength": 15.834953401528027,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 78,
+              "depth_ppm": -4.952443764250081,
+              "positive_depth": false
+            },
+            {
+              "quarter": 14,
+              "events": 80,
+              "depth_ppm": 41.46993715614666,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 83,
+              "depth_ppm": 110.27031185750769,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            55.53511554790003,
+            34.22313235790231
+          ]
+        },
+        {
+          "rank": 3,
+          "period_days": 13.446229813413202,
+          "epoch_bkjd": 1190.0195535256528,
+          "center_error_hours": 7.153230200328881,
+          "match": false,
+          "score": 0.5217162045364941,
+          "strength": 12.868140110318867,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 7,
+              "depth_ppm": 171.15722574106985,
+              "positive_depth": true
+            },
+            {
+              "quarter": 14,
+              "events": 7,
+              "depth_ppm": 53.19784486512713,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 6,
+              "depth_ppm": 215.76130109490776,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            110.1677595169992,
+            111.42303028777167
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 0.08469219576287554,
+        "log_depth_ppm": 5.723343009102415,
+        "primary_strength": 25.991702666476964,
+        "odd_even_strength": 1.7737469209971828,
+        "secondary_ratio": 0.39318731429385134,
+        "secondary_strength": 12.135865616544432,
+        "quarter_agreement": 1.0,
+        "event_agreement": 0.9581589958158996,
+        "centroid_strength": 12.22009644625358,
+        "centroid_quarters": 3.0,
+        "event_count": 239.0,
+        "quarter_count": 3.0
+      },
+      "warnings": [
+        "Strong off-primary dip",
+        "Large flux-weighted centroid shift proxy"
+      ],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 79,
+          "depth_ppm": 251.9616906185851,
+          "strength": 11.732967492663889
+        },
+        {
+          "quarter": 14,
+          "events": 79,
+          "depth_ppm": 302.15902717412035,
+          "strength": 17.19814161533439
+        },
+        {
+          "quarter": 15,
+          "events": 81,
+          "depth_ppm": 362.18212992988884,
+          "strength": 14.256992439669537
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.375,
+          "depth_ppm": -80.01613167474275,
+          "strength": -7.9075837706551155,
+          "events": 237
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": 119.89300690684601,
+          "strength": 12.135865616544432,
+          "events": 239
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": -4.931091583060265,
+          "strength": -0.5046248373371448,
+          "events": 235
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 79,
+          "shift_x_millipixel": 0.023700890181999057,
+          "shift_y_millipixel": 0.07455503799747021,
+          "strength": 5.1747985523143
+        },
+        {
+          "quarter": 14,
+          "events": 79,
+          "shift_x_millipixel": 0.02601313013883555,
+          "shift_y_millipixel": 0.09921122023115458,
+          "strength": 4.286193882044435
+        },
+        {
+          "quarter": 15,
+          "events": 81,
+          "shift_x_millipixel": 0.010566467238959376,
+          "shift_y_millipixel": 0.26104433925411286,
+          "strength": 12.22009644625358
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0090/009099950/kplr009099950-2012179063303_llc.fits",
+          "sha256": "faceba8ac540c902d4a77580631bd18ebbae0583b4f7306568f91a0d3fee0232",
+          "samples": 3865,
+          "noise_ppm": 264.4015705032595,
+          "retained": 3865,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 14,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0090/009099950/kplr009099950-2012277125453_llc.fits",
+          "sha256": "7d434ff4cd83a071252e6fed10bce5a6544d08000077c5cd89e00d11e17a540b",
+          "samples": 4036,
+          "noise_ppm": 264.1700889535753,
+          "retained": 4036,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0090/009099950/kplr009099950-2013011073258_llc.fits",
+          "sha256": "74f04c09c24a709f17b80f695a2263bb78d01e00b52555e3646becc65b6b83b2",
+          "samples": 4100,
+          "noise_ppm": 298.31858796754864,
+          "retained": 4100,
+          "removed_positive": 0
+        }
+      ],
+      "missing": [],
+      "timing": {
+        "period_days": 1.111335612543237,
+        "epoch_bkjd": 1183.6445535256528,
+        "duration_hours": 4.0
+      },
+      "primary_depth_ppm": 304.92592855435595,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 0.1703465334824101,
+      "decision": "needs_review",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 0.08469219576287554,
+    "unmatched_candidates_not_validated": 2
+  },
+  {
+    "kepid": 5544903,
+    "group": "contamination",
+    "catalog_period": 7.57571414,
+    "label": 0,
+    "timing": {
+      "status": "searched",
+      "baseline_days": 288.37961313826963,
+      "quarters": [
+        13,
+        15
+      ],
+      "samples": 8010,
+      "hit": true,
+      "rank": 1,
+      "matched_score": 0.8557158108819144,
+      "candidates": [
+        {
+          "rank": 1,
+          "period_days": 7.575414153621635,
+          "epoch_bkjd": 1183.6610363874274,
+          "center_error_hours": 0.09875838174049179,
+          "match": true,
+          "score": 0.8557158108819144,
+          "strength": 9.057636772658881,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 12,
+              "depth_ppm": 333.72508480883357,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 12,
+              "depth_ppm": 593.6748956184567,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            461.6629152843776,
+            333.17682139333283
+          ]
+        },
+        {
+          "rank": 2,
+          "period_days": 13.239653282853443,
+          "epoch_bkjd": 1191.5152030540942,
+          "center_error_hours": 6.5841022582613355,
+          "match": false,
+          "score": null,
+          "strength": 5.662961614597191,
+          "quarter_checks": [
+            {
+              "quarter": 13,
+              "events": 7,
+              "depth_ppm": 552.5252731142239,
+              "positive_depth": true
+            },
+            {
+              "quarter": 15,
+              "events": 7,
+              "depth_ppm": 581.2007336840619,
+              "positive_depth": true
+            }
+          ],
+          "odd_even_depth_ppm": [
+            699.0452025689153,
+            421.48498144234384
+          ]
+        }
+      ]
+    },
+    "matched_vetting": {
+      "status": "measured",
+      "features": {
+        "cnn_score": 0.8557158108819144,
+        "log_depth_ppm": 6.232656603207845,
+        "primary_strength": 8.45456270623504,
+        "odd_even_strength": 1.0247967003131666,
+        "secondary_ratio": 0.17615425680195593,
+        "secondary_strength": 1.085509250357661,
+        "quarter_agreement": 1.0,
+        "event_agreement": 0.875,
+        "centroid_strength": 10.085839152905095,
+        "centroid_quarters": 2.0,
+        "event_count": 24.0,
+        "quarter_count": 2.0
+      },
+      "warnings": [
+        "Large flux-weighted centroid shift proxy"
+      ],
+      "quarter_checks": [
+        {
+          "quarter": 13,
+          "events": 12,
+          "depth_ppm": 390.91335273311324,
+          "strength": 4.416577113016543
+        },
+        {
+          "quarter": 15,
+          "events": 12,
+          "depth_ppm": 563.282077261057,
+          "strength": 6.286728335457905
+        }
+      ],
+      "secondary_checks": [
+        {
+          "phase": 0.25,
+          "depth_ppm": -66.52840299448127,
+          "strength": -0.6005073418648335,
+          "events": 21
+        },
+        {
+          "phase": 0.375,
+          "depth_ppm": -4.290279051077928,
+          "strength": -0.05960235875554912,
+          "events": 22
+        },
+        {
+          "phase": 0.5,
+          "depth_ppm": 89.50506681071334,
+          "strength": 1.085509250357661,
+          "events": 23
+        },
+        {
+          "phase": 0.625,
+          "depth_ppm": -21.909450327262103,
+          "strength": -0.40538141943294215,
+          "events": 24
+        },
+        {
+          "phase": 0.75,
+          "depth_ppm": -46.318697246167105,
+          "strength": -0.5598252405401634,
+          "events": 24
+        }
+      ],
+      "centroid_checks": [
+        {
+          "quarter": 13,
+          "events": 12,
+          "shift_x_millipixel": 1.0997682883839843,
+          "shift_y_millipixel": 0.6392930641254679,
+          "strength": 10.085839152905095
+        },
+        {
+          "quarter": 15,
+          "events": 12,
+          "shift_x_millipixel": 1.0945964342568004,
+          "shift_y_millipixel": 0.704257394090746,
+          "strength": 8.181546402392033
+        }
+      ],
+      "sources": [
+        {
+          "quarter": 13,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005544903/kplr005544903-2012179063303_llc.fits",
+          "sha256": "ea924155591c4d1ccb68008f5992816238adcffc8fa4007c4b8e9af056b7a42c",
+          "samples": 3915,
+          "noise_ppm": 461.73714044223317,
+          "retained": 3915,
+          "removed_positive": 0
+        },
+        {
+          "quarter": 15,
+          "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0055/005544903/kplr005544903-2013011073258_llc.fits",
+          "sha256": "d67ba734484b34e70fed9e8af0b33c19e0b322881cc983902a536266b979b96f",
+          "samples": 4095,
+          "noise_ppm": 496.4278926207252,
+          "retained": 4095,
+          "removed_positive": 0
+        }
+      ],
+      "missing": [
+        {
+          "quarter": 14,
+          "reason": "[Errno 2] No such file or directory: '/workspace/scratch/37226abb4a7d/exo-precision-vetter/cache/kplr005544903-2012277125453_llc.fits'"
+        }
+      ],
+      "timing": {
+        "period_days": 7.575414153621635,
+        "epoch_bkjd": 1183.6610363874274,
+        "duration_hours": 2.0
+      },
+      "primary_depth_ppm": 508.106181682233,
+      "cnn_weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+      "score": 0.8438249838320966,
+      "decision": "needs_review",
+      "thresholds": {
+        "high": 0.91888638190739,
+        "low": 0.16982909184019515,
+        "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"
+      }
+    },
+    "matched_cnn_score": 0.8557158108819144,
+    "unmatched_candidates_not_validated": 1
+  }
+]

@@ -1,6 +1,6 @@
 # Exoplanet Finder
 
-A standalone, CPU-friendly project that uses **real NASA Kepler photometry** to vet already-detected transit candidates. It does not simulate training observations, search blindly for transits, discover planets, or confirm planetary status.
+A standalone, CPU-friendly astronomy lab using **real NASA Kepler photometry** to search for repeating transit-like signals and score them with a CNN. It does not simulate training observations, claim discoveries, or confirm planetary status. Discovery and known-timing vetting are distinct workflows.
 
 ## Try it yourself
 
@@ -44,15 +44,11 @@ On 42 untouched stars: 34/42 correct at a 0.50 cutoff (22/23 confirmed planets c
 
 This is a one-quarter pilot for a restricted sample of known short-period signals and one false-positive category. Scores are uncalibrated; performance on noise, background contamination, unseen duration/period regimes, TESS or new targets is not established. Catalog ephemerides are assumed to be given. The split does not make the catalog ephemeris a blind discovery. An astronomy-grade evaluation should rerun on a larger multi-quarter dataset with new stellar and target-disjoint checks and broader negatives. See docs/ for the record of what's done and what remains proposed.
 
-## Agent foundation preview
+## Evidence-first analysis (no conversational AI)
 
-After installing dependencies, run `python vet_signal.py "Kepler-10 b"` for a known-event evidence report. This offline baseline does not use an LLM. See [the agent foundation replay](docs/AGENT-FOUNDATION.md) for the eclipse, cache-miss and ambiguous-host examples.
+The former experimental LLM router and its provider-specific tests are removed from this version. Previous checkpoints retain those experiments. There is no OpenAI API key, Ollama installation, conversational model, or remote inference requirement. The dashboard's local HTTP endpoint only serves scientific calculations from this computer.
 
-## Optional LLM tool-selection preview
-
-The [router walkthrough](docs/AGENT-ROUTER.md) shows how to list known signals or ask for vetting in plain English. The live router needs an OpenAI API key; the original offline commands and automated tests still do not.
-
-For a no-key alternative, install Ollama and use `--provider ollama`. See [local setup and verification](docs/OLLAMA.md).
+Use the **Field guide** for plain-language definitions, and **Understand this result** in each candidate or known-signal report for explanations derived deterministically from actual measurements. The CNN remains the default classifier; the separate precision-evidence experiment is optional and unchanged. See [Evidence-only design](docs/EVIDENCE-ONLY.md).
 
 ## Offline dashboard
 
@@ -94,8 +90,7 @@ python search_transits.py YOUR_NUMERIC_KIC --download
 
 Eight real Q14 host observations are bundled. Read [the method and results](docs/BLIND-SEARCH.md)
 before interpreting the search or scores. All six new evaluation targets were selected
-before the search and excluded from the existing CNN splits. The old known-signal
-dashboard and optional agent router continue to work; the search does not call an LLM.
+before the search and excluded from the existing CNN splits. The known-signal dashboard continues to work; the search does not call an LLM.
 
 The earlier portable replay is preserved in the private blind-search checkpoint; the updated Transit Lab replay is in `examples/Exoplanet-Finder-Transit-Lab-Replay.html`.
 The branch preserves the complete source and observations; use GitHub's Download ZIP or clone this branch.
@@ -108,10 +103,14 @@ tabs. For a no-install demo, open `examples/Exoplanet-Finder-Transit-Lab-Replay.
 in a browser. The live local Python dashboard is still launched with `python dashboard.py`.
 See [Transit Lab](docs/TRANSIT-LAB.md) for scope, approval and verification.
 
-Current development checkpoint: `feature/transit-lab`, extending `ac65ab9` without changes to main, the science pipeline, or model weights.
+Historical design checkpoint: `feature/transit-lab` extends `ac65ab9`. Latest verified GitHub checkpoint is `feature/multi-quarter` (f40f2e3); subsequent experiments and this evidence-only update are preserved locally, not pushed.
 
 ## Multi-quarter experiment
 
 Choose Q13–15 experiment in Discovery to try the new search. At least two saved quarters required; the previous Q14 workflow remains default. The new mode uses quarter-wise detrending, gap-aware search, noise weighting, diagnostic odd/even and quarter depths, and separate experimental weights. The original proven classifier remains unchanged. Run python multiquarter.py NUMERIC_KIC for CLI, python restore_multiquarter.py to restore the exact recorded public FITS snapshot, and python train_multiquarter.py for an explicitly new training run in a copy of this checkpoint. See [method and evidence](docs/MULTIQUARTER.md).
 
-Current review checkpoint: feature/multi-quarter, based on feature/transit-lab commit 83c8696. The diagnostic FITS subset is bundled; restore_multiquarter.py verifies the entire 151-file acquisition snapshot from public MAST. The three original raw-data archives are separately preserved.
+## Consistent training experiment
+The separate candidate CNN uses only gap-aware, multi-quarter training folds. The corrected train split excludes a previous demo star. Use python consistent_search.py NUMERIC_KIC to opt in; dashboard default search/weights stay unchanged. See docs/CONSISTENT-MODEL.md. Recreate public observations with python restore_consistent.py, which verifies hashes against the acquisition manifest.
+
+## Precision vetting experiment
+Select Precision vetting in Discovery (Q13–15), then choose a Vetting example. New classifier uses fixed CNN output and measured evidence; separate calibrated thresholds yield promising, likely false positive or needs further investigation. The strict hybrid policy advanced zero planets on its initial frozen test, so it is deliberately experimental. The previous modes remain unchanged. CLI: python precision_search.py NUMERIC_KIC. Reproduce downloaded data with python restore_precision.py. See docs/PRECISION-VETTER.md and the Evaluation tab.

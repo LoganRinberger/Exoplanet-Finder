@@ -1,0 +1,99 @@
+train eligible 184 attempted 196
+validation eligible 14 attempted 16
+seed 439 validation loss 0.4390299205863341 epoch 50
+seed 20261222 validation loss 0.41829404560518285 epoch 50
+seed 20261223 validation loss 0.41530152568856593 epoch 39
+test eligible 29 attempted 32
+{
+  "attempted_by_split": {
+    "train": 196,
+    "validation": 16,
+    "test": 32
+  },
+  "accepted_by_split": {
+    "train": 184,
+    "validation": 14,
+    "test": 29
+  },
+  "train_origins": {
+    "fresh": 43,
+    "original_train": 119,
+    "previous_train": 22
+  },
+  "chosen_seed": 20261223,
+  "epoch": 39,
+  "metrics": {
+    "original": {
+      "roc_auc": 0.7238095238095238,
+      "average_precision": 0.646206769421055,
+      "accuracy": 0.6896551724137931,
+      "balanced_accuracy": 0.6976190476190476,
+      "precision": 0.6190476190476191,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          7,
+          8
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    "prior_multi": {
+      "roc_auc": 0.7571428571428571,
+      "average_precision": 0.6787288108716679,
+      "accuracy": 0.6206896551724138,
+      "balanced_accuracy": 0.6261904761904762,
+      "precision": 0.5789473684210527,
+      "recall": 0.7857142857142857,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          7,
+          8
+        ],
+        [
+          3,
+          11
+        ]
+      ]
+    },
+    "consistent": {
+      "roc_auc": 0.8714285714285714,
+      "average_precision": 0.8804173347447293,
+      "accuracy": 0.6551724137931034,
+      "balanced_accuracy": 0.6642857142857144,
+      "precision": 0.5909090909090909,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          6,
+          9
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    "linear": {
+      "roc_auc": 0.8476190476190476,
+      "average_precision": 0.8597126286412,
+      "accuracy": 0.6206896551724138,
+      "balanced_accuracy": 0.6309523809523809,
+      "precision": 0.5652173913043478,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          5,
+          10
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    }
+  }
+}

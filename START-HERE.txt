@@ -1,3 +1,5 @@
+Current version: see EVIDENCE-START.txt. No conversational LLM is needed.
+
 EXOPLANET FINDER — TRANSIT LAB
 
 Open examples/Exoplanet-Finder-Transit-Lab-Replay.html in your browser.

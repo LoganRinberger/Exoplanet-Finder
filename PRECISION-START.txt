@@ -1,0 +1,23 @@
+Current version: see EVIDENCE-START.txt. No conversational LLM is needed.
+
+TRANSIT LAB — PRECISION VETTING EXPERIMENT
+
+The earlier Q14 and Q13–15 search modes and their weights are unchanged.
+Select "Precision vetting" in Discovery to enable the new experimental
+post-search evidence check. It uses a preserved CNN plus trained logistic
+evidence classifier, threshold pair fit on separate calibration data, and
+explicit "Needs further investigation" instead of forcing a decision.
+
+Run locally:
+  python -m pip install -r requirements.txt
+  python dashboard.py
+  open http://127.0.0.1:8765
+  select Precision vetting and type an example KIC
+CLI: python precision_search.py NUMERIC_KIC
+Use python restore_precision.py for the recorded fresh FITS snapshot.
+Public files are verified by SHA256. Missing data are not filled or assumed
+to pass. No automatic network request is performed during a search.
+See docs/PRECISION-VETTER.md; these scores are not probabilities and do not
+confirm planets. False positives/rejected planets and uncertain results all matter.
+
+Offline: open examples/Exoplanet-Finder-Evidence-Guide.html in a browser, then click Vetting examples: KIC 4757331 (eclipse reference) and KIC 7120108 (planet reference, review). This replays saved exact runs, not live analysis.

@@ -1,3 +1,5 @@
+> **Historical checkpoint only.** December 27: Logan removed the conversational LLM layer from the current project. Prior branches remain preserved; do not follow provider setup instructions for this version. The deterministic known-event vetter remains.
+
 # Agent foundation: offline Kepler replay
 
 **Implemented and tested:** The command resolves an exact name, KOI or KIC against the saved catalog; calls the existing known-event analysis; and returns JSON with a tool trace. The archive disposition is separate from the uncalibrated model score. No network, API key, LLM, retraining, or change to the original classifier is needed at runtime. Setup is in the [README](../README.md).

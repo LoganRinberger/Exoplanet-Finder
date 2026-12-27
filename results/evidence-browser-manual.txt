@@ -1,0 +1,8 @@
+Managed Chrome preview, Dec 27 2026:
+PASS default KIC 11904151; period .83749 d, CNN .624, expanded deterministic explanation.
+PASS KIC 4757331 optional precision mode; likely false positive, CNN .273, odd/even 52.01, centroid proxy 42.55, missing Q14.
+PASS KIC 7120108 precision mode; CNN .783, hybrid .748, needs further investigation.
+PASS known K01177.01, .635 CNN score and separate archive eclipse label.
+PASS Field guide tab, 10 explanatory cards; Evaluation 7/23 -> 2/23 and 11/11 retained unchanged.
+No application-origin console error observed. Browser extension logged metadata errors unrelated to the app.
+Headless Playwright launch blocked by missing chromium executable; no mobile viewport check this update.

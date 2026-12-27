@@ -1,0 +1,533 @@
+train 10975146 planet measured
+train 6964929 planet measured
+train 9278725 planet measured
+train 6265792 planet measured
+train 7605093 planet insufficient_quarters
+train 10489345 planet measured
+train 10525027 planet measured
+train 4917596 planet measured
+train 11650401 planet measured
+train 9881662 planet measured
+train 7447200 planet measured
+train 6383785 planet measured
+train 5629353 planet insufficient_quarters
+train 9020160 planet measured
+train 7871954 planet measured
+train 9009036 planet measured
+train 10748390 planet measured
+train 4932442 planet measured
+train 11080405 planet measured
+train 8628758 planet measured
+train 9766437 planet measured
+train 9146018 planet measured
+train 9458613 planet measured
+train 11709124 planet measured
+train 10743600 eclipse measured
+train 4902030 eclipse measured
+train 12356746 eclipse measured
+train 4571536 eclipse measured
+train 4365461 eclipse measured
+train 8953257 eclipse measured
+train 9479460 eclipse insufficient_quarters
+train 9592575 eclipse measured
+train 10338279 eclipse cnn_unavailable
+train 11858541 eclipse measured
+train 8374499 eclipse measured
+train 4247791 eclipse measured
+train 5286786 eclipse measured
+train 6056992 eclipse measured
+train 8128067 eclipse measured
+train 8075618 eclipse measured
+train 6679504 not_transit_like measured
+train 4284147 not_transit_like measured
+train 8285970 not_transit_like measured
+train 4446411 not_transit_like measured
+train 5009688 not_transit_like measured
+train 9958053 not_transit_like measured
+train 10581918 not_transit_like measured
+train 8196180 not_transit_like measured
+train 6042116 not_transit_like measured
+train 11463950 not_transit_like measured
+train 10490960 not_transit_like measured
+train 4073730 not_transit_like measured
+train 5632781 not_transit_like measured
+train 5738506 not_transit_like measured
+train 8719324 not_transit_like measured
+train 4937143 not_transit_like insufficient_quarters
+train 7282154 contamination measured
+train 5041847 contamination measured
+train 6519865 contamination measured
+train 7117355 contamination measured
+train 5307858 contamination measured
+train 12062667 contamination measured
+train 5814013 contamination measured
+train 10191036 contamination measured
+train 6929285 contamination measured
+train 3119256 contamination measured
+train 6364200 contamination measured
+train 4951249 contamination measured
+train 10002266 contamination measured
+train 4077901 contamination measured
+train 8429014 contamination measured
+train 7466863 contamination measured
+calibration 5942808 planet measured
+calibration 9967771 planet measured
+calibration 7826620 planet measured
+calibration 10057494 planet measured
+calibration 7604328 planet measured
+calibration 6387542 planet measured
+calibration 7458762 planet measured
+calibration 6871071 planet measured
+calibration 7977197 planet measured
+calibration 7455287 planet measured
+calibration 11705004 planet measured
+calibration 3661886 planet measured
+calibration 3547315 eclipse measured
+calibration 5621294 eclipse measured
+calibration 11099351 eclipse measured
+calibration 3973002 eclipse measured
+calibration 8453191 eclipse measured
+calibration 8504570 eclipse measured
+calibration 10345478 eclipse measured
+calibration 9963461 eclipse measured
+calibration 2694632 not_transit_like measured
+calibration 10613718 not_transit_like measured
+calibration 5814635 not_transit_like measured
+calibration 3834317 not_transit_like measured
+calibration 12021943 not_transit_like measured
+calibration 7421876 not_transit_like measured
+calibration 4141587 not_transit_like measured
+calibration 6301030 not_transit_like measured
+calibration 5471566 contamination measured
+calibration 8179190 contamination measured
+calibration 3328052 contamination measured
+calibration 12506342 contamination measured
+calibration 12107008 contamination measured
+calibration 3735634 contamination measured
+calibration 9850893 contamination measured
+calibration 9850957 contamination measured
+FROZEN policy {"cnn_policy": {"high": 0.807236434028712, "low": 0.43195405918871954, "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"}, "hybrid_score_policy": {"high": 0.91888638190739, "low": 0.16982909184019515, "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"}, "hybrid_policy": {"high": 0.91888638190739, "low": 0.16982909184019515, "constraint": "0 observed calibration false-promising and 0 false-rejected planets, maximize respective coverage; does not guarantee zero test errors"}}
+test 7120108 planet measured
+test 4144576 planet measured
+test 8558011 planet insufficient_quarters
+test 4466677 planet measured
+test 5358624 planet measured
+test 11135308 planet measured
+test 11187436 planet measured
+test 3940418 planet measured
+test 10482160 planet measured
+test 5299459 planet measured
+test 10122538 planet measured
+test 1872821 planet measured
+test 4757331 eclipse measured
+test 4480676 eclipse measured
+test 4739194 eclipse measured
+test 8823397 eclipse measured
+test 4445630 eclipse measured
+test 6449358 eclipse measured
+test 6859813 eclipse measured
+test 8678664 eclipse measured
+test 10614845 not_transit_like measured
+test 9957351 not_transit_like measured
+test 9643210 not_transit_like measured
+test 10989032 not_transit_like measured
+test 7691527 not_transit_like measured
+test 10614158 not_transit_like insufficient_quarters
+test 7670485 not_transit_like measured
+test 9509207 not_transit_like measured
+test 9099950 contamination measured
+test 8487838 contamination measured
+test 2570432 contamination measured
+test 4356621 contamination measured
+test 5544903 contamination measured
+test 3124598 contamination measured
+test 7877818 contamination measured
+test 9468382 contamination measured
+{
+  "calibration": {
+    "metrics": {
+      "cnn_fixed": {
+        "planet": {
+          "attempted": 12,
+          "measured": 12,
+          "promising_candidate": 12,
+          "likely_false_positive": 0,
+          "needs_review": 0
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 1,
+          "likely_false_positive": 7,
+          "needs_review": 0
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 2,
+          "likely_false_positive": 6,
+          "needs_review": 0
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 6,
+          "likely_false_positive": 2,
+          "needs_review": 0
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 36,
+          "promising_candidate": 21,
+          "likely_false_positive": 15,
+          "needs_review": 0
+        }
+      },
+      "hybrid_fixed": {
+        "planet": {
+          "attempted": 12,
+          "measured": 12,
+          "promising_candidate": 10,
+          "likely_false_positive": 2,
+          "needs_review": 0
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 1,
+          "likely_false_positive": 7,
+          "needs_review": 0
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 1,
+          "likely_false_positive": 7,
+          "needs_review": 0
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 2,
+          "likely_false_positive": 6,
+          "needs_review": 0
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 36,
+          "promising_candidate": 14,
+          "likely_false_positive": 22,
+          "needs_review": 0
+        }
+      },
+      "cnn_calibrated": {
+        "planet": {
+          "attempted": 12,
+          "measured": 12,
+          "promising_candidate": 3,
+          "likely_false_positive": 0,
+          "needs_review": 9
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 7,
+          "needs_review": 1
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 36,
+          "promising_candidate": 3,
+          "likely_false_positive": 15,
+          "needs_review": 18
+        }
+      },
+      "hybrid_score_only": {
+        "planet": {
+          "attempted": 12,
+          "measured": 12,
+          "promising_candidate": 1,
+          "likely_false_positive": 0,
+          "needs_review": 11
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 5,
+          "needs_review": 3
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 36,
+          "promising_candidate": 1,
+          "likely_false_positive": 13,
+          "needs_review": 22
+        }
+      },
+      "hybrid_calibrated": {
+        "planet": {
+          "attempted": 12,
+          "measured": 12,
+          "promising_candidate": 1,
+          "likely_false_positive": 0,
+          "needs_review": 11
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 5,
+          "needs_review": 3
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 36,
+          "promising_candidate": 1,
+          "likely_false_positive": 13,
+          "needs_review": 22
+        }
+      }
+    },
+    "auc": {
+      "cnn": 0.8888888888888888,
+      "hybrid": 0.8854166666666667
+    }
+  },
+  "test": {
+    "metrics": {
+      "cnn_fixed": {
+        "planet": {
+          "attempted": 12,
+          "measured": 11,
+          "promising_candidate": 11,
+          "likely_false_positive": 0,
+          "needs_review": 1
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 8,
+          "needs_review": 0
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 7,
+          "promising_candidate": 1,
+          "likely_false_positive": 6,
+          "needs_review": 1
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 6,
+          "likely_false_positive": 2,
+          "needs_review": 0
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 34,
+          "promising_candidate": 18,
+          "likely_false_positive": 16,
+          "needs_review": 2
+        }
+      },
+      "hybrid_fixed": {
+        "planet": {
+          "attempted": 12,
+          "measured": 11,
+          "promising_candidate": 11,
+          "likely_false_positive": 0,
+          "needs_review": 1
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 8,
+          "needs_review": 0
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 7,
+          "promising_candidate": 0,
+          "likely_false_positive": 7,
+          "needs_review": 1
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 2,
+          "likely_false_positive": 6,
+          "needs_review": 0
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 34,
+          "promising_candidate": 13,
+          "likely_false_positive": 21,
+          "needs_review": 2
+        }
+      },
+      "cnn_calibrated": {
+        "planet": {
+          "attempted": 12,
+          "measured": 11,
+          "promising_candidate": 5,
+          "likely_false_positive": 0,
+          "needs_review": 7
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 8,
+          "needs_review": 0
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 7,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 34,
+          "promising_candidate": 5,
+          "likely_false_positive": 16,
+          "needs_review": 15
+        }
+      },
+      "hybrid_score_only": {
+        "planet": {
+          "attempted": 12,
+          "measured": 11,
+          "promising_candidate": 0,
+          "likely_false_positive": 0,
+          "needs_review": 12
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 7,
+          "promising_candidate": 0,
+          "likely_false_positive": 5,
+          "needs_review": 3
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 34,
+          "promising_candidate": 0,
+          "likely_false_positive": 13,
+          "needs_review": 23
+        }
+      },
+      "hybrid_calibrated": {
+        "planet": {
+          "attempted": 12,
+          "measured": 11,
+          "promising_candidate": 0,
+          "likely_false_positive": 0,
+          "needs_review": 12
+        },
+        "eclipse": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 6,
+          "needs_review": 2
+        },
+        "not_transit_like": {
+          "attempted": 8,
+          "measured": 7,
+          "promising_candidate": 0,
+          "likely_false_positive": 5,
+          "needs_review": 3
+        },
+        "contamination": {
+          "attempted": 8,
+          "measured": 8,
+          "promising_candidate": 0,
+          "likely_false_positive": 2,
+          "needs_review": 6
+        },
+        "all": {
+          "attempted": 36,
+          "measured": 34,
+          "promising_candidate": 0,
+          "likely_false_positive": 13,
+          "needs_review": 23
+        }
+      }
+    },
+    "auc": {
+      "cnn": 0.9288537549407115,
+      "hybrid": 0.9802371541501977
+    }
+  }
+}

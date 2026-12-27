@@ -4,11 +4,11 @@
 3. Proposed: Add Box Least Squares or a comparable periodic transit search upstream of the classifier, then test it on unseen light curves end to end. Report recovery of known injected/known catalog events and false triggers separately from the real-data-only vetter. Ask before introducing injected data into training or changing the real-data constraint.
 4. Proposed: Build a visual review interface with period, global/local curve, archive label, score and links. Keep the optional interface separate from ORION unless requested.
 
-Agent track (in parallel): the offline baseline and optional LLM tool-selection interface are implemented. Next: run the live model cases in [the router walkthrough](AGENT-ROUTER.md), measure correct and unnecessary tool calls, and compare against the fixed CLI on the same saved data. An evidence plot is still proposed. Keep blind search separate.
+Historical, superseded agent track: the offline baseline and optional LLM tool-selection interface are implemented. Next: run the live model cases in [the router walkthrough](AGENT-ROUTER.md), measure correct and unnecessary tool calls, and compare against the fixed CLI on the same saved data. An evidence plot is still proposed. Keep blind search separate.
 
-Local provider: implemented and fixture-tested. Next, run the [two local model cases](OLLAMA.md) before building conversational follow-ups.
+Historical local provider: implemented and fixture-tested, later removed per EXO-017. No live model test is required.
 
-5. Implemented locally: readable cached-data dashboard. Next: review the dashboard in use, and test local LLM routing separately when a computer is available.
+5. Implemented locally: readable cached-data dashboard. Next: review the dashboard in use, with contextual explanations; local LLM work is retired.
 
 6. Implemented: first timing-blind BLS search and CNN vetting. Next: fresh independent validation after improved detrending, alias rejection, and wider coverage.
 
@@ -18,3 +18,9 @@ Local provider: implemented and fixture-tested. Next, run the [two local model c
 
 9. Approved and implemented experiment: Q13–15 detrending and stitched BLS plus expansion of CNN training. Results and caveats in MULTIQUARTER.md; model promotion requires evidence of an improvement, and fresh test targets are needed for any subsequent tuning.
 10. Future projects, after Exoplanet Finder is finished: biblical project first, then computer vision gesture project. Not part of this codebase.
+
+11. Consistent multi-quarter training completed experimentally; do not promote. Corrected model ranks known-timing samples better but 0.50 cutoff and matched blind audit show eclipse false alerts. Next use a new calibration cohort, choose threshold on validation only, and test decisions/physical evidence on wholly new hosts.
+
+12. Implemented experiment: precision vetter hard negatives, physical checks and validation-only abstention. Fixed hybrid reduces false alerts; strict guard too conservative. Next use new calibration and test data for practical operating point and stronger contamination localization.
+
+13. Approved December 27: remove conversational AI and replace it with deterministic educational evidence explanations. Keep CNN, BLS, optional precision experiment, and all measured results. Next scientific step: target-pixel difference images and fresh independent tests; do not promote the strict hybrid without evidence.

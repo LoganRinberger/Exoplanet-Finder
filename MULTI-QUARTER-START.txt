@@ -1,3 +1,5 @@
+Current version: see EVIDENCE-START.txt. No conversational LLM is needed.
+
 EXOPLANET FINDER — MULTI-QUARTER EXPERIMENT
 Start with examples/Exoplanet-Finder-Multi-Quarter-Replay.html. Open in a browser.
 The standalone file replays the eight original Q14 results and Kepler-10

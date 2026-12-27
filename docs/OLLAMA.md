@@ -1,3 +1,5 @@
+> **Historical checkpoint only.** December 27: Logan removed the conversational LLM layer from the current project. Prior branches remain preserved; do not follow provider setup instructions for this version. The deterministic known-event vetter remains.
+
 # Run the tool selector locally with Ollama
 
 1. Install [Ollama](https://ollama.com/download) and make sure it is running. Pull `qwen3:4b` once (about 2.5 GB). The download needs internet access; subsequent local inference does not require an OpenAI key. Use a locally downloaded model and disable Ollama cloud features if you want local-only inference.

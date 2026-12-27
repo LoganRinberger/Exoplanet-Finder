@@ -1,0 +1,7 @@
+{
+  "query": "select d.kepid,d.kepoi_name,d.koi_period,d.koi_time0bk,d.koi_duration,\nd.koi_pdisposition,d.koi_fpflag_nt,d.koi_fpflag_ss,d.koi_fpflag_co,d.koi_fpflag_ec,\nc.koi_disposition,c.kepler_name\nfrom q1_q17_dr25_koi d join cumulative c on d.kepoi_name=c.kepoi_name\nwhere d.koi_period between 0.4 and 16 and d.koi_duration between 0.3 and 15\nand (c.koi_disposition='CONFIRMED' or c.koi_disposition='FALSE POSITIVE')",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+d.kepid%2Cd.kepoi_name%2Cd.koi_period%2Cd.koi_time0bk%2Cd.koi_duration%2C%0Ad.koi_pdisposition%2Cd.koi_fpflag_nt%2Cd.koi_fpflag_ss%2Cd.koi_fpflag_co%2Cd.koi_fpflag_ec%2C%0Ac.koi_disposition%2Cc.kepler_name%0Afrom+q1_q17_dr25_koi+d+join+cumulative+c+on+d.kepoi_name%3Dc.kepoi_name%0Awhere+d.koi_period+between+0.4+and+16+and+d.koi_duration+between+0.3+and+15%0Aand+%28c.koi_disposition%3D%27CONFIRMED%27+or+c.koi_disposition%3D%27FALSE+POSITIVE%27%29&format=csv",
+  "sha256": "de8d6988087bd0e5ffdfc4d144d8c32a82628368f1b2cf3b0f96042c2207201c",
+  "available_rows": 4505,
+  "cohort_hosts": 144
+}

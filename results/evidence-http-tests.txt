@@ -1,0 +1,4 @@
+PASS localhost page with guide and evidence panel
+PASS actual Q14 eclipse score and separate catalog flag
+PASS actual precision search, needs review
+PASS conversational action rejected

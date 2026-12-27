@@ -1,0 +1,4 @@
+Precision checkbox present
+Cache miss stops safely
+Existing catalog lookup intact
+Real Kepler-10 HTTP search needs_review 0.7671721434753566

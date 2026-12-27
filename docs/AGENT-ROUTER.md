@@ -1,3 +1,5 @@
+> **Historical checkpoint only.** December 27: Logan removed the conversational LLM layer from the current project. Prior branches remain preserved; do not follow provider setup instructions for this version. The deterministic known-event vetter remains.
+
 # Optional model tool selection
 
 ## What the model does

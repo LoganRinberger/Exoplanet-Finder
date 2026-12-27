@@ -1,0 +1,8 @@
+7120108 planet searched True needs_review
+11187436 planet searched False None
+4757331 eclipse searched True likely_false_positive
+4445630 eclipse searched True likely_false_positive
+10614845 not_transit_like searched False None
+7691527 not_transit_like searched True likely_false_positive
+9099950 contamination searched True needs_review
+5544903 contamination searched True needs_review

@@ -18,8 +18,11 @@ SEARCH_EXAMPLES = ("11904151", "3547091", "5773121", "11754553", "7097965",
 
 def analyze(action, query, cache=ROOT / "cache", weights=ROOT / "results/transit_cnn.npz"):
     query = query.strip()
-    if not query or len(query) > 100 or action not in {"list", "vet", "search", "multi"}:
+    if not query or len(query) > 100 or action not in {"list", "vet", "search", "multi", "precision"}:
         raise ValueError("Enter a target name, KOI or KIC ID (up to 100 characters).")
+    if action == "precision":
+        from precision_search import search
+        return search(query, cache, include_series=True)
     if action == "multi":
         from multiquarter import search
         return search(query, cache, ROOT / "results/multiquarter_cnn.npz", include_series=True)

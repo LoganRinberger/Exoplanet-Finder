@@ -27,4 +27,10 @@
 
 - 2026-12-22 UTC: multi-quarter search experiment, frozen new 48-host cohort, Q13–15 public FITS acquisition and separate CNN retraining; 44 automated tests passed. Old Q14/search and known vetting remain available.
 
-- 2026-12-22 UTC: private multi-quarter checkpoint; keep Transit Lab and previous branches intact. Git includes runnable diagnostic FITS subset and exact frozen prepared arrays; restore all 151 archived public FITS via manifest or quarter archives.
+- 2026-12-22 UTC: consistently processed training experiment, 647 verified files for 244 frozen hosts, fresh held-out evaluation, demo overlap integrity finding and corrective rerun. Experimental weights remain opt-in; current default unchanged.
+
+- 2026-12-22 UTC: new precision vetting experiment using 144 fresh host IDs and 384 verified FITS, learned hybrid model, independent cutoff calibration, blind audit and optional dashboard verdicts; 56 tests passed. Strict policy unpromoted.
+
+- 2026-12-27: removed active LLM router and its provider-specific test files; added contextual explanations and Field guide to Transit Lab. Preserved science, prior models and results, and historical checkpoints.
+
+- 2026-12-27: Logan signed off on the evidence-only checkpoint; next approved work is annotated target-pixel visualization. No routine ZIP deliveries; review subsequent changes before pushing.

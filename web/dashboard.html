@@ -13,11 +13,12 @@
 @media(max-width:1170px){.workspace{grid-template-columns:180px minmax(0,1fr) minmax(228px,.8fr);gap:10px}.panel{padding:14px}.candidate-table th,.candidate-table td{padding:7px 4px;font-size:.76rem}.candidate-table td button{font-size:.76rem}.pagehead{gap:10px}.searchbox input{width:172px}.meta{display:none}}
 @media(max-width:920px){.workspace{grid-template-columns:minmax(0,1fr) minmax(230px,.72fr)}.library{grid-column:1/-1}.starlist{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}.starlist button{flex:none;border-color:var(--line);padding:6px 10px;min-height:44px}.starlist small{display:none!important}.library-footer{display:none}}
 @media(max-width:660px){main{width:calc(100% - 24px);margin:14px auto 26px}.topbar{padding:12px;gap:4px;display:block}.brand{font-size:1.12rem}.nav{gap:13px;margin-top:7px}.nav button{min-height:42px;padding:0 2px;font-size:.9rem}.pagehead{display:block;margin-bottom:12px}.searchbox{margin-top:14px;width:100%}.searchbox input{flex:1;width:auto}.workspace{grid-template-columns:minmax(0,1fr)}.library{grid-column:auto}.panel,.card{padding:12px;border-radius:9px}.starlist{gap:5px}.starlist button{font-size:.78rem;padding:5px 8px}.starlist button small{display:none}.stats,.two,.evaluation-panel .stats{grid-template-columns:1fr}.candidate-table th,.candidate-table td{font-size:.73rem;padding:6px 3px}.candidate-table td button{font-size:.73rem;min-height:36px}.candidate-table td:last-child{white-space:normal}.candidate-table th:nth-child(3),.candidate-table td:nth-child(3){display:none}.inspector{scroll-margin-top:12px}.inspector .select{display:flex}.inspector .select button{flex:1}.row input{flex-basis:100%}.row button{flex:1}svg text{font-size:17px}.center-column .chart-plot{margin:10px 0}.metric-list{gap:12px}}
-#use-multi{width:auto;accent-color:#ffb064;vertical-align:middle}.searchbox label{white-space:nowrap} @media(max-width:660px){.searchbox{flex-wrap:wrap}}
+#use-multi,#use-precision{width:auto;accent-color:#ffb064;vertical-align:middle}.searchbox label{white-space:nowrap}.searchbox{flex-wrap:wrap} @media(max-width:660px){.searchbox{flex-wrap:wrap}}
+.explain{margin-top:16px;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--quiet);overflow-wrap:anywhere}.explain h3{color:var(--violet);margin-bottom:6px}.explain p{margin:8px 0;font-size:.9rem}.explain details{margin:10px 0 0}.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.guide-grid h3{color:var(--violet)}.guide-grid p{margin-top:8px}.guide-grid a{display:inline-block;margin-top:8px}@media(max-width:660px){.guide-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="brand"><span class="orbit-mark" aria-hidden="true"></span>Exoplanet Finder</div><nav class="nav" aria-label="Analysis mode"><button id="mode-blind" aria-pressed="true">Discovery</button><button id="mode-vet" aria-pressed="false">Known signals</button><button id="mode-eval" aria-pressed="false">Evaluation</button></nav><span class="meta">TRANSIT LAB / KEPLER Q13–15</span></header>
+<header class="topbar"><div class="brand"><span class="orbit-mark" aria-hidden="true"></span>Exoplanet Finder</div><nav class="nav" aria-label="Analysis mode"><button id="mode-blind" aria-pressed="true">Discovery</button><button id="mode-vet" aria-pressed="false">Known signals</button><button id="mode-eval" aria-pressed="false">Evaluation</button><button id="mode-guide" aria-pressed="false">Field guide</button></nav><span class="meta">TRANSIT LAB / KEPLER Q13–15</span></header>
 <main><div id="vet-panel" class="vet-wrap" hidden><div class="pagehead"><div><h1>Known signals</h1><p class="lead">Check NASA’s catalog and vet an identified transit.</p></div><span class="tag" id="vet-mode-label"></span></div><section class="card" aria-labelledby="controls"><h2 id="controls">Choose a target</h2>
 <form id="search"><label for="q" class="help">Kepler name, KOI signal ID, or KIC star ID</label><div class="row"><input id="q" name="q" required maxlength="100" value="Kepler-10 b" autocomplete="off" spellcheck="false"><button type="submit" value="vet" class="primary" id="vet">Vet signal</button><button type="submit" value="list" id="list">List signals</button></div></form>
 <p class="help" id="input-help">List signals checks the saved catalog only. Vet signal reads the saved observation and scores one signal.</p>
@@ -25,17 +26,19 @@
 <p role="status" class="busy" id="progress"></p><section id="result" aria-label="Results"></section>
 </div>
 <div id="blind-panel">
-<div class="pagehead"><div><h1>Discovery workspace</h1><p class="lead">Inspect a star without looking up its transit timing.</p></div><form class="searchbox" id="blind-form"><label for="blind-q" class="sr-only">Kepler star ID (KIC)</label><input id="blind-q" required value="11904151" maxlength="20" autocomplete="off" placeholder="KIC star ID"><label class="small"><input id="use-multi" type="checkbox"> Q13–15 experiment</label><button class="primary" type="submit">Run search</button></form></div>
+<div class="pagehead"><div><h1>Discovery workspace</h1><p class="lead">Inspect a star without looking up its transit timing. No chatbot: explanations come from measured evidence.</p></div><form class="searchbox" id="blind-form"><label for="blind-q" class="sr-only">Kepler star ID (KIC)</label><input id="blind-q" required value="11904151" maxlength="20" autocomplete="off" placeholder="KIC star ID"><label class="small"><input id="use-multi" type="checkbox"> Q13–15 experiment</label><label class="small" title="Optional experimental physical-evidence model; not the default CNN"> <input id="use-precision" type="checkbox"> Precision vetting</label><button class="primary" type="submit">Run search</button></form></div>
 <p class="busy" role="status" id="blind-progress"></p>
 <div class="workspace">
 <aside class="panel library" aria-label="Star library"><h2>Star library</h2><p class="help">8 original example hosts · multi-quarter mode uses Q13–15 where saved</p><div class="starlist" role="group" aria-label="Example stars">
 <button type="button" data-star="11904151" aria-pressed="true">KIC 11904151<small>Saved observation</small></button><button type="button" data-star="3547091" aria-pressed="false">KIC 3547091<small>Saved observation</small></button><button type="button" data-star="5773121" aria-pressed="false">KIC 5773121<small>Saved observation</small></button><button type="button" data-star="11754553" aria-pressed="false">KIC 11754553<small>Saved observation</small></button><button type="button" data-star="7097965" aria-pressed="false">KIC 7097965<small>Saved observation</small></button><button type="button" data-star="3337351" aria-pressed="false">KIC 3337351<small>Saved observation</small></button><button type="button" data-star="9049673" aria-pressed="false">KIC 9049673<small>Saved observation</small></button><button type="button" data-star="10232123" aria-pressed="false">KIC 10232123<small>Saved observation</small></button>
-</div><div class="library-footer"><span class="tag" id="mode"></span><small id="blind-help"></small></div></aside>
+</div><h3>Vetting examples</h3><div class="starlist"><button type="button" data-precision-star="11904151">Kepler-10 (demo)<small>Q13–15</small></button><button type="button" data-precision-star="7120108">KIC 7120108<small>Frozen audit example</small></button><button type="button" data-precision-star="4757331">KIC 4757331<small>Frozen audit example</small></button></div><div class="library-footer"><span class="tag" id="mode"></span><small id="blind-help"></small></div></aside>
 <section class="panel center-column" id="blind-result" aria-label="Candidate search results"></section>
 <aside class="panel inspector" id="inspector" aria-label="Signal inspector"><h2>Signal inspector</h2><p class="help">Choose a candidate to review the shape and score.</p></aside>
 </div><p class="help small" id="blind-compact-help"></p>
 </div>
 <div id="eval-panel" class="eval-wrap" hidden><div class="pagehead"><div><h1>Evaluation</h1><p class="lead">Search recovery and known-event classification are different measurements.</p></div></div>
+<section class="panel evaluation-panel"><p class="eyebrow">Precision evidence experiment · new frozen test stars</p><h2>False-alert reduction</h2><div class="stats"><div class="stat"><span class="eyebrow">False alerts · CNN vs hybrid at 0.50</span><strong>7/23 → 2/23</strong><small>Both retained 11/11 measured planets.</small></div><div class="stat"><span class="eyebrow">Ranking ROC-AUC</span><strong>.929 → .980</strong><small>Same 34 measured test hosts.</small></div><div class="stat"><span class="eyebrow">Strict hybrid policy</span><strong>0 promising</strong><small>Zero false alerts, but zero planets advanced; too conservative.</small></div></div><p class="help">36 unseen hosts attempted; one planet and one negative unavailable. Calibrated CNN alone advanced 5/11 measured planets without false alerts and rejected 16/23 negatives. Strict hybrid rejected 13/23 negatives and placed every planet into review. Both missed fixed-threshold false-positive examples exhibited centroid warnings. Small enriched known-timing sample only; no guarantee and no model promotion.</p></section>
+<section class="panel evaluation-panel"><p class="eyebrow">Consistently processed training experiment · new frozen test stars</p><h2>Classification comparison</h2><div class="stats"><div class="stat"><span class="eyebrow">Original CNN</span><strong>20/29</strong><small>AUC 0.724</small></div><div class="stat"><span class="eyebrow">Previous multi-quarter CNN</span><strong>18/29</strong><small>AUC 0.757</small></div><div class="stat"><span class="eyebrow">Consistent CNN</span><strong>19/29</strong><small>AUC 0.876 · corrected train split</small></div></div><p class="help">Same unseen catalog-timed folds; 183 consistent training hosts, 14 validation, 29 eligible of 32 frozen test stars. Higher ranking AUC, not better fixed-0.50 accuracy. Diagnostic training overlap corrected using the same test cohort; not a new independent evaluation. Linear comparator 18/29, AUC 0.848. No model promotion; unchanged dashboard scoring. Explicit experiment: python consistent_search.py NUMERIC_KIC.</p></section>
 <section class="panel evaluation-panel"><p class="eyebrow">Q13–15 multi-quarter experiment · frozen fresh host set</p><h2>Transit recovery comparison</h2><div class="stats"><div class="stat"><span class="eyebrow">Paired planet timings</span><strong>2/7 → 4/7</strong><small>Q14 vs multi-quarter.</small></div><div class="stat"><span class="eyebrow">Paired eclipse timings</span><strong>6/7 → 6/7</strong><small>Eclipses are not planets.</small></div><div class="stat"><span class="eyebrow">Known-timing classification</span><strong>14/15 = 14/15</strong><small>Original vs experimental CNN; no improvement established.</small></div></div><p class="help">16 unseen frozen targets attempted, 14 had both search methods available. Including unavailable targets: 2/8→4/8 planets and 6/8→6/8 eclipses. Earlier diagnostic sample recovered 1/3→3/3 planet timings. Timing recovery is not discovery, and scores are not probabilities. Four planet timings still missed in the fresh cohort. 151 verified public FITS files.</p></section>
 <section class="panel evaluation-panel"><p class="eyebrow">Frozen timing-blind benchmark</p><h2>Six unseen host stars</h2>
 <div class="stats"><div class="stat"><span class="eyebrow">Planet signals recovered</span><strong>1 / 3</strong><small>Two known signals missed.</small></div><div class="stat"><span class="eyebrow">Eclipse signals recovered</span><strong>3 / 3</strong><small>All matched eclipses scored below 0.50.</small></div><div class="stat"><span class="eyebrow">Total timing matches</span><strong>4 / 6</strong><small>Top 1 and top 3: same count.</small></div></div>
@@ -44,6 +47,20 @@
 </section>
 <section class="panel evaluation-panel"><p class="eyebrow">Original known-signal CNN benchmark</p><h2>42 held-out stars</h2><div class="stats"><div class="stat"><span class="eyebrow">Correct classifications</span><strong>34 / 42</strong><small>81% in this pilot only.</small></div><div class="stat"><span class="eyebrow">Confirmed planets labeled correctly</span><strong>22 / 23</strong><small>One missed planet.</small></div><div class="stat"><span class="eyebrow">Eclipses labeled incorrectly</span><strong>7 / 19</strong><small>False-positive classifications.</small></div></div><p class="help">These observations were scored at known catalog timings. This is not blind-search accuracy or a probability calibration.</p></section>
 </div>
+<div id="guide-panel" class="eval-wrap" hidden><div class="pagehead"><div><h1>Field guide</h1><p class="lead">How to read Transit Lab. The calculations and explanations are local, deterministic, and independent of any conversational AI.</p></div></div>
+<section class="panel"><h2>From starlight to a candidate</h2><p class="help">1. Read real Kepler brightness observations. 2. Filter unreliable measurements and remove slow brightness changes. 3. Search for repeating dips. 4. Fold the signal to compare repeated events. 5. Score its shape using a CNN. 6. Inspect physical warning signs and evidence. A candidate is not a confirmed planet.</p></section>
+<div class="guide-grid">
+<article class="card"><h3>FITS, KIC and KOI</h3><p>FITS is a scientific file format containing telescope measurements and metadata. KIC is the Kepler Input Catalog identifier for an observed star. KOI identifies an object of interest or particular signal around a star. A star can have several KOIs. Known signals use catalog timing; Discovery estimates timing from brightness alone.</p><a href="https://archive.stsci.edu/missions-and-data/kepler/kepler-bulk-downloads">Kepler archive</a></article>
+<article class="card"><h3>Light curve and transit depth</h3><p>A light curve tracks brightness over time. A transit is a potential dip caused by an object crossing a star. Depth is how much brightness falls, in parts per million (ppm); 10,000 ppm equals 1%. A deep or regular dip can also come from a stellar eclipse.</p></article>
+<article class="card"><h3>Period, duration and fitted windows</h3><p>Period is the estimated time between repeating events, not how long an event lasts. Duration is the estimated length of one dip. Fitted windows count observed opportunities near the predicted transit; they are not independent confirmations.</p></article>
+<article class="card"><h3>BLS and CNN</h3><p>Box Least Squares (BLS) searches for a repeating box-shaped brightness decrease. Its strength is a screening statistic, not a calibrated chance of a planet. A convolutional neural network (CNN) recognizes patterns in two views of the folded light curve. The 0–1 score ranks how planet-like the shape is; it is not a percentage probability.</p></article>
+<article class="card"><h3>Phase folding and detrending</h3><p>Phase folding lines up multiple predicted orbits so their dips overlap. Close-up emphasizes the dip, full orbit includes events elsewhere in the cycle. Detrending removes slow changes in brightness while trying to preserve brief dips. It can still distort weak or long signals.</p></article>
+<article class="card"><h3>Quarters and missing observations</h3><p>A quarter is an observing segment of the Kepler mission. Combining Q13–15 extends the observation baseline. Gaps and missing files remain missing; they are not invented or assumed to be normal. Repeated dips across quarters help support a signal.</p></article>
+<article class="card"><h3>Odd/even and secondary dips</h3><p>Compare alternating dips: unequal depths may indicate two stars eclipsing each other. An additional dip at another phase can also be an eclipse. Neither test alone rules a planet in or out; weak or missing measurements need review.</p></article>
+<article class="card"><h3>Centroid proxy and contamination</h3><p>A centroid is the estimated center of collected light. Its motion during a dip may point to a neighboring variable star, but spacecraft motion and noise can also shift it. This version measures a proxy from light-curve metadata, not direct pixel localization. Target-pixel difference imaging is planned, not implemented.</p></article>
+<article class="card"><h3>Precision vetting (optional experiment)</h3><p>A second trained evidence model combines CNN shape and measured diagnostics. Separate calibration selects conservative decision cutoffs. Promising means worth investigating, likely false positive means the experimental model found evidence against a planetary signal, and needs further investigation means evidence is insufficient or mixed. No automatic confirmation.</p></article>
+<article class="card"><h3>How to read Evaluation</h3><p>Known-timing classification asks whether a model scores an already-identified event correctly. Blind recovery asks whether the search found the right timing in the first place. False alerts are negative examples scored as planet-like; missed planets and abstentions also count. AUC measures ranking across thresholds, not accuracy at a single cutoff. Small enriched samples don't establish sky-wide accuracy.</p></article>
+</div></div>
 <template id="result-card"><article class="card"><p class="eyebrow">Kepler observation</p><h2 data-name></h2><p class="help" data-id></p><div class="stats"><div class="stat"><span class="eyebrow">Archive label</span><strong data-label></strong></div><div class="stat"><span class="eyebrow">Model score</span><strong data-score></strong><small>Not a planet probability.</small></div></div><p class="warn" data-warning hidden></p><section class="chart" data-chart hidden><div class="select"><button data-view="local" aria-pressed="true">Transit close-up</button><button data-view="global" aria-pressed="false">Full orbit</button></div><p class="small">Brightness change (ppm) relative to the star’s usual level</p><div data-plot></div><p class="small" data-caption></p></section><details><summary>Data and run details</summary><div data-details class="details"></div></details></article></template>
 <footer class="small">Experimental candidate search and known-signal vetting. This tool does not confirm planets. No observation is downloaded during a dashboard run.</footer>
 <script id="replay" type="application/json">null</script>
@@ -73,6 +90,50 @@ const describe={
 };
 function element(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e;}
 function svg(tag,attrs={},text){const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;}
+// BEGIN EVIDENCE EXPLANATIONS (deterministic, no provider)
+const finiteValue=v=>typeof v==="number"&&Number.isFinite(v);
+const numberText=(v,n=2)=>finiteValue(v)?v.toFixed(n):"unavailable";
+function knownExplanation(r){
+  if(r.status!=="scored")return ["No model conclusion was produced: "+(describe[r.status]||"required measurements or model weights were unavailable"),"A missing score is not evidence for or against a planet."];
+  const label=r.archive?.disposition;
+  return [
+    "The CNN scored the shape "+numberText(r.score,3)+" using known catalog timing. At the pilot's illustrative 0.50 cutoff, this is "+(r.score>=.5?"planet-like":"below the planet-like cutoff")+". It is not a probability.",
+    r.archive?.stellar_eclipse_flag?"The saved NASA record flags this as a stellar eclipse. Compare that independent label with the CNN output.":
+      label==="CONFIRMED"?"The saved NASA catalog records this as a confirmed planet; the CNN did not supply that confirmation.":"The saved catalog label is "+(label||"unavailable")+". It is separate from the CNN.",
+    "The close-up aligns brightness around the expected transit. The full-orbit view can reveal additional dips. Local phase coverage is "+(finiteValue(r.evidence?.local_coverage)?Math.round(r.evidence.local_coverage*100)+"%":"unavailable")+" before interpolation. Missing bins limit reliability."
+  ];
+}
+function candidateExplanation(c,r){
+  const lines=[];
+  lines.push("This candidate repeats about every "+numberText(c.period_days,5)+" days, with a fitted dip lasting "+numberText(c.duration_hours)+" hours. These are estimates from observed brightness, not a measured planet orbit.");
+  lines.push(finiteValue(c.depth_ppm)?"The fitted depth is "+Math.round(c.depth_ppm).toLocaleString("en-US")+" ppm ("+numberText(c.depth_ppm/10000,4)+"% of normal brightness). A dip can be caused by something other than a planet.":"Dip depth is unavailable.");
+  lines.push("BLS search strength: "+numberText(c.bls_depth_snr,1)+". "+(c.screen_status==="screened_in"?"This passed the exploratory search screen; it is not a statistical confirmation.":"This did not pass the exploratory search screen."));
+  lines.push(finiteValue(c.cnn_score)?"CNN shape score: "+numberText(c.cnn_score,3)+". At an illustrative 0.50 cutoff, the shape is "+(c.cnn_score>=.5?"planet-like":"below the planet-like cutoff")+". Do not translate this score into a percent chance of a planet.":"The CNN did not produce a usable score; no shape classification can be inferred.");
+  const v=c.vetting;
+  if(v){
+    const decision=v.decision;
+    lines.push(decision==="promising_candidate"?"Experimental precision verdict: promising candidate. It cleared the configured evidence policy, but is not confirmed.":decision==="likely_false_positive"?"Experimental precision verdict: likely false positive. The fitted evidence score crossed the rejection cutoff; this is not a catalog disposition.":"Experimental precision verdict: needs further investigation. Evidence was insufficient or mixed, so no confident decision is made.");
+    if(finiteValue(v.score))lines.push("Hybrid evidence score "+numberText(v.score,3)+" combines the CNN and physical diagnostics, not a calibrated probability. Review cutoff values in the details.");
+    const f=v.features;
+    if(f){
+      lines.push(finiteValue(f.odd_even_strength)?"Odd/even difference proxy: "+numberText(f.odd_even_strength)+". "+(f.odd_even_strength>=5?"A large alternating-depth difference can suggest a stellar binary.":"It did not cross this experiment's large-difference warning threshold."):"Odd/even measurement unavailable: too little usable evidence.");
+      lines.push(finiteValue(f.secondary_ratio)?"The strongest sampled off-primary dip has a depth "+numberText(f.secondary_ratio*100,1)+"% of the primary dip. Another dip can indicate eclipses; check the strength too.":"Secondary dip check unavailable; an eclipse cannot be excluded.");
+      lines.push(finiteValue(f.quarter_agreement)?"Quarter agreement: "+numberText(100*f.quarter_agreement,0)+"%. This is a repeatability diagnostic, not a probability.":"Quarter agreement unavailable.");
+      lines.push(finiteValue(f.centroid_strength)?"Centroid shift proxy: "+numberText(f.centroid_strength)+". "+(f.centroid_strength>=6?"The large shift warning suggests possible contamination or motion.":"This did not cross the experimental centroid warning threshold.")+" This does not locate the dimming source.":"Centroid proxy unavailable; source contamination has not been ruled out.");
+    }else lines.push("Physical evidence was not measured for this candidate. Missing values must stay inconclusive.");
+    if(v.warnings?.length)lines.push("Recorded warnings: "+v.warnings.join("; ")+".");
+  }else lines.push("You are using the CNN search mode. The separate experimental precision checks were not run.");
+  if(r.missing_quarters?.length)lines.push("Missing quarters: "+r.missing_quarters.map(x=>"Q"+x.quarter).join(", ")+". Absence of data is not evidence of no transit.");
+  return lines;
+}
+// END EVIDENCE EXPLANATIONS
+function explanationPanel(lines,title="Understand this result"){
+  const box=element("section","","explain");
+  box.append(element("h3",title));
+  if(lines.length)box.append(element("p",lines[0]));
+  if(lines.length>1){const d=document.createElement("details");d.append(element("summary","Explain each measurement"));for(const line of lines.slice(1))d.append(element("p",line));box.append(d);}
+  return box;
+}
 function chart(card,r,view){
   const local=view==="local", d=r.evidence.duration_hours, lo=local?-2.5*d:-.5, hi=-lo;
   const data=r.curves[view].map(v=>1e6*v), low=Math.min(0,...data), high=Math.max(0,...data), padding=(high-low||1)*.12;
@@ -106,6 +167,7 @@ function observation(r){
     for(const b of buttons)b.onclick=()=>{buttons.forEach(p=>p.setAttribute("aria-pressed",p===b));chart(card,r,b.dataset.view);};
     chart(card,r,"local");
   }
+  card.insertBefore(explanationPanel(knownExplanation(r)),card.querySelector("details"));
   const details=card.querySelector("[data-details]");
   const steps=element("ol","");
   for(const step of r.trace||[]){
@@ -176,7 +238,7 @@ const blindQ=document.querySelector("#blind-q"), blindResult=document.querySelec
 document.querySelector("#blind-help").textContent=snapshot?"Saved search runs only. Select any of the eight example stars.":"Search scans saved observations; it does not download a missing FITS file. A run may take several seconds.";
 let blindRequest=0, loadedBlind=false, loadedVet=false;
 function switchMode(mode){
-  for(const [name,button,panel] of [["blind","#mode-blind","#blind-panel"],["vet","#mode-vet","#vet-panel"],["eval","#mode-eval","#eval-panel"]]){
+  for(const [name,button,panel] of [["blind","#mode-blind","#blind-panel"],["vet","#mode-vet","#vet-panel"],["eval","#mode-eval","#eval-panel"],["guide","#mode-guide","#guide-panel"]]){
     document.querySelector(panel).hidden=mode!==name;
     document.querySelector(button).setAttribute("aria-pressed",mode===name);
   }
@@ -186,6 +248,7 @@ function switchMode(mode){
 document.querySelector("#mode-vet").onclick=()=>switchMode("vet");
 document.querySelector("#mode-blind").onclick=()=>switchMode("blind");
 document.querySelector("#mode-eval").onclick=()=>switchMode("eval");
+document.querySelector("#mode-guide").onclick=()=>switchMode("guide");
 const inspector=document.querySelector("#inspector");
 document.querySelector("#blind-compact-help").textContent=snapshot?"Saved search runs only; scores are not recalculated.":"Searches use saved observations only. No data is downloaded during a run.";
 function timePlot(series,candidate){
@@ -200,6 +263,7 @@ function timePlot(series,candidate){
  return chart;
 }
 function stat(label,value,detail){const box=element("div","","stat");box.append(element("span",label,"eyebrow"),element("strong",value));if(detail)box.append(element("small",detail));return box;}
+function verdictName(v){return ({promising_candidate:"Promising candidate",likely_false_positive:"Likely false positive",needs_review:"Needs further investigation"})[v]||"Needs further investigation";}
 function noteInspector(text){inspector.replaceChildren(element("h2","Signal inspector"),element("p",text,"help"));}
 function metric(label,value){const item=element("div","");item.append(element("dt",label),element("dd",value));return item;}
 function renderBlind(r){
@@ -227,15 +291,17 @@ function renderBlind(r){
   function updatePlot(){const series=flattened?{...r.series,flux_ppm:r.series.detrended_ppm}:r.series;plot.replaceChildren(timePlot(series,selected));plotHelp.textContent=flattened?"Detrended brightness (ppm); quarter gaps remain. Negative dips are preserved, not guaranteed transits.":"Days from start; relative Kepler brightness (ppm) before detrending. Amber points mark fitted transit windows, not validated planets.";}
   clean.onclick=()=>{flattened=!flattened;clean.setAttribute("aria-pressed",String(flattened));clean.textContent=flattened?"Show original flux":"Show detrended flux";updatePlot();};
   function choose(c,viaUser=false){
-    for(const row of rows){const active=row.c.rank===c.rank;row.tr.classList.toggle("selected",active);row.select.setAttribute("aria-pressed",String(active));row.select.textContent=active?"Selected":row.c.screen_status==="screened_in"?"Review":"Below screen";}
+    for(const row of rows){const active=row.c.rank===c.rank;row.tr.classList.toggle("selected",active);row.select.setAttribute("aria-pressed",String(active));row.select.textContent=active?"Selected":row.c.vetting?verdictName(row.c.vetting.decision):row.c.screen_status==="screened_in"?"Review":"Below screen";}
     selected=c;updatePlot();
     inspector.replaceChildren(element("p","Candidate "+String(c.rank).padStart(2,"0"),"eyebrow"),element("h2","Signal inspector"));
+    if(c.vetting){const v=c.vetting;inspector.append(element("h3",verdictName(v.decision)),element("p","Hybrid evidence score: "+(v.score===null?"Not scored":v.score.toFixed(3))+" · not a planet probability.","warn"));for(const w of (v.warnings||[]))inspector.append(element("p",w,"small"));}
     const big=element("div",c.period_days.toFixed(5)+" ","big-period");big.append(element("span","days"));inspector.append(big,element("p","PERIOD ESTIMATE","eyebrow"),document.createElement("hr"));
     const dl=element("dl","","metric-list");dl.append(metric(r.sources?"Experimental CNN":"CNN score",c.cnn_score===null?"Not scored":c.cnn_score.toFixed(3)),metric("Dip depth",Math.round(c.depth_ppm).toLocaleString("en-US")+" ppm"),metric("Duration",c.duration_hours.toFixed(2)+" h"),metric("Fitted windows",String(c.observed_events)),metric("BLS strength",c.bls_depth_snr.toFixed(1)));inspector.append(dl);
     const alias=r.candidates.some(previous=>previous.rank<c.rank&&[.5,1,2].some(ratio=>Math.abs(c.period_days/previous.period_days/ratio-1)<.01));
     if(alias)inspector.append(element("p","Period is close to a previous peak or its half/double alias. Do not count this as an independent planet.","warn"));
     if(c.screen_reasons?.length)inspector.append(element("p",c.screen_reasons.join("; "),"warn"));
     if(c.cnn_status==="unusable_fold"||c.cnn_status==="model_unavailable")inspector.append(element("p","CNN unavailable for this candidate.","warn"));
+    if(c.vetting?.features){const v=c.vetting,ft=v.features;inspector.append(element("h3","Physical evidence"),element("p","Odd/even difference: "+(ft.odd_even_strength===null?"Unavailable":ft.odd_even_strength.toFixed(2))+" · exploratory strength","small"),element("p","Off-primary dip: "+(ft.secondary_ratio===null?"Unavailable":Math.round(ft.secondary_ratio*100)+"% of primary depth"),"small"),element("p","Quarter support: "+Math.round(ft.quarter_agreement*100)+"% · centroid proxy: "+(ft.centroid_strength===null?"Unavailable":ft.centroid_strength.toFixed(2)),"small"));const d=document.createElement("details");d.append(element("summary","Measured centroid shifts and secondary dips"));for(const x of v.centroid_checks||[])d.append(element("p","Q"+x.quarter+": "+x.shift_x_millipixel.toFixed(2)+", "+x.shift_y_millipixel.toFixed(2)+" millipixels · proxy strength "+x.strength.toFixed(1),"small"));for(const x of v.secondary_checks||[])d.append(element("p","Phase "+x.phase+": "+Math.round(x.depth_ppm)+" ppm, strength "+x.strength.toFixed(1),"small"));if(v.thresholds)d.append(element("p","Experimental low cutoff: "+numberText(v.thresholds.low,3)+"; high cutoff: "+numberText(v.thresholds.high,3)+".","small"));d.append(element("p","Flux-weighted centroid proxies are not difference-image localization. Missing evidence does not prove a planet.","small"));inspector.append(d);}
     if(c.quarter_checks?.length){inspector.append(element("h3","Quarter checks"));for(const q of c.quarter_checks)inspector.append(element("p","Q"+q.quarter+": "+q.events+" windows · "+Math.round(q.depth_ppm)+" ppm","small"));if(c.odd_even_depth_ppm?.every(x=>x!==null))inspector.append(element("p","Odd/even median depth: "+c.odd_even_depth_ppm.map(x=>Math.round(x)).join(" / ")+" ppm. Diagnostic, not a verdict.","small"));}
     inspector.append(document.createElement("hr"));
     if(c.curves){
@@ -248,11 +314,12 @@ function renderBlind(r){
       const show=v=>{close.setAttribute("aria-pressed",String(v==="local"));full.setAttribute("aria-pressed",String(v==="global"));chart(detail,shaped,v);};
       close.onclick=()=>show("local");full.onclick=()=>show("global");show("local");
     }else inspector.append(element("p","No folded curve available for this candidate.","help"));
+    inspector.append(explanationPanel(candidateExplanation(c,r)));
     inspector.append(element("p","Candidate, not a confirmed planet. CNN score is not a probability; BLS strength is not a calibrated significance.","small"));
     if(viaUser&&window.matchMedia("(max-width:660px)").matches)inspector.scrollIntoView({behavior:"smooth",block:"start"});
   }
   for(const c of r.candidates){
-    const tr=element("tr",""),button=element("button",c.screen_status==="screened_in"?"Review":"Below screen");button.type="button";button.setAttribute("aria-label","Inspect candidate "+c.rank);
+    const tr=element("tr",""),button=element("button",c.vetting?verdictName(c.vetting.decision):c.screen_status==="screened_in"?"Review":"Below screen");button.type="button";button.setAttribute("aria-label","Inspect candidate "+c.rank);
     for(const value of [String(c.rank),c.period_days.toFixed(5),c.bls_depth_snr.toFixed(1),c.cnn_score===null?"—":c.cnn_score.toFixed(3)])tr.append(element("td",value));
     const td=element("td","");td.append(button);tr.append(td);body.append(tr);rows.push({tr,c,select:button});
     tr.onclick=e=>{if(e.target!==button)choose(c,true);};button.onclick=e=>{e.stopPropagation();choose(c,true);};
@@ -270,14 +337,17 @@ async function runBlind(){
  for(const b of document.querySelectorAll("[data-star]")){b.setAttribute("aria-pressed","false");b.querySelector("small").textContent="Saved observation";}
  blindResult.replaceChildren(element("h2","Searching…"),element("p","Reading the saved observation and candidate search results.","help"));noteInspector("Waiting for a search result.");blindProgress.textContent=snapshot?"Loading saved search…":"Searching the brightness measurements…";
  try{
-  let r;const multi=document.querySelector("#use-multi").checked;
-  if(snapshot)r=(multi?snapshot.__multi__:snapshot.__blind__)?.[String(Number(k))]||{status:"missing_replay",detail:"This star is not included in the portable replay. Use the Python dashboard after caching its observation."};
-  else {const response=await fetch("/api/run?"+new URLSearchParams({action:multi?"multi":"search",q:k}),{cache:"no-store"});r=await response.json();if(!response.ok)throw Error(r.detail);}
+  let r;const precision=document.querySelector("#use-precision").checked;const multi=document.querySelector("#use-multi").checked;
+  if(snapshot)r=(precision?snapshot.__precision__:multi?snapshot.__multi__:snapshot.__blind__)?.[String(Number(k))]||{status:"missing_replay",detail:"This star is not included in the portable replay. Use the Python dashboard after caching its observation."};
+  else {const response=await fetch("/api/run?"+new URLSearchParams({action:precision?"precision":multi?"multi":"search",q:k}),{cache:"no-store"});r=await response.json();if(!response.ok)throw Error(r.detail);}
   if(id!==blindRequest)return;renderBlind(r);blindProgress.textContent="Search result for KIC "+k;
  }catch{if(id===blindRequest){blindProgress.textContent="Search could not finish. Try again.";blindResult.replaceChildren(element("h2","Search unavailable"),element("p","Try the star again or choose a different saved observation.","warn"));noteInspector("No candidate to inspect.");}}
 }
+document.querySelector("#use-precision").addEventListener("change",e=>{if(e.target.checked)document.querySelector("#use-multi").checked=true;});
+document.querySelector("#use-multi").addEventListener("change",e=>{if(!e.target.checked)document.querySelector("#use-precision").checked=false;});
 document.querySelector("#blind-form").addEventListener("submit",e=>{e.preventDefault();runBlind();});
 for(const button of document.querySelectorAll("[data-star]"))button.onclick=()=>{blindQ.value=button.dataset.star;runBlind();};
+for(const b of document.querySelectorAll("[data-precision-star]"))b.onclick=()=>{blindQ.value=b.dataset.precisionStar;document.querySelector("#use-multi").checked=true;document.querySelector("#use-precision").checked=true;runBlind();};
 switchMode("blind");
 </script>
 </main></body></html>

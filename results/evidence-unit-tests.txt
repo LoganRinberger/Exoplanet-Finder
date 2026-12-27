@@ -1,0 +1,51 @@
+test_corrected_training_excludes_diagnostic (test_consistent.ConsistentTests.test_corrected_training_excludes_diagnostic) ... ok
+test_frozen_audit_subset (test_consistent.ConsistentTests.test_frozen_audit_subset) ... ok
+test_frozen_cohort_disjoint (test_consistent.ConsistentTests.test_frozen_cohort_disjoint) ... ok
+test_weight_and_preparation_hashes (test_consistent.ConsistentTests.test_weight_and_preparation_hashes) ... ok
+test_ambiguous_does_not_read_fits (test_dashboard.DashboardTests.test_ambiguous_does_not_read_fits) ... ok
+test_both_cached_observations_and_cache_miss_need_no_network (test_dashboard.DashboardTests.test_both_cached_observations_and_cache_miss_need_no_network) ... ok
+test_curves_are_opt_in_for_existing_cli (test_dashboard.DashboardTests.test_curves_are_opt_in_for_existing_cli) ... ok
+test_invalid_input (test_dashboard.DashboardTests.test_invalid_input) ... ok
+test_list_never_calls_vetter (test_dashboard.DashboardTests.test_list_never_calls_vetter) ... ok
+test_replay_export_has_saved_results (test_dashboard.DashboardTests.test_replay_export_has_saved_results) ... ok
+test_cohort_frozen_and_disjoint (test_multiquarter.MultiQuarterTests.test_cohort_frozen_and_disjoint) ... ok
+test_dashboard_multi_bypasses_catalog (test_multiquarter.MultiQuarterTests.test_dashboard_multi_bypasses_catalog) ... ok
+test_local_median_leaves_negative_dip_and_gap (test_multiquarter.MultiQuarterTests.test_local_median_leaves_negative_dip_and_gap) ... ok
+test_missing_cache (test_multiquarter.MultiQuarterTests.test_missing_cache) ... ok
+test_no_silent_single_quarter_fallback (test_multiquarter.MultiQuarterTests.test_no_silent_single_quarter_fallback) ... ok
+test_three_real_quarters_catalog_not_needed (test_multiquarter.MultiQuarterTests.test_three_real_quarters_catalog_not_needed) ... ok
+test_gradients (test_pipeline.CNNTests.test_gradients) ... ok
+test_binning_rejects_missing_coverage (test_pipeline.PipelineTests.test_binning_rejects_missing_coverage) ... ok
+test_fold_repeats_and_centers (test_pipeline.PipelineTests.test_fold_repeats_and_centers) ... ok
+test_reserve_and_dedupe_hosts (test_pipeline.PipelineTests.test_reserve_and_dedupe_hosts) ... ok
+test_windows_preserve_a_centered_dip (test_pipeline.PipelineTests.test_windows_preserve_a_centered_dip) ... ok
+test_cutoff_calibration_and_review (test_precision.PrecisionTests.test_cutoff_calibration_and_review) ... ok
+test_dashboard_precision_is_opt_in (test_precision.PrecisionTests.test_dashboard_precision_is_opt_in) ... ok
+test_depth_and_odd_even (test_precision.PrecisionTests.test_depth_and_odd_even) ... ok
+test_frozen_independent_hosts (test_precision.PrecisionTests.test_frozen_independent_hosts) ... ok
+test_missing_local_data_never_classified (test_precision.PrecisionTests.test_missing_local_data_never_classified) ... ok
+test_model_and_cutoffs_frozen_no_overlap (test_precision.PrecisionTests.test_model_and_cutoffs_frozen_no_overlap) ... ok
+test_real_demo_feature_contract (test_precision.PrecisionTests.test_real_demo_feature_contract) ... ok
+test_search_missing_cache (test_precision.PrecisionTests.test_search_missing_cache) ... ok
+test_dashboard_search_bypasses_catalog (test_search_transits.BlindSearchTests.test_dashboard_search_bypasses_catalog) ... ok
+test_detrend_constant_and_frequency_grid (test_search_transits.BlindSearchTests.test_detrend_constant_and_frequency_grid) ... ok
+test_frozen_targets_disjoint_and_real (test_search_transits.BlindSearchTests.test_frozen_targets_disjoint_and_real) ... /workspace/scratch/37226abb4a7d/exo-evidence-only/exoplanet-finder/test_search_transits.py:54: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/blind_frozen_targets.csv' mode='r' encoding='UTF-8'>
+  chosen=[int(r["kepid"]) for r in csv.DictReader(open("results/blind_frozen_targets.csv"))]
+/workspace/scratch/37226abb4a7d/exo-evidence-only/exoplanet-finder/test_search_transits.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/split_manifest.csv' mode='r' encoding='UTF-8'>
+  used={int(r["kepid"]) for r in csv.DictReader(open("results/split_manifest.csv"))}
+ok
+test_low_strength_has_no_cnn_score (test_search_transits.BlindSearchTests.test_low_strength_has_no_cnn_score) ... ok
+test_missing_cache_stops_without_download (test_search_transits.BlindSearchTests.test_missing_cache_stops_without_download) ... ok
+test_real_known_planet_without_catalog_timing (test_search_transits.BlindSearchTests.test_real_known_planet_without_catalog_timing) ... ok
+test_star_id_input (test_search_transits.BlindSearchTests.test_star_id_input) ... ok
+test_ambiguous_match_stops_before_analysis (test_vet_signal.WorkflowTests.test_ambiguous_match_stops_before_analysis) ... ok
+test_eclipse_catalog_label_is_separate (test_vet_signal.WorkflowTests.test_eclipse_catalog_label_is_separate) ... ok
+test_kepler10_alias_replays_known_signal (test_vet_signal.WorkflowTests.test_kepler10_alias_replays_known_signal) ... ok
+test_missing_weights_does_not_change_archive_disposition (test_vet_signal.WorkflowTests.test_missing_weights_does_not_change_archive_disposition) ... ok
+test_real_cache_miss_stops_before_scoring_without_network (test_vet_signal.WorkflowTests.test_real_cache_miss_stops_before_scoring_without_network) ... ok
+test_unknown_query_never_scores (test_vet_signal.WorkflowTests.test_unknown_query_never_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 18.622s
+
+OK

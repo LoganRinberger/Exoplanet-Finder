@@ -20,3 +20,10 @@
 - EXO-013 — Approved December 22 UTC: expand real Kepler training observations, improve noise removal and add multi-quarter detection. Preserve Transit Lab and original weights; keep new retrieval/search/training evidence separate.
 
 - EXO-014 — Approved December 22 UTC: preserve multi-quarter experiment as the new GitHub checkpoint; retain Transit Lab and main. Next experiment: consistent multi-quarter preprocessing and larger training cohort, separately evaluated.
+
+- EXO-015 — Approved next experiment: train on substantially larger consistently detrended public multi-quarter data. Keep weights separate; do not promote using a held-out test alone. Preserve original and corrected splits and document demo overlap.
+
+- EXO-016 — Approved December 22 UTC: add new real false-positive groups, physical diagnostic checks, validation-only cutoffs and explicit uncertain category. Train a second-stage model with preserved CNN; retain all prior weights and checkpoint.
+
+- EXO-017 — Approved 2026-12-27: remove the API conversationalist/local LLM layer. Use CNN and deterministic scientific analyses with accessible, evidence-derived explanations; preserve optional precision checks and historical checkpoints, no new classification thresholds or model training. Target-pixel visual comparison remains the next proposed science feature.
+- EXO-018 — Approved 2026-12-27: save the evidence-only checkpoint to private GitHub before starting an annotated real Kepler target-pixel visualization. Preserve earlier branches and main. Show changes and test results; wait for Logan's sign-off before pushing subsequent modifications. Routine project ZIP deliveries are discontinued unless explicitly requested (Emerald Reborn is the exception).

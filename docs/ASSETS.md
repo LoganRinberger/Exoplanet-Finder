@@ -18,3 +18,7 @@
 - Multi-quarter experimental assets: frozen cohort, source URL/hash acquisition manifest, separate prepared dataset and CNN weights, training manifest, paired benchmark, tests and restoration script. Full public FITS set preserved in working copy; exact successful acquisitions can be restored from MAST.
 
 - Saved complete public observations in private Project Documentation / Exoplanet Finder as Kepler-Q13-Verified-FITS.zip (49), Kepler-Q14-Verified-FITS.zip (51), Kepler-Q15-Verified-FITS.zip (51). Extract each into project root; each contains cache/ exact FITS and same acquisition manifest. No download needed after restoring all three.
+
+- Consistent training experiment: exact 647-observation hash manifest, 244-host frozen cohort, 8-host frozen blind audit, prepared folds, initial/corrected weights, metrics, integrity failure evidence, tests and comparison chart. Public raw files can be restored via restore_consistent.py; the packaged demo contains the earlier diagnostic FITS subset, not all 647 acquisitions.
+
+- Precision hard-negative experiment: new catalog snapshot and exact source query, frozen 144-host cohort plus blind audit subset, 384 byte-exact public FITS saved as twelve private quarter-part ZIPs, feature reports, model/threshold hashes, tests, comparison figure and portable replay. Full raw snapshot restored with restore_precision.py or extracting 12 archives into project root.

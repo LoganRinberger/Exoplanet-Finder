@@ -1,0 +1,19 @@
+TRANSIT LAB — EVIDENCE GUIDE
+No conversational API, local LLM, or API key is required.
+
+Quickest option: open examples/Exoplanet-Finder-Evidence-Guide.html
+in your browser. Click Field guide, or select a candidate and open
+Understand this result > Explain each measurement.
+This is a replay of the saved observations and scores.
+
+Actual local analysis on Windows:
+  py -m venv .venv
+  .venv\Scripts\python.exe -m pip install -r requirements.txt
+  .venv\Scripts\python.exe dashboard.py
+Open http://127.0.0.1:8765 and try the same controls.
+Stop with Ctrl+C. No LLM installation or external credentials.
+
+The previous scientific model and diagnostic results remain unchanged.
+To run tests: .venv\Scripts\python.exe -m unittest discover -v
+Optional explanation checks (Node): node test_explanations.js
+For historical context and limits see docs/EVIDENCE-ONLY.md.

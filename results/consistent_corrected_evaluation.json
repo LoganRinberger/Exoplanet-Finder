@@ -1,0 +1,322 @@
+{
+  "accepted_by_split": {
+    "train": 183,
+    "validation": 14,
+    "test": 29
+  },
+  "train_origins": {
+    "original_train": 118,
+    "previous_train": 22,
+    "fresh": 43
+  },
+  "weights_sha256": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+  "metrics": {
+    "original": {
+      "roc_auc": 0.7238095238095238,
+      "average_precision": 0.646206769421055,
+      "accuracy": 0.6896551724137931,
+      "balanced_accuracy": 0.6976190476190476,
+      "precision": 0.6190476190476191,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          7,
+          8
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    "prior_multi": {
+      "roc_auc": 0.7571428571428571,
+      "average_precision": 0.6787288108716679,
+      "accuracy": 0.6206896551724138,
+      "balanced_accuracy": 0.6261904761904762,
+      "precision": 0.5789473684210527,
+      "recall": 0.7857142857142857,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          7,
+          8
+        ],
+        [
+          3,
+          11
+        ]
+      ]
+    },
+    "consistent_corrected": {
+      "roc_auc": 0.8761904761904762,
+      "average_precision": 0.8764998028196787,
+      "accuracy": 0.6551724137931034,
+      "balanced_accuracy": 0.6642857142857144,
+      "precision": 0.5909090909090909,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          6,
+          9
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    "linear_corrected": {
+      "roc_auc": 0.8476190476190476,
+      "average_precision": 0.8597126286412,
+      "accuracy": 0.6206896551724138,
+      "balanced_accuracy": 0.6309523809523809,
+      "precision": 0.5652173913043478,
+      "recall": 0.9285714285714286,
+      "confusion_matrix_rows_true_0_1": [
+        [
+          5,
+          10
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    }
+  },
+  "test_predictions": [
+    {
+      "kepid": 3946023,
+      "label": 0,
+      "original": 0.7307549594917443,
+      "prior_multi": 0.7926012003555118,
+      "consistent_corrected": 0.6714738283552957,
+      "linear_corrected": 0.7310153377463854
+    },
+    {
+      "kepid": 4456622,
+      "label": 0,
+      "original": 0.16059717815481964,
+      "prior_multi": 0.093421389111504,
+      "consistent_corrected": 0.2809600278965244,
+      "linear_corrected": 0.2090142454170003
+    },
+    {
+      "kepid": 10729472,
+      "label": 0,
+      "original": 0.7745717506856444,
+      "prior_multi": 0.8840511355895792,
+      "consistent_corrected": 0.6432355550719565,
+      "linear_corrected": 0.7698668388537873
+    },
+    {
+      "kepid": 11774303,
+      "label": 0,
+      "original": 0.7420083305104044,
+      "prior_multi": 0.809891781129579,
+      "consistent_corrected": 0.784465855288668,
+      "linear_corrected": 0.7437799339482194
+    },
+    {
+      "kepid": 9415172,
+      "label": 1,
+      "original": 0.734239045061138,
+      "prior_multi": 0.8159058761198982,
+      "consistent_corrected": 0.7556554440006487,
+      "linear_corrected": 0.7712420513788715
+    },
+    {
+      "kepid": 12405333,
+      "label": 1,
+      "original": 0.7921481854457751,
+      "prior_multi": 0.8971506734667458,
+      "consistent_corrected": 0.7735376275913071,
+      "linear_corrected": 0.772882885306897
+    },
+    {
+      "kepid": 11600889,
+      "label": 1,
+      "original": 0.5940932849431294,
+      "prior_multi": 0.4951663996387949,
+      "consistent_corrected": 0.6555950732800155,
+      "linear_corrected": 0.6996195674200297
+    },
+    {
+      "kepid": 8895758,
+      "label": 1,
+      "original": 0.7745847667624884,
+      "prior_multi": 0.8715839448216353,
+      "consistent_corrected": 0.7452381093807827,
+      "linear_corrected": 0.7719680460309131
+    },
+    {
+      "kepid": 11975363,
+      "label": 0,
+      "original": 9.874744128150554e-05,
+      "prior_multi": 2.491774542548289e-05,
+      "consistent_corrected": 0.002191107124995171,
+      "linear_corrected": 3.2162024765547387e-06
+    },
+    {
+      "kepid": 9655129,
+      "label": 0,
+      "original": 0.1872106213296317,
+      "prior_multi": 0.09360206335429541,
+      "consistent_corrected": 0.03500416981026093,
+      "linear_corrected": 0.6062916915105514
+    },
+    {
+      "kepid": 5376067,
+      "label": 0,
+      "original": 0.4602367317616507,
+      "prior_multi": 0.27034995737127004,
+      "consistent_corrected": 0.5976291296280373,
+      "linear_corrected": 0.4855696643263356
+    },
+    {
+      "kepid": 12401863,
+      "label": 1,
+      "original": 0.7378776021000644,
+      "prior_multi": 0.8208765741745083,
+      "consistent_corrected": 0.7727115610217361,
+      "linear_corrected": 0.7692186685170378
+    },
+    {
+      "kepid": 6922244,
+      "label": 1,
+      "original": 0.0014719332065965378,
+      "prior_multi": 0.22801761830932848,
+      "consistent_corrected": 0.4135620506281111,
+      "linear_corrected": 0.23138163853833768
+    },
+    {
+      "kepid": 7691260,
+      "label": 1,
+      "original": 0.7053260616667765,
+      "prior_multi": 0.7902766101928735,
+      "consistent_corrected": 0.8136734885487455,
+      "linear_corrected": 0.7397557925850208
+    },
+    {
+      "kepid": 6721123,
+      "label": 0,
+      "original": 0.6784719362323631,
+      "prior_multi": 0.7004377478940007,
+      "consistent_corrected": 0.7561588158473366,
+      "linear_corrected": 0.6683482781359679
+    },
+    {
+      "kepid": 3240706,
+      "label": 0,
+      "original": 0.6832373451932443,
+      "prior_multi": 0.7060491101473673,
+      "consistent_corrected": 0.5974214336165518,
+      "linear_corrected": 0.6663232485888466
+    },
+    {
+      "kepid": 6290382,
+      "label": 0,
+      "original": 0.80036559090948,
+      "prior_multi": 0.9004204369643711,
+      "consistent_corrected": 0.6970903730033771,
+      "linear_corrected": 0.7423044039779686
+    },
+    {
+      "kepid": 5731312,
+      "label": 0,
+      "original": 0.0028727550992864773,
+      "prior_multi": 0.4603752464836158,
+      "consistent_corrected": 0.002123693214395786,
+      "linear_corrected": 0.5404510565131728
+    },
+    {
+      "kepid": 5621586,
+      "label": 1,
+      "original": 0.7327451843862206,
+      "prior_multi": 0.8400518142184229,
+      "consistent_corrected": 0.853517308652604,
+      "linear_corrected": 0.7626173144919219
+    },
+    {
+      "kepid": 10682541,
+      "label": 1,
+      "original": 0.7100991244587168,
+      "prior_multi": 0.8232907957421953,
+      "consistent_corrected": 0.8088847567193838,
+      "linear_corrected": 0.7600761910294074
+    },
+    {
+      "kepid": 8543100,
+      "label": 1,
+      "original": 0.7079455506963687,
+      "prior_multi": 0.8088733481105916,
+      "consistent_corrected": 0.8749699604868851,
+      "linear_corrected": 0.7570711350948732
+    },
+    {
+      "kepid": 6675056,
+      "label": 0,
+      "original": 0.5596129277482274,
+      "prior_multi": 0.5180563676439895,
+      "consistent_corrected": 0.7555438453567785,
+      "linear_corrected": 0.6870469424689548
+    },
+    {
+      "kepid": 6286155,
+      "label": 0,
+      "original": 0.5875579013125909,
+      "prior_multi": 0.5039802859045062,
+      "consistent_corrected": 0.5388653630310257,
+      "linear_corrected": 0.6230514401873507
+    },
+    {
+      "kepid": 8984706,
+      "label": 0,
+      "original": 0.00035952420504814606,
+      "prior_multi": 0.0008059976266187118,
+      "consistent_corrected": 2.3351167566203828e-08,
+      "linear_corrected": 0.03072987392215243
+    },
+    {
+      "kepid": 7336754,
+      "label": 0,
+      "original": 0.0007229538006297747,
+      "prior_multi": 0.0012469212371226939,
+      "consistent_corrected": 8.960954827643005e-09,
+      "linear_corrected": 0.0027018752060360813
+    },
+    {
+      "kepid": 6382217,
+      "label": 1,
+      "original": 0.7139159221814726,
+      "prior_multi": 0.811201454568899,
+      "consistent_corrected": 0.7944355024999603,
+      "linear_corrected": 0.7322155245091575
+    },
+    {
+      "kepid": 6937402,
+      "label": 1,
+      "original": 0.7910429649098433,
+      "prior_multi": 0.8998669224668884,
+      "consistent_corrected": 0.7838401408578561,
+      "linear_corrected": 0.7759335198956865
+    },
+    {
+      "kepid": 3839488,
+      "label": 1,
+      "original": 0.6883541462514965,
+      "prior_multi": 0.8040077959564816,
+      "consistent_corrected": 0.7681373766872932,
+      "linear_corrected": 0.7736495114372554
+    },
+    {
+      "kepid": 5340644,
+      "label": 1,
+      "original": 0.5080431649335759,
+      "prior_multi": 0.4094576004433843,
+      "consistent_corrected": 0.7001970193484651,
+      "linear_corrected": 0.6569478626892243
+    }
+  ],
+  "comparison_note": "Integrity test detected legacy showcase overlap with original training; same frozen cohort, fixed seeds, training method and threshold. Initial test was already observed; corrective rerun not a new independent evaluation."
+}
