@@ -29,3 +29,7 @@
 - EXO-018 — Approved 2026-12-27: save the evidence-only checkpoint to private GitHub before starting an annotated real Kepler target-pixel visualization. Preserve earlier branches and main. Show changes and test results; wait for Logan's sign-off before pushing subsequent modifications. Routine project ZIP deliveries are discontinued unless explicitly requested (Emerald Reborn is the exception).
 
 - EXO-019 — Logan signed off on the tested source verification visualization on 2026-12-27. Preserve it as a new private GitHub checkpoint on feature/source-verification, retaining feature/evidence-only and earlier checkpoints. No model or vetting-policy changes approved by this sign-off.
+
+- EXO-020 — Approved December 27: independently cross-check archives and test official PRF source localization with sampling uncertainty. Experimental diagnostic separate from the benchmark; no policy promotion.
+- EXO-021 — Approved December 27: conduct an independent timing-blind benchmark on a frozen cohort of previously unused observed Kepler hosts, keeping models and thresholds unchanged. Distinguish recovery, matched classification, aliases and unverified peaks.
+- EXO-022 — Logan signed off on the completed independent benchmark on December 27. Publish the measured benchmark, visual report, code and exact sealed predictions in a new private feature/final-blind-benchmark checkpoint, preserving feature/source-verification and main. This approves the benchmark checkpoint, not a policy promotion or the separate PRF implementation.

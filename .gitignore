@@ -9,3 +9,8 @@ rerun/
 # Reproducible public TPF downloads and local preview
 tpf/
 preview/
+
+# Reproducible blind benchmark downloads and restored predictions
+final-observations/
+results/final_predictions/
+results/final_predictions_exact.json.gz

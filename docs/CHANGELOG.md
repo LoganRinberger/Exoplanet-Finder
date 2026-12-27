@@ -35,3 +35,5 @@
 
 - 2026-12-27: Logan signed off on the evidence-only checkpoint; next approved work is annotated target-pixel visualization. No routine ZIP deliveries; review subsequent changes before pushing.
 - 2026-12-27: Verified private evidence-only checkpoint 06e4462c. Implemented Source verification with actual before/during/after/difference camera pixels, explicit measured/missing states and explanations. Added retrieval/restoration, source calculation, replay, regression checks and comparison figure. Logan signed off December 27; preserve on private feature/source-verification checkpoint.
+
+- 2026-12-27: Completed and approved the 34-host independent timing-blind benchmark, including frozen method and cohort, hashed original predictions, reference scoring, observation manifest, tests, standalone visual report and exact archive restoration. 10/12 planet timings recovered; hybrid 9/10 matched positives and 1/13 matched negative false alerts. No production dashboard or scientific model changes. Separate review branch; preserve main.

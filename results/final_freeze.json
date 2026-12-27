@@ -1,0 +1,59 @@
+{
+  "sha256": {
+    "prepare.py": "e271b601f9015e19cc1161ab721d4f967627654d50f6d213f8b759a274ab6c6d",
+    "search_transits.py": "820d6fb1af43d9f82f878663ee226ac2f362b39d446b21ecd26ac3c33362374e",
+    "multiquarter.py": "8de8fcfbee764196c5c27a99ec35cc2158a9b2ce489324c3b9119a0ef89a9200",
+    "precision_search.py": "e0d6b2f892a5d2b9ea029e43f71f4c17bd7e81eb44808f800e5d79135167dd37",
+    "precision_features.py": "24bdc4b907e6c314e9f475699acbed8a849bf70d51d17929378d9152230cf25e",
+    "precision_policy.py": "d73a898d1de5b55e47154c8a645ae0f05454677d6f7e2703b2208498aee5509d",
+    "numpy_cnn.py": "92d8437d055c040532647c7895400cb9a74aff63f1625a971efffb232cc5ed57",
+    "retrieve_multiquarter.py": "ed84baa6c0a6fda81779f4eaa820e3b430e9df5fce947173116d7da399c2f6ad",
+    "freeze_final_benchmark.py": "ff76d643f308e2cf9143f6d41a212d167423f576e4afd717c2f1cc03acd9856c",
+    "run_final_benchmark.py": "3e4a9db02e95b819b91817585b2fdca2750865c4279ed70ba80fdc24caacd281",
+    "score_final_benchmark.py": "4c5424262b92b2c4a90e25569bde88f1458ccff48ef57a4b479932828a1eeb6e",
+    "results/multiquarter_cnn.npz": "99ca36ddd32ba31839bc70e40b2673eb14d0a22a16a13e404e141d2a8c6cba8f",
+    "results/consistent_corrected_cnn.npz": "6408e972da77c5cf7c29410b8d7488c6fa8e88b424973b7eec4119b9ffb721cf",
+    "results/precision_vetter.json": "0e7a4f07fdb6688617068349254f739f956210bd8e4a19533125ab68893123e2",
+    "results/precision_model.sha256": "08afcd55e845522e9887e7a3422cc25fc1ce52104c30f6cff9b8fbe711e029aa",
+    "results/final_excluded_hosts.json": "7bd11cfaa83981f9d5dd10f21ebb1b10bb5c06a35ae4815f3e8158bbb92ee02a",
+    "results/final_blind_ids.json": "1b5ec59473867eaf3af245e3d2187c31fced4e3dded44bb689c3e8389c7231d8",
+    "results/final_reference_answers.csv": "4b0468a95ecb9b230845f2b6ae7b3753a3822b972c794e864f193362ebeec4d8",
+    "docs/FINAL-BENCHMARK.md": "cedbe7e58b1b488a4baa069d45154bb6ad7b273eacecee51b189694d8cf6b4f1"
+  },
+  "catalog": {
+    "query": "select d.kepid,d.kepoi_name,d.koi_period,d.koi_time0bk,d.koi_duration,\nd.koi_pdisposition,d.koi_fpflag_nt,d.koi_fpflag_ss,d.koi_fpflag_co,d.koi_fpflag_ec,\nc.koi_disposition,c.kepler_name\nfrom q1_q17_dr25_koi d join cumulative c on d.kepoi_name=c.kepoi_name\nwhere d.koi_period between 0.4 and 16 and d.koi_duration between 0.3 and 15\nand (c.koi_disposition='CONFIRMED' or c.koi_disposition='FALSE POSITIVE')",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+d.kepid%2Cd.kepoi_name%2Cd.koi_period%2Cd.koi_time0bk%2Cd.koi_duration%2C%0Ad.koi_pdisposition%2Cd.koi_fpflag_nt%2Cd.koi_fpflag_ss%2Cd.koi_fpflag_co%2Cd.koi_fpflag_ec%2C%0Ac.koi_disposition%2Cc.kepler_name%0Afrom+q1_q17_dr25_koi+d+join+cumulative+c+on+d.kepoi_name%3Dc.kepoi_name%0Awhere+d.koi_period+between+0.4+and+16+and+d.koi_duration+between+0.3+and+15%0Aand+%28c.koi_disposition%3D%27CONFIRMED%27+or+c.koi_disposition%3D%27FALSE+POSITIVE%27%29&format=csv",
+    "sha256": "de8d6988087bd0e5ffdfc4d144d8c32a82628368f1b2cf3b0f96042c2207201c",
+    "available_rows": 4505,
+    "cohort_hosts": 144
+  },
+  "excluded_hosts": 548,
+  "cohort": {
+    "planet": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "eclipse": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "contamination": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "not_transit_like": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "seed": 27122026,
+  "limitations": "Certified FP and full cumulative/control queries timed out; use exact saved DR25+cumulative confirmed/FP in search range snapshot; not certified. Single row within snapshot only. No controls."
+}

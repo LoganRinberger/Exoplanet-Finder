@@ -1,0 +1,920 @@
+[
+  {
+    "kepid": 4049124,
+    "quarter": 13,
+    "filename": "kplr004049124-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004049124/kplr004049124-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "485087787f62f738123b65987d270312ffb2185217136228beeb97b4189eb061",
+    "bytes": 472320
+  },
+  {
+    "kepid": 4049124,
+    "quarter": 14,
+    "filename": "kplr004049124-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004049124/kplr004049124-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "1d080fbe05a2cea57afe9d737e453d7fc4fb4fff18df8cdaad56ab66efda4c29",
+    "bytes": 506880
+  },
+  {
+    "kepid": 4049124,
+    "quarter": 15,
+    "filename": "kplr004049124-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004049124/kplr004049124-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "39b686731476f156752ca6eeb578cfe3e495517a710d4cc1c034b32bfc3d6866",
+    "bytes": 506880
+  },
+  {
+    "kepid": 4073707,
+    "quarter": 13,
+    "filename": "kplr004073707-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004073707/kplr004073707-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "cab80598ec7d82ca20427edb689b043eaf824ba9f51b2607b3c4c0c7c10f3f17",
+    "bytes": 472320
+  },
+  {
+    "kepid": 4073707,
+    "quarter": 14,
+    "filename": "kplr004073707-2012277125453_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0040/004073707/kplr004073707-2012277125453_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 4073707,
+    "quarter": 15,
+    "filename": "kplr004073707-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004073707/kplr004073707-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "b83033fdc6956f9338aa8ad8e85f9db1c6f4dbb31daf676e96a92d4d55c2a816",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5018787,
+    "quarter": 13,
+    "filename": "kplr005018787-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0050/005018787/kplr005018787-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "d9850ed2f17e870ca18e676b8dbc2314eb4ac7c1fc38873ea202d5174d8c2a09",
+    "bytes": 472320
+  },
+  {
+    "kepid": 5018787,
+    "quarter": 14,
+    "filename": "kplr005018787-2012277125453_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0050/005018787/kplr005018787-2012277125453_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 5018787,
+    "quarter": 15,
+    "filename": "kplr005018787-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0050/005018787/kplr005018787-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "f50163c42fa05f22621457ea1e236017de5ecf48f6ef38460561b21fba37035d",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5126627,
+    "quarter": 13,
+    "filename": "kplr005126627-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0051/005126627/kplr005126627-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "f44e71082b6344be9c9787bb1d3e11e25afc26dc5205a1c84b01642678ac128a",
+    "bytes": 472320
+  },
+  {
+    "kepid": 5126627,
+    "quarter": 14,
+    "filename": "kplr005126627-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0051/005126627/kplr005126627-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "b8c4c32c46b631fb3146a6a1a355bd9b3c06d60dcf2096dae81f8d85cef7c74a",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5126627,
+    "quarter": 15,
+    "filename": "kplr005126627-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0051/005126627/kplr005126627-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "8930eb02c6e572496f7f5027ea57ecfaa8467c93e7163c654b68f2560880b0a3",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5738496,
+    "quarter": 13,
+    "filename": "kplr005738496-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738496/kplr005738496-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "2f84f9f22ec85c1120fc038921e16ba6d923c2425f1665a35a8efc880e6a35e6",
+    "bytes": 472320
+  },
+  {
+    "kepid": 5738496,
+    "quarter": 14,
+    "filename": "kplr005738496-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738496/kplr005738496-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "9c0a03befdd0b236c6464c0914584e324832d3c5acb39cec7b495b33d5d7e85f",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5738496,
+    "quarter": 15,
+    "filename": "kplr005738496-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738496/kplr005738496-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "25e3f81ead1f5ea632a3fd3416200f40ddd979aa478c6811d9240caf00220458",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5738698,
+    "quarter": 13,
+    "filename": "kplr005738698-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738698/kplr005738698-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "e87dab51b70f69cee0e834551395253ccb8dd754643a595bbf0a538208bf5d41",
+    "bytes": 472320
+  },
+  {
+    "kepid": 5738698,
+    "quarter": 14,
+    "filename": "kplr005738698-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738698/kplr005738698-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "2c0477d7c404085ceb850304203657bdbf5d6b182293854a0caf4f9550d0c798",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5738698,
+    "quarter": 15,
+    "filename": "kplr005738698-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0057/005738698/kplr005738698-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "5a24da9864f1118d1b2371f1d8583c10942203f61344c57c5eac13ee17b24992",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5955321,
+    "quarter": 13,
+    "filename": "kplr005955321-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0059/005955321/kplr005955321-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "bb85dcbab5b0218f7a57c7df847d5cd55d1fbd66d874a4bed25730a4ab13b73b",
+    "bytes": 472320
+  },
+  {
+    "kepid": 5955321,
+    "quarter": 14,
+    "filename": "kplr005955321-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0059/005955321/kplr005955321-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "ad798ce9b337deeccef9545f3a73d6fa01c0d1668863290ff0d2aea6bfe1fbcd",
+    "bytes": 506880
+  },
+  {
+    "kepid": 5955321,
+    "quarter": 15,
+    "filename": "kplr005955321-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0059/005955321/kplr005955321-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "a0e0086fce9f50998ebce5e09a918287358150ffd0e2498c593e9075ba82025c",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6129524,
+    "quarter": 13,
+    "filename": "kplr006129524-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006129524/kplr006129524-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "4fa34c0c73c2a127fa4cd2cf4264e59805c17075f75c9ecb23b594c5c6833223",
+    "bytes": 472320
+  },
+  {
+    "kepid": 6129524,
+    "quarter": 14,
+    "filename": "kplr006129524-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006129524/kplr006129524-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "dae6feafab308b4e32e0c03ab87657ca56f94443fca0e59645041bf209caa519",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6129524,
+    "quarter": 15,
+    "filename": "kplr006129524-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006129524/kplr006129524-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "03a1a9574215939a051967c6a24ba55ddf521553e26a0e252519ac4db0605264",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6205228,
+    "quarter": 13,
+    "filename": "kplr006205228-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0062/006205228/kplr006205228-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "d88a88a460543021f72751bfb86853af29b18b68a76ff19a4963fb9a818c40ca",
+    "bytes": 472320
+  },
+  {
+    "kepid": 6205228,
+    "quarter": 14,
+    "filename": "kplr006205228-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0062/006205228/kplr006205228-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "d521d1f5ae1594435abf72dd8ae647a1e3be3b171675bb19f13574ec3f3098ff",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6205228,
+    "quarter": 15,
+    "filename": "kplr006205228-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0062/006205228/kplr006205228-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "d92acd7c43782376178007c4d91616a9d3574f6a331e41b603978e85e5248019",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6525209,
+    "quarter": 13,
+    "filename": "kplr006525209-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006525209/kplr006525209-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "1b82c305d0a9cf222b3b8bc2124d293b67c8c2fe2c5363bab8e3eb79e37e5d2c",
+    "bytes": 472320
+  },
+  {
+    "kepid": 6525209,
+    "quarter": 14,
+    "filename": "kplr006525209-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006525209/kplr006525209-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "2d8b52b2b06d09658ffcb3aa8e95874a44aabe42d14743d804b4ad17aa220184",
+    "bytes": 506880
+  },
+  {
+    "kepid": 6525209,
+    "quarter": 15,
+    "filename": "kplr006525209-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006525209/kplr006525209-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "2761d4bef7e43efc54b7f674e70d77eb3cb02574afc8cb4f0197d10a73157d12",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7203194,
+    "quarter": 13,
+    "filename": "kplr007203194-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0072/007203194/kplr007203194-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "3b92f1cfd60098652594c5bd39231a852dc372ddbe9440af12f8e9afbb239a03",
+    "bytes": 472320
+  },
+  {
+    "kepid": 7203194,
+    "quarter": 14,
+    "filename": "kplr007203194-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0072/007203194/kplr007203194-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "6dd65c67fb5ae65859618fb1e5102b35cfbda165a09af0f866896f7357ca5bcd",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7203194,
+    "quarter": 15,
+    "filename": "kplr007203194-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0072/007203194/kplr007203194-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "0169a3e59c0bad2cb1c914ce8f63c146951ac6298dc6ca809bd049dfe5a2e38d",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7672097,
+    "quarter": 13,
+    "filename": "kplr007672097-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007672097/kplr007672097-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "e5e3bc747f1f6bf96e368679b42dbb3064294d5d82db2d5224838c429fed2f7c",
+    "bytes": 472320
+  },
+  {
+    "kepid": 7672097,
+    "quarter": 14,
+    "filename": "kplr007672097-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007672097/kplr007672097-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "cd4b604b5b1162b71dbdf1a9a9a416ffadca7cc7f4c8afcd3f9e8a495b3ffdcd",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7672097,
+    "quarter": 15,
+    "filename": "kplr007672097-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007672097/kplr007672097-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "10c54b37bf942eb70123801f613f4ed2ba22b4128d41ed2357c83312e6bd8cd9",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7830321,
+    "quarter": 13,
+    "filename": "kplr007830321-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007830321/kplr007830321-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "aedda81bbd1022dff1c03933325e214f9c966fe2babf145d60953e246afe1dca",
+    "bytes": 472320
+  },
+  {
+    "kepid": 7830321,
+    "quarter": 14,
+    "filename": "kplr007830321-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007830321/kplr007830321-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "2ea29104ea439db84a0036110475cf2ac78e06e17f60a714e21503054c81e5d1",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7830321,
+    "quarter": 15,
+    "filename": "kplr007830321-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007830321/kplr007830321-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "7525ae29ded63b58c9974d6ae52bf6e30db4ce023e77c695d0c11e40cde1eb4d",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7846730,
+    "quarter": 13,
+    "filename": "kplr007846730-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007846730/kplr007846730-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "54fea5b209da9a276eef9dd88b6a1e9e9772962bbab9c633b189513081b83738",
+    "bytes": 472320
+  },
+  {
+    "kepid": 7846730,
+    "quarter": 14,
+    "filename": "kplr007846730-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007846730/kplr007846730-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "da96d4614e8087c97ef6d6aab63861763edcb12cef162ec4aa2a7d310a7b384e",
+    "bytes": 506880
+  },
+  {
+    "kepid": 7846730,
+    "quarter": 15,
+    "filename": "kplr007846730-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0078/007846730/kplr007846730-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "3d36a86041e29a32b8f44a251a397207140a378c73638a60f9bd4dca309d1fd6",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8167938,
+    "quarter": 13,
+    "filename": "kplr008167938-2012179063303_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0081/008167938/kplr008167938-2012179063303_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 8167938,
+    "quarter": 14,
+    "filename": "kplr008167938-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0081/008167938/kplr008167938-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "09e2b8c4ad41d7d76237d75b1bf02827122838be07dcffba519ff2ef9f60362b",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8167938,
+    "quarter": 15,
+    "filename": "kplr008167938-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0081/008167938/kplr008167938-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "162e56d4b9764da5a3730f21d9dddcf379889cabba262e79d5b641463ed09a43",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8565900,
+    "quarter": 13,
+    "filename": "kplr008565900-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0085/008565900/kplr008565900-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "be7aa4d5192389d4c71df78a10e2d1d171d0bd14d0fa6a4db93713e860ed14ea",
+    "bytes": 472320
+  },
+  {
+    "kepid": 8565900,
+    "quarter": 14,
+    "filename": "kplr008565900-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0085/008565900/kplr008565900-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "dff2b52602350f3032a988c0502c4e2f2589097445e9efd985940888df1823e6",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8565900,
+    "quarter": 15,
+    "filename": "kplr008565900-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0085/008565900/kplr008565900-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "6430769be08dd35054f24998802284299b74c171ea1aa181aee2a23fe1a804bf",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8746295,
+    "quarter": 13,
+    "filename": "kplr008746295-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0087/008746295/kplr008746295-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "a73d5e68de5eee6f3079b85f5062a5e0ccbb5f40fc36920ed9df6a0b2fba95e6",
+    "bytes": 472320
+  },
+  {
+    "kepid": 8746295,
+    "quarter": 14,
+    "filename": "kplr008746295-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0087/008746295/kplr008746295-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "220ecaedf539ee9df1ca2f3f4ccba90a75b7888f6e3f063d82d16c432ae1ddf0",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8746295,
+    "quarter": 15,
+    "filename": "kplr008746295-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0087/008746295/kplr008746295-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "384fbe7d03a7489ba0430428e6d754003c0a6fa7ec753c4b19a8aba87d455e25",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8885643,
+    "quarter": 13,
+    "filename": "kplr008885643-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0088/008885643/kplr008885643-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "2f837de67b7a5285f42c13a2ddb8fde652a2bbb244bbd85b156570a3340b8640",
+    "bytes": 472320
+  },
+  {
+    "kepid": 8885643,
+    "quarter": 14,
+    "filename": "kplr008885643-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0088/008885643/kplr008885643-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "0a5b1f06e5bfe01aa604ab7fa81d090f780593027b2998b4f09ff2d6fc01d14d",
+    "bytes": 506880
+  },
+  {
+    "kepid": 8885643,
+    "quarter": 15,
+    "filename": "kplr008885643-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0088/008885643/kplr008885643-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "e962ea3b5a0bd80a78aade0769d1f441a507e3587520a37b4d2929c42506591a",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9221517,
+    "quarter": 13,
+    "filename": "kplr009221517-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0092/009221517/kplr009221517-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "889aee37812f8739b524a4c4b864202d644650b285b48569b49b76aa2659e741",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9221517,
+    "quarter": 14,
+    "filename": "kplr009221517-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0092/009221517/kplr009221517-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "34f774c3086b41dd3f66c4d7ee242c5422b2899a1c305dd1f353179361bbde4a",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9221517,
+    "quarter": 15,
+    "filename": "kplr009221517-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0092/009221517/kplr009221517-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "e01fdd5be6da129cd2d569fcc053967f8979af01191b205d37f74e7beb9aec25",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9479273,
+    "quarter": 13,
+    "filename": "kplr009479273-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0094/009479273/kplr009479273-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "12de6d3ade1c45990dc60dc8bb6aa32c38575a8418c1ca6aa08272a545ede52a",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9479273,
+    "quarter": 14,
+    "filename": "kplr009479273-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0094/009479273/kplr009479273-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "407210bc8e41550a9e4aa2d297aa02631fdcf16d1338bb6b50975b2e9e100463",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9479273,
+    "quarter": 15,
+    "filename": "kplr009479273-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0094/009479273/kplr009479273-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 9702006,
+    "quarter": 13,
+    "filename": "kplr009702006-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009702006/kplr009702006-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "9bf579608e93dda5f4e8598aa11bf5c86c4649e94cf650837ce6c6d5ca15f746",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9702006,
+    "quarter": 14,
+    "filename": "kplr009702006-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009702006/kplr009702006-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "ccd93798c8255afe5fa17f6e662c16011d6e36a5fdafba2ea84ec1d108443f07",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9702006,
+    "quarter": 15,
+    "filename": "kplr009702006-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009702006/kplr009702006-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "bc5cf408a55cbdf934c99a0f50ac671aeb0e59f2ac04a86e55d57ca29b247bff",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9715925,
+    "quarter": 13,
+    "filename": "kplr009715925-2012179063303_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0097/009715925/kplr009715925-2012179063303_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 9715925,
+    "quarter": 14,
+    "filename": "kplr009715925-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009715925/kplr009715925-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "846653930f8dfd4ce329bad4a8fcc5037eb5a2ffbadc8f93fdc6be3da9e7f45c",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9715925,
+    "quarter": 15,
+    "filename": "kplr009715925-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0097/009715925/kplr009715925-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 9729691,
+    "quarter": 13,
+    "filename": "kplr009729691-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009729691/kplr009729691-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "72b232a1f40ea62084927ad899c19c46d437f74bc86cd54dd350cc66911dbe57",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9729691,
+    "quarter": 14,
+    "filename": "kplr009729691-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0097/009729691/kplr009729691-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "70e02eb39ef0ac25d3d583de2fd9cf8bcb35ab55146756a30dc402e544b47efd",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9729691,
+    "quarter": 15,
+    "filename": "kplr009729691-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0097/009729691/kplr009729691-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 9842906,
+    "quarter": 13,
+    "filename": "kplr009842906-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0098/009842906/kplr009842906-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "c0083c15a1151353948e91831ed242509c5406cda77c04f5c73e8331ed249985",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9842906,
+    "quarter": 14,
+    "filename": "kplr009842906-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0098/009842906/kplr009842906-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "8fea75d3bad25aaccbb9d6905e5d702c37025259dfd87802391c788679d52c01",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9842906,
+    "quarter": 15,
+    "filename": "kplr009842906-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009842906/kplr009842906-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 9850966,
+    "quarter": 13,
+    "filename": "kplr009850966-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0098/009850966/kplr009850966-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "26ccce0d7d9904af54d560606ca8b7419e59aaabcd6be55eec98c776e04b10e0",
+    "bytes": 472320
+  },
+  {
+    "kepid": 9850966,
+    "quarter": 14,
+    "filename": "kplr009850966-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0098/009850966/kplr009850966-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "5c43c115200bf025bc9ebbd2fad3cf64fcaa5459303b40952693d1533e9146cd",
+    "bytes": 506880
+  },
+  {
+    "kepid": 9850966,
+    "quarter": 15,
+    "filename": "kplr009850966-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0098/009850966/kplr009850966-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 10153855,
+    "quarter": 13,
+    "filename": "kplr010153855-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0101/010153855/kplr010153855-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "c4b803f295507de1bc2dd59c3ac262fe81ac02019c26ae79ec7ff86b96c250e4",
+    "bytes": 472320
+  },
+  {
+    "kepid": 10153855,
+    "quarter": 14,
+    "filename": "kplr010153855-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0101/010153855/kplr010153855-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "3df192b7afc8a3764d34df92c05ba05c9a81d877f445ff4b9200b4f0890bd16a",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10153855,
+    "quarter": 15,
+    "filename": "kplr010153855-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0101/010153855/kplr010153855-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 10427700,
+    "quarter": 13,
+    "filename": "kplr010427700-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0104/010427700/kplr010427700-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "3bde56015ec4dae2c19c1b936a90c5185f4ba39b357512d6e79ae53f1f0b8340",
+    "bytes": 472320
+  },
+  {
+    "kepid": 10427700,
+    "quarter": 14,
+    "filename": "kplr010427700-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0104/010427700/kplr010427700-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "9535e7f159b6d64b94a104b695c1006186de2eac376d20f9532dc48eb14d6d8e",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10427700,
+    "quarter": 15,
+    "filename": "kplr010427700-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0104/010427700/kplr010427700-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 10470993,
+    "quarter": 13,
+    "filename": "kplr010470993-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0104/010470993/kplr010470993-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "9d41cc91e6ae76b3160a0d5a0778c930630ceec60606ce9300485f732825fb8d",
+    "bytes": 472320
+  },
+  {
+    "kepid": 10470993,
+    "quarter": 14,
+    "filename": "kplr010470993-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0104/010470993/kplr010470993-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "4c82ea48b70b50557af238f481a850ab781509926ba1de1f313d22d7a08b925c",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10470993,
+    "quarter": 15,
+    "filename": "kplr010470993-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0104/010470993/kplr010470993-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "2873515b57af16a5ec94826df1af6368e56e9246e21447a3b7449cabb5f1d231",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10586004,
+    "quarter": 13,
+    "filename": "kplr010586004-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0105/010586004/kplr010586004-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "db3fe1752c8aaed05354295d95057d9f4d4a15a041654b8bef5050379164b4a9",
+    "bytes": 472320
+  },
+  {
+    "kepid": 10586004,
+    "quarter": 14,
+    "filename": "kplr010586004-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0105/010586004/kplr010586004-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "ef1ea8161a069eacc82e0e003a3c80dca543af6be9aacd83ecbc8791d7c654b1",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10586004,
+    "quarter": 15,
+    "filename": "kplr010586004-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0105/010586004/kplr010586004-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "6331ba4cfd43467dbf6593072f686f4b69c4ad073eab6e2abdd524b80142a994",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10676923,
+    "quarter": 13,
+    "filename": "kplr010676923-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0106/010676923/kplr010676923-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "657f84ca13f11f8cdfbaef11c03ea11d22f3b01fb93392b6eda4d5f036a1c6e7",
+    "bytes": 472320
+  },
+  {
+    "kepid": 10676923,
+    "quarter": 14,
+    "filename": "kplr010676923-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0106/010676923/kplr010676923-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "9a7115b82c5a4f37d9ca3eeb6cb8fd1a981ecab54e17a3b229b53384e1fb36a6",
+    "bytes": 506880
+  },
+  {
+    "kepid": 10676923,
+    "quarter": 15,
+    "filename": "kplr010676923-2013011073258_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010676923/kplr010676923-2013011073258_llc.fits",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found",
+    "aws_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "kepid": 11565924,
+    "quarter": 13,
+    "filename": "kplr011565924-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0115/011565924/kplr011565924-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "bd853a7adcceef8c77620124f0cf770e3040abd7952a00813f5d68e6d3d5da44",
+    "bytes": 472320
+  },
+  {
+    "kepid": 11565924,
+    "quarter": 14,
+    "filename": "kplr011565924-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0115/011565924/kplr011565924-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "05ad956eaad42f8254e158c6cd22cff23014dc08e6384c3373e5f3fe85ed10a3",
+    "bytes": 506880
+  },
+  {
+    "kepid": 11565924,
+    "quarter": 15,
+    "filename": "kplr011565924-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0115/011565924/kplr011565924-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "a65dfbb9a0ed429890e56a68bc3e39642c8133ae98629fb3742e68cc752b7609",
+    "bytes": 506880
+  },
+  {
+    "kepid": 11670125,
+    "quarter": 13,
+    "filename": "kplr011670125-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0116/011670125/kplr011670125-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "447bc34e8f05793597274e87d6d39056b59d126a85342b4271a5b5afd2cd4f21",
+    "bytes": 472320
+  },
+  {
+    "kepid": 11670125,
+    "quarter": 14,
+    "filename": "kplr011670125-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0116/011670125/kplr011670125-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "b6a75e9b5bf92ddac57ee876e710457f8709b96c22d457ad91119b5001102bc5",
+    "bytes": 506880
+  },
+  {
+    "kepid": 11670125,
+    "quarter": 15,
+    "filename": "kplr011670125-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0116/011670125/kplr011670125-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "bc39a35c6af88c0dadcd9acf8f56e2e12cf853a87568266727f38282fc64ef8b",
+    "bytes": 506880
+  },
+  {
+    "kepid": 11817750,
+    "quarter": 13,
+    "filename": "kplr011817750-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0118/011817750/kplr011817750-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "9e18bc1294440647d5f74346c1e8412c681bbbe8c49e0abf1abc7a7e7b326198",
+    "bytes": 472320
+  },
+  {
+    "kepid": 11817750,
+    "quarter": 14,
+    "filename": "kplr011817750-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0118/011817750/kplr011817750-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "be397ea6f7d66ec77848643f4288ad43f7d6d628a90a3ab71bab4dced73c4787",
+    "bytes": 506880
+  },
+  {
+    "kepid": 11817750,
+    "quarter": 15,
+    "filename": "kplr011817750-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0118/011817750/kplr011817750-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "19d426ddd2b413aba2af1f208b7dc8283512ff36f5d09288b08e150ad0544452",
+    "bytes": 506880
+  },
+  {
+    "kepid": 12418816,
+    "quarter": 13,
+    "filename": "kplr012418816-2012179063303_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0124/012418816/kplr012418816-2012179063303_llc.fits",
+    "status": "verified",
+    "sha256": "46955e84ecfa2621c99893b6888f409af6a75ea6365d097d87fd28a167f7c6d9",
+    "bytes": 472320
+  },
+  {
+    "kepid": 12418816,
+    "quarter": 14,
+    "filename": "kplr012418816-2012277125453_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0124/012418816/kplr012418816-2012277125453_llc.fits",
+    "status": "verified",
+    "sha256": "35dec288c30adcf4b8584b8dff77b337fa5a26069fdfd59ea9479c18fe6c3a45",
+    "bytes": 506880
+  },
+  {
+    "kepid": 12418816,
+    "quarter": 15,
+    "filename": "kplr012418816-2013011073258_llc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0124/012418816/kplr012418816-2013011073258_llc.fits",
+    "status": "verified",
+    "sha256": "ffe663dde33604bb6b0b74a2c37f7b24d1d877187e525af6021b3ee08854367d",
+    "bytes": 506880
+  }
+]

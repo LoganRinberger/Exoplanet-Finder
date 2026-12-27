@@ -25,3 +25,6 @@ Historical local provider: implemented and fixture-tested, later removed per EXO
 
 13. Approved December 27: remove conversational AI and replace it with deterministic educational evidence explanations. Keep CNN, BLS, optional precision experiment, and all measured results. Next scientific step: target-pixel difference images and fresh independent tests; do not promote the strict hybrid without evidence.
 14. Implemented and tested locally: target-pixel source visualization (12 measured Q13–15 observations, 5 hosts). Logan approved the review on December 27; save as feature/source-verification. Next improve data-integrity verification and calibrated PRF localization, then evaluate on independent stars.
+15. Separate archive integrity/PRF localization experiment completed as a diagnostic; not promoted or merged into this benchmark.
+16. Independent timing-blind benchmark approved and completed. See FINAL-BENCHMARK-RESULTS.md. Recommendation: retain optional hybrid comparison, not automatic promotion; strict mode too conservative.
+17. Next: review portability with Windows end-to-end run, provide installation and architecture/README polish and a stable checkpoint for Logan's review.

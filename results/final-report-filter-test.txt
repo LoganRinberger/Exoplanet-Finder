@@ -1,0 +1,1 @@
+PASS real generated HTML rows and extracted filter script in Node with mock DOM; actual Chromium unavailable (binary missing).

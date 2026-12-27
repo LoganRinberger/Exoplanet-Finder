@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "951e362a09fe1b181b4bb4d18c7761eaa85fd85aab787afddb4e493a1220bf21",
+  "archive_bytes": 9222644,
+  "parts": [
+    {
+      "name": "predictions-00.gz.part",
+      "bytes": 1500000,
+      "sha256": "78d5cb13d2e97bda92653dbd7760879bf12ea06d85d61ccd1ac7abba2ca22a0b"
+    },
+    {
+      "name": "predictions-01.gz.part",
+      "bytes": 1500000,
+      "sha256": "af4a75d30f53167c7ffc3b87f8c850efcdaa9e24c6183d838a62450fecb17f7d"
+    },
+    {
+      "name": "predictions-02.gz.part",
+      "bytes": 1500000,
+      "sha256": "306f154be027dcf7cce5c6fb8e85c75d2fd3f456875cdff981315399859667cf"
+    },
+    {
+      "name": "predictions-03.gz.part",
+      "bytes": 1500000,
+      "sha256": "e971f497cedcf9469c453b017d91dc73fbe83a8919352f2dbe7e46f0c4965182"
+    },
+    {
+      "name": "predictions-04.gz.part",
+      "bytes": 1500000,
+      "sha256": "8ddbd49fffe65b04eec2ad77401fb3e5df8850cb825e5cc6c0c1d7f740f49754"
+    },
+    {
+      "name": "predictions-05.gz.part",
+      "bytes": 1500000,
+      "sha256": "2230ce89447a3e1b6d2095c8475a4c91132c2a541b560e1c1d294059db4b9f99"
+    },
+    {
+      "name": "predictions-06.gz.part",
+      "bytes": 222644,
+      "sha256": "28eb435b3cce288f6b29f08621720a68c60fd035145936bb976bebb668ee35b8"
+    }
+  ]
+}

@@ -117,3 +117,13 @@ Select Precision vetting in Discovery (Q13–15), then choose a Vetting example.
 
 ### Source verification (approved checkpoint)
 Open **Source verification** to compare real Kepler target-pixel observations before, during and after predicted dips, then inspect the difference map. It provides a coarse peak-to-catalog-target distance, not a calibrated source-location verdict. Twelve measured observations, three missing quarters; archive FITS CHECKSUM warnings are shown. No effect on CNN weights or existing vetting results. See [source verification](docs/PIXEL-SOURCE.md).
+
+### Independent blind benchmark (approved review checkpoint)
+34 previously unused observed Kepler hosts, 90 verified Q13–15 files, 33 usable; 10/12 known planet timings recovered, all rank one. On exact-matched reference signals only, the fixed hybrid flagged 9/10 planet signals and 1/13 negatives (21/23 correct), versus 8/10 and 7/13 for the default CNN; strict mode advanced zero planets. These are selected catalog references, not sky-wide accuracy. Unmatched peaks are unverified. No thresholds or weights changed; this is a separate benchmark, not a promoted model.
+
+Open [the results](docs/FINAL-BENCHMARK-RESULTS.md) or download/open `Transit-Lab-Blind-Benchmark.html` for the complete filterable table. To reproduce the exact already-sealed scoring without a data download:
+```bash
+python restore_final_predictions.py
+python score_final_benchmark.py
+```
+To repeat the timing-blind run from observed FITS files, use a clean separate checkout and run `python restore_final_benchmark.py` followed by `python run_final_benchmark.py` before revealing/scoring. The frozen reference and method hashes must remain unchanged; the archived prediction replay is deterministic evidence, not a new detection run.

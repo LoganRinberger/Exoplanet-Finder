@@ -1,0 +1,10 @@
+PASS Known planet catalog separate from CNN
+PASS Known eclipse high CNN and independent archive flag
+PASS Missing cached data not a conclusion
+PASS Real eclipse, negative verdict and diagnostic warning
+PASS Real planet-like but uncertain sample
+PASS CNN-only mode avoids claiming physical checks ran
+PASS Missing evidence and unscored candidate remain inconclusive
+PASS Field guide and four modes embedded
+PASS No active conversational router source
+9 explanation checks passed
