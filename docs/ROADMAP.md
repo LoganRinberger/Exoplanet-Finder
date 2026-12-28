@@ -28,3 +28,11 @@ Historical local provider: implemented and fixture-tested, later removed per EXO
 15. Separate archive integrity/PRF localization experiment completed as a diagnostic; not promoted or merged into this benchmark.
 16. Independent timing-blind benchmark approved and completed. See FINAL-BENCHMARK-RESULTS.md. Recommendation: retain optional hybrid comparison, not automatic promotion; strict mode too conservative.
 17. Next: review portability with Windows end-to-end run, provide installation and architecture/README polish and a stable checkpoint for Logan's review.
+
+
+## Windows release review
+18. Windows end-to-end verification completed with test-only fixes. Final documentation and review candidate prepared. Next: Logan's sign-off, publish reviewed checkpoint and merge approved branch into Main, then consider v1.0 stable milestone.
+
+
+## Approved release
+19. v1.0 final review approved for release and public repository visibility. Remaining scientific improvements, such as source localization and larger validation, are future enhancements; no promotion based on the frozen evaluation.

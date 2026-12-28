@@ -1,4 +1,4 @@
-import csv, hashlib, tempfile, unittest
+import csv, hashlib, shutil, tempfile, unittest
 from pathlib import Path
 from unittest.mock import patch
 import numpy as np
@@ -18,7 +18,7 @@ class MultiQuarterTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)
             for p in (ROOT/'cache').glob('kplr011904151-*_llc.fits'):
-                (d/p.name).symlink_to(p)
+                shutil.copyfile(p,d/p.name)
             data,src,missing=read_quarters(11904151,d)
             self.assertEqual([x['quarter'] for x in src],[13,14,15])
             self.assertFalse(missing);self.assertGreater(np.ptp(data[0]),250)
@@ -30,7 +30,7 @@ class MultiQuarterTests(unittest.TestCase):
             self.assertEqual(len(r['candidates'][0]['quarter_checks']),3)
     def test_no_silent_single_quarter_fallback(self):
         with tempfile.TemporaryDirectory() as tmp:
-            p=ROOT/'cache/kplr011904151-2012277125453_llc.fits';(Path(tmp)/p.name).symlink_to(p)
+            p=ROOT/'cache/kplr011904151-2012277125453_llc.fits';shutil.copyfile(p,Path(tmp)/p.name)
             r=search(11904151,Path(tmp))
             self.assertEqual(r['status'],'insufficient_quarters')
             self.assertEqual(r['quarters_used'],[14]);self.assertEqual(r['candidates'],[])

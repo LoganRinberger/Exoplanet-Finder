@@ -1,0 +1,316 @@
+{
+  "commit": "59b411764ac235c1554d42244083004f37b0149b",
+  "original_summary": {
+    "planet": {
+      "attempted": 12,
+      "available": 12,
+      "exact_top1": 10,
+      "exact_top3": 10,
+      "alias_only": 0,
+      "unmatched_screened": 14,
+      "default_cnn": {
+        "scored": 10,
+        "planet_like": 8
+      },
+      "corrected_cnn": {
+        "scored": 10,
+        "planet_like": 10
+      },
+      "hybrid": {
+        "scored": 10,
+        "planet_like": 9
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 0,
+        "needs_review": 10
+      }
+    },
+    "eclipse": {
+      "attempted": 8,
+      "available": 7,
+      "exact_top1": 5,
+      "exact_top3": 6,
+      "alias_only": 1,
+      "unmatched_screened": 10,
+      "default_cnn": {
+        "scored": 6,
+        "planet_like": 2
+      },
+      "corrected_cnn": {
+        "scored": 6,
+        "planet_like": 1
+      },
+      "hybrid": {
+        "scored": 6,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 6,
+        "needs_review": 0
+      }
+    },
+    "contamination": {
+      "attempted": 8,
+      "available": 8,
+      "exact_top1": 5,
+      "exact_top3": 5,
+      "alias_only": 0,
+      "unmatched_screened": 8,
+      "default_cnn": {
+        "scored": 5,
+        "planet_like": 5
+      },
+      "corrected_cnn": {
+        "scored": 5,
+        "planet_like": 4
+      },
+      "hybrid": {
+        "scored": 5,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 1,
+        "needs_review": 4
+      }
+    },
+    "not_transit_like": {
+      "attempted": 6,
+      "available": 6,
+      "exact_top1": 0,
+      "exact_top3": 2,
+      "alias_only": 0,
+      "unmatched_screened": 13,
+      "default_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "corrected_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "hybrid": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 2,
+        "needs_review": 0
+      }
+    },
+    "negatives": {
+      "attempted": 22,
+      "available": 21,
+      "exact_top1": 10,
+      "exact_top3": 13,
+      "alias_only": 1,
+      "unmatched_screened": 31,
+      "default_cnn": {
+        "scored": 13,
+        "planet_like": 7
+      },
+      "corrected_cnn": {
+        "scored": 13,
+        "planet_like": 5
+      },
+      "hybrid": {
+        "scored": 13,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 4
+      }
+    },
+    "all": {
+      "attempted": 34,
+      "available": 33,
+      "exact_top1": 20,
+      "exact_top3": 23,
+      "alias_only": 1,
+      "unmatched_screened": 45,
+      "default_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "corrected_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "hybrid": {
+        "scored": 23,
+        "planet_like": 10
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 14
+      }
+    }
+  },
+  "fresh_summary": {
+    "planet": {
+      "attempted": 12,
+      "available": 12,
+      "exact_top1": 10,
+      "exact_top3": 10,
+      "alias_only": 0,
+      "unmatched_screened": 14,
+      "default_cnn": {
+        "scored": 10,
+        "planet_like": 8
+      },
+      "corrected_cnn": {
+        "scored": 10,
+        "planet_like": 10
+      },
+      "hybrid": {
+        "scored": 10,
+        "planet_like": 9
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 0,
+        "needs_review": 10
+      }
+    },
+    "eclipse": {
+      "attempted": 8,
+      "available": 7,
+      "exact_top1": 5,
+      "exact_top3": 6,
+      "alias_only": 1,
+      "unmatched_screened": 10,
+      "default_cnn": {
+        "scored": 6,
+        "planet_like": 2
+      },
+      "corrected_cnn": {
+        "scored": 6,
+        "planet_like": 1
+      },
+      "hybrid": {
+        "scored": 6,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 6,
+        "needs_review": 0
+      }
+    },
+    "contamination": {
+      "attempted": 8,
+      "available": 8,
+      "exact_top1": 5,
+      "exact_top3": 5,
+      "alias_only": 0,
+      "unmatched_screened": 8,
+      "default_cnn": {
+        "scored": 5,
+        "planet_like": 5
+      },
+      "corrected_cnn": {
+        "scored": 5,
+        "planet_like": 4
+      },
+      "hybrid": {
+        "scored": 5,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 1,
+        "needs_review": 4
+      }
+    },
+    "not_transit_like": {
+      "attempted": 6,
+      "available": 6,
+      "exact_top1": 0,
+      "exact_top3": 2,
+      "alias_only": 0,
+      "unmatched_screened": 13,
+      "default_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "corrected_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "hybrid": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 2,
+        "needs_review": 0
+      }
+    },
+    "negatives": {
+      "attempted": 22,
+      "available": 21,
+      "exact_top1": 10,
+      "exact_top3": 13,
+      "alias_only": 1,
+      "unmatched_screened": 31,
+      "default_cnn": {
+        "scored": 13,
+        "planet_like": 7
+      },
+      "corrected_cnn": {
+        "scored": 13,
+        "planet_like": 5
+      },
+      "hybrid": {
+        "scored": 13,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 4
+      }
+    },
+    "all": {
+      "attempted": 34,
+      "available": 33,
+      "exact_top1": 20,
+      "exact_top3": 23,
+      "alias_only": 1,
+      "unmatched_screened": 45,
+      "default_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "corrected_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "hybrid": {
+        "scored": 23,
+        "planet_like": 10
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 14
+      }
+    }
+  },
+  "summary_identical": true,
+  "checked_prediction_hashes": 34,
+  "verified_observation_hashes": 90,
+  "candidate_rows_compared": 88,
+  "max_period_delta_days": 0.0,
+  "max_epoch_delta_days": 0.0,
+  "max_score_delta": 2.220446049250313e-16,
+  "disposition_changes": [],
+  "full_parsed_results_identical": false
+}

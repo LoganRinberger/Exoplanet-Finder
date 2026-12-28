@@ -42,7 +42,7 @@ class DashboardTests(unittest.TestCase):
             path = Path(d) / "replay.html"
             with patch('dashboard.SEARCH_EXAMPLES', ()):
                 export_replay(path)
-            content = path.read_text()
+            content = path.read_text(encoding="utf-8")
         self.assertIn('"status": "scored"', content)
         self.assertIn('"status": "ambiguous"', content)
 

@@ -1,129 +1,128 @@
-# Exoplanet Finder
+# Transit Lab | Exoplanet Finder
 
-A standalone, CPU-friendly astronomy lab using **real NASA Kepler photometry** to search for repeating transit-like signals and score them with a CNN. It does not simulate training observations, claim discoveries, or confirm planetary status. Discovery and known-timing vetting are distinct workflows.
+**v1.0 — Windows-verified educational release.**
 
-## Try it yourself
+An offline, CPU-friendly educational exoplanet transit analysis application built on real NASA Kepler observations. Search a star's measured brightness for periodic dips, inspect candidates with a small convolutional neural network (CNN), and compare physical evidence. No fabricated training observations, API key, GPU, or conversational AI required. A candidate is not a confirmed planet.
 
-Requires Python 3.10+ and an ordinary laptop. No account or API key.
+![Independent benchmark](Transit-Lab-Blind-Benchmark.png)
 
-    python -m venv .venv
-    # macOS/Linux: source .venv/bin/activate
-    # Windows PowerShell: .venv\Scripts\Activate.ps1
-    python -m pip install -r requirements.txt
-    python -m unittest -v
-    python train.py --data results/pilot.npz --output rerun
-    python inspect_signal.py --kepid 11904151 --period 0.837491225 --epoch 131.574858 --duration 1.796 --weights rerun/transit_cnn.npz --output kepler10b.png
+## Quick start
 
-The starter ZIP includes curated arrays, run evidence, trained weights, and two example FITS files. The above example works from its cached FITS file after dependency installation. For a new target, provide its Kepler Input Catalog ID and an independently obtained period in days, center epoch in BKJD (BJD-TDB minus 2454833), and duration in hours. The command downloads the matching Q14 long-cadence file if absent. A missing file or inadequate phase coverage is an explicit error, not a prediction.
+Use a clean copy of the approved project. Git is optional: an authorized repository download works too. The archive must preserve the original file bytes for the frozen benchmark.
 
-To rebuild from source observations:
+**Windows (tested on Python 3.14.0):**
 
-    python prepare.py --cache new-cache --output fresh --per-class 120
-    python train.py --data fresh/pilot.npz --output fresh
-
-A live rebuild can differ if the upstream catalog or file availability changes. The exact pilot arrays and split manifest are bundled for reproducibility without re-downloading the entire archive. Full raw training FITS are not bundled; the per-target MAST URLs are listed in the manifest.
-
-## How it works
-
-1. Join Kepler DR25 KOIs to NASA's cumulative archive by KOI identifier. Positives are archive-confirmed objects with no DR25 stellar-eclipse flag. Negatives are archive false positives flagged as stellar eclipses in DR25. Unresolved candidates are not labeled. Prefer similar period ranges for the two classes; take one signal per star.
-2. Read quality-filtered PDCSAP flux and timestamps from MAST Q14 FITS. Center and align repeats at the catalog epoch and period (“phase folding”). Bin a full-orbit and a zoomed-in view, reject low coverage and account for missing bins. The model sees only the flux shapes scaled by out-of-event noise, not archive labels, catalog scores, fitted depth, or other vetting metrics.
-3. A small trainable 1D convolution learns short patterns in each view. Its filters slide along the light curve, then a joint classifier combines features from the two views. This version uses NumPy and a checked gradient implementation; it needs no GPU or PyTorch.
-4. Separate train, validation and final test **by star** before model fitting. Select the checkpoint on validation. Keep the entire Kepler-10 and Kepler-90 systems outside the pilot splits. Compare against logistic regression on the same views and a constant-score baseline.
-
-## Pilot result
-
-On 42 untouched stars: 34/42 correct at a 0.50 cutoff (22/23 confirmed planets caught, seven of 19 eclipses incorrectly flagged). Logistic regression ranked this small test set better: ROC-AUC 0.860 vs. the CNN's 0.831. See docs/STATUS.md for the split and interpretation.
-
-## Sources and scientific limits
-
-- [NASA Exoplanet Archive: KOI tables](https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html)
-- [NASA Exoplanet Archive: Kepler data products](https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_Data_Products_Overview.html)
-- [MAST: Kepler mission archive](https://archive.stsci.edu/kepler/)
-- [Shallue & Vanderburg, 2018](https://arxiv.org/abs/1712.05044), inspiration for the two-view design and Kepler-90i example. This implementation is not AstroNet reproduced.
-- [NASA: Kepler-90 system and planets](https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-90)
-
-This is a one-quarter pilot for a restricted sample of known short-period signals and one false-positive category. Scores are uncalibrated; performance on noise, background contamination, unseen duration/period regimes, TESS or new targets is not established. Catalog ephemerides are assumed to be given. The split does not make the catalog ephemeris a blind discovery. An astronomy-grade evaluation should rerun on a larger multi-quarter dataset with new stellar and target-disjoint checks and broader negatives. See docs/ for the record of what's done and what remains proposed.
-
-## Evidence-first analysis (no conversational AI)
-
-The former experimental LLM router and its provider-specific tests are removed from this version. Previous checkpoints retain those experiments. There is no OpenAI API key, Ollama installation, conversational model, or remote inference requirement. The dashboard's local HTTP endpoint only serves scientific calculations from this computer.
-
-Use the **Field guide** for plain-language definitions, and **Understand this result** in each candidate or known-signal report for explanations derived deterministically from actual measurements. The CNN remains the default classifier; the separate precision-evidence experiment is optional and unchanged. See [Evidence-only design](docs/EVIDENCE-ONLY.md).
-
-## Offline dashboard
-
-With Python 3.10+ and the project's dependencies installed, run `python dashboard.py`
-from this folder. Open **http://127.0.0.1:8765** in a browser. Use `--port 8766` if
-8765 is busy. Stop the server with Ctrl+C. The app binds to loopback only and does not
-use an API key, Ollama, or download new observations; explicit evidence links open
-the original sources online if clicked.
-
-- **List signals** checks the saved catalog without reading a FITS file or using the model.
-- **Vet signal** uses cached FITS, known transit timing and the existing CNN. If a star
-  has multiple catalog signals, pick an exact KOI before any observation is read.
-- **Compare planet and eclipse** contrasts Kepler-10 b and K01177.01. The stellar eclipse
-  scores higher, an example of why the raw score is not a planet probability.
-- Toggle **Transit close-up** or **Full orbit**; expand **Data and run details** for inputs
-  and sources. The curves are the preprocessed flux used for the model before its
-  noise normalization, and each chart uses its own vertical scale.
-
-To regenerate the no-install demo: `python dashboard.py --export-replay Exoplanet-Finder-Replay.html`.
-Open that file in your browser to explore saved results without Python. It cannot vet fresh
-targets; the normal dashboard can look up other cached-catalog targets and score them if
-their observations are already saved.
-
-## Experimental search for unknown transit timings
-
-In the local dashboard, choose **Search a star**, enter a KIC star ID, and run the
-search. This searches the brightness measurements for periodic dips without NASA's
-catalog timing. The existing CNN then vets candidate-shaped curves. Searches do not
-confirm planets. The top candidate may be wrong and later candidates may be aliases.
-
-Command-line equivalents:
-
-```sh
-python search_transits.py 11904151
-python search_transits.py 3547091 --include-series
-# Explicitly fetch missing public MAST Kepler Q14 data if available:
-python search_transits.py YOUR_NUMERIC_KIC --download
+```powershell
+git clone -c core.autocrlf=false https://github.com/LoganRinberger/Exoplanet-Finder.git transit-lab
+cd transit-lab
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe dashboard.py
 ```
 
-Eight real Q14 host observations are bundled. Read [the method and results](docs/BLIND-SEARCH.md)
-before interpreting the search or scores. All six new evaluation targets were selected
-before the search and excluded from the existing CNN splits. The known-signal dashboard continues to work; the search does not call an LLM.
+Windows Git is optional for the runtime; the observed Windows test used a byte-verified authorized repository snapshot since Git was not installed. No changes to PowerShell execution policy or administrator privileges are needed.
 
-The earlier portable replay is preserved in the private blind-search checkpoint; the updated Transit Lab replay is in `examples/Exoplanet-Finder-Transit-Lab-Replay.html`.
-The branch preserves the complete source and observations; use GitHub's Download ZIP or clone this branch.
+**macOS/Linux:**
 
-## Transit Lab dashboard
+```bash
+git clone -c core.autocrlf=false https://github.com/LoganRinberger/Exoplanet-Finder.git transit-lab
+cd transit-lab
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python dashboard.py
+```
 
-The approved design opens in Discovery with an eight-star library, a selectable
-candidate table, and a signal inspector. Known signals and Evaluation are separate
-tabs. For a no-install demo, open `examples/Exoplanet-Finder-Transit-Lab-Replay.html`
-in a browser. The live local Python dashboard is still launched with `python dashboard.py`.
-See [Transit Lab](docs/TRANSIT-LAB.md) for scope, approval and verification.
+Open http://127.0.0.1:8765. The server binds only to this computer. Stop it with Ctrl+C. Set --port 8766 if the default port is occupied. If viewing offline only, open the saved replay in examples or Transit-Lab-Blind-Benchmark.html; saved reports do not run new searches.
 
-Historical design checkpoint: `feature/transit-lab` extends `ac65ab9`. Latest verified GitHub checkpoint is `feature/multi-quarter` (f40f2e3); subsequent experiments and this evidence-only update are preserved locally, not pushed.
+## Explore the application
 
-## Multi-quarter experiment
+| Workspace | What you can do |
+| --- | --- |
+| Discovery | Enter a Kepler Input Catalog (KIC) ID, search measured brightness without catalog timing, inspect the ranked candidate periods, dip depth, duration, folded light curves and CNN score. |
+| Known signals | Look up a catalog signal and compare known-timing vetting for a confirmed planet and a stellar eclipse. Labels and scores remain distinct. |
+| Evaluation | Review recorded training, held-out and experimental results rather than inferred accuracy. |
+| Source verification | Compare recorded before/during/after/difference pixel stamps and a coarse target/peak distance; exploratory, not precise source localization. |
+| Field guide | Understand measurements and limitations with deterministic explanations. |
 
-Choose Q13–15 experiment in Discovery to try the new search. At least two saved quarters required; the previous Q14 workflow remains default. The new mode uses quarter-wise detrending, gap-aware search, noise weighting, diagnostic odd/even and quarter depths, and separate experimental weights. The original proven classifier remains unchanged. Run python multiquarter.py NUMERIC_KIC for CLI, python restore_multiquarter.py to restore the exact recorded public FITS snapshot, and python train_multiquarter.py for an explicitly new training run in a copy of this checkpoint. See [method and evidence](docs/MULTIQUARTER.md).
+The normal discovery mode uses cached Q14 photometry. Multi-quarter Q13–15 and precision vetting are optional experiments. The dashboard never silently downloads observations: missing files or insufficient quarters are reported. See [the workflow](docs/ARCHITECTURE.md) and the [technical walkthrough](docs/WALKTHROUGH.md).
 
-## Consistent training experiment
-The separate candidate CNN uses only gap-aware, multi-quarter training folds. The corrected train split excludes a previous demo star. Use python consistent_search.py NUMERIC_KIC to opt in; dashboard default search/weights stay unchanged. See docs/CONSISTENT-MODEL.md. Recreate public observations with python restore_consistent.py, which verifies hashes against the acquisition manifest.
+## System architecture
 
-## Precision vetting experiment
-Select Precision vetting in Discovery (Q13–15), then choose a Vetting example. New classifier uses fixed CNN output and measured evidence; separate calibrated thresholds yield promising, likely false positive or needs further investigation. The strict hybrid policy advanced zero planets on its initial frozen test, so it is deliberately experimental. The previous modes remain unchanged. CLI: python precision_search.py NUMERIC_KIC. Reproduce downloaded data with python restore_precision.py. See docs/PRECISION-VETTER.md and the Evaluation tab.
+```mermaid
+flowchart LR
+    A[Public NASA Kepler FITS] --> B[Quality filtering and gap-aware detrending]
+    B --> C[Box Least Squares period search]
+    C --> D[Ranked candidate periods and dip windows]
+    D --> E[Phase-folded global and local views]
+    E --> F[1D CNN shape score]
+    D --> G[Physical evidence checks]
+    F --> H[Experimental hybrid vetter]
+    G --> H
+    D --> I[Local dashboard and signal inspector]
+    F --> I
+    H --> I
+    J[Saved target-pixel FITS replay] --> I
+    K[NASA catalog references] --> L[Known-signal review and frozen benchmark scoring]
+    D --> L
+```
 
-### Source verification (approved checkpoint)
-Open **Source verification** to compare real Kepler target-pixel observations before, during and after predicted dips, then inspect the difference map. It provides a coarse peak-to-catalog-target distance, not a calibrated source-location verdict. Twelve measured observations, three missing quarters; archive FITS CHECKSUM warnings are shown. No effect on CNN weights or existing vetting results. See [source verification](docs/PIXEL-SOURCE.md).
+The search receives observed photometry and a KIC ID, not the reference period or disposition. Catalog answers are used separately for known-signal review and for scoring sealed benchmark results. Model outputs are not calibrated planet probabilities. The hybrid uses physical evidence and is a demonstrated experimental comparator; strict hybrid intentionally abstains and is not the default.
 
-### Independent blind benchmark (approved review checkpoint)
-34 previously unused observed Kepler hosts, 90 verified Q13–15 files, 33 usable; 10/12 known planet timings recovered, all rank one. On exact-matched reference signals only, the fixed hybrid flagged 9/10 planet signals and 1/13 negatives (21/23 correct), versus 8/10 and 7/13 for the default CNN; strict mode advanced zero planets. These are selected catalog references, not sky-wide accuracy. Unmatched peaks are unverified. No thresholds or weights changed; this is a separate benchmark, not a promoted model.
+## Independent blind benchmark
 
-Open [the results](docs/FINAL-BENCHMARK-RESULTS.md) or download/open `Transit-Lab-Blind-Benchmark.html` for the complete filterable table. To reproduce the exact already-sealed scoring without a data download:
+34 new host stars, 90 verified public Kepler FITS files across Q13-15, 33 usable targets. Recovered 10 of 12 confirmed planet timings (83.3%); all ten ranked first. On the 23 exactly matched labeled signals only:
+
+| Model / policy | Planet-like (10 matched planets) | False alerts (13 matched negatives) |
+| --- | ---: | ---: |
+| Default multi-quarter CNN at 0.50 | 8 | 7 |
+| Corrected CNN at 0.50 | 10 | 5 |
+| Fixed hybrid at 0.50 | 9 | 1 |
+| Strict hybrid promising | 0 | 0 |
+
+The fixed hybrid correctly classified 21/23 exactly matched reference signals (91.3%), not 91.3% of all stars or all detections. Across attempted planet hosts, it flagged 9/12 end to end. Two confirmed signals were missed by blind search, one reference had insufficient data, and 45 unmatched screened peaks are unverified (11 hybrid scores above cutoff). Catalog false-positive flags are not an independent human-certified truth set in this test. No threshold or model promotion was made after observing this holdout.
+
+The complete 34-host benchmark was freshly reproduced on Windows with identical candidate periods, epochs and classifications (maximum score difference about 2.22 × 10⁻¹⁶). See [Windows verification](docs/WINDOWS-VERIFICATION.md).
+
+Read [benchmark methodology and limitations](docs/FINAL-BENCHMARK-RESULTS.md). The standalone HTML contains every host, including failures.
+
+## Reproduce the evidence
+
+Use the Python executable from the virtual environment in place of python below. Keep separate clean copies for replay and a fresh search.
+
+**Exact saved-result replay** (no observation download):
 ```bash
 python restore_final_predictions.py
 python score_final_benchmark.py
 ```
-To repeat the timing-blind run from observed FITS files, use a clean separate checkout and run `python restore_final_benchmark.py` followed by `python run_final_benchmark.py` before revealing/scoring. The frozen reference and method hashes must remain unchanged; the archived prediction replay is deterministic evidence, not a new detection run.
+
+**Fresh search** (about 45 MB of public FITS; requires network; takes several minutes on CPU):
+```bash
+python restore_final_benchmark.py
+python run_final_benchmark.py
+python score_final_benchmark.py
+```
+
+Start the fresh run with no results/final_predictions directory. The runner skips records it finds; restoring sealed predictions first would not be a new search. The manifests verify original source, data and model SHA-256 hashes. Do not rewrite the frozen files or change line endings. If public archive bytes change, the restore stops. Do not tune on the final holdout.
+
+**Tests:**
+```bash
+python -m unittest discover -v
+```
+Optional JavaScript explanation tests require Node: node test_explanations.js.
+
+## Project documentation
+
+- [Architecture and components](docs/ARCHITECTURE.md)
+- [Status](docs/STATUS.md), [Decisions](docs/DECISIONS.md), [Changelog](docs/CHANGELOG.md), [Roadmap](docs/ROADMAP.md), [Assets](docs/ASSETS.md)
+- [Benchmark frozen protocol](docs/FINAL-BENCHMARK.md) and [results](docs/FINAL-BENCHMARK-RESULTS.md)
+- [Windows verification](docs/WINDOWS-VERIFICATION.md)
+- [Historical README](docs/HISTORICAL-README.md) preserves earlier experiments and instructions.
+
+## References and limits
+
+- [NASA Exoplanet Archive Kepler data](https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_Data_Products_Overview.html)
+- [MAST Kepler mission](https://archive.stsci.edu/kepler/)
+- [Public MAST archive mirror](https://registry.opendata.aws/mast-kepler/)
+- [Shallue & Vanderburg 2018](https://arxiv.org/abs/1712.05044), two-view CNN inspiration; this is not a reproduction of AstroNet.
+
+Restricted to observed Kepler data, selected period/duration regimes and recorded examples. This educational pipeline does not establish generalization to TESS, the wider sky, calibrated probabilities or independent confirmation. Centroid/peak evidence is exploratory; the separate PRF experiment is not included in this checkpoint. False positives and missed candidates remain possible. Keep catalog comparisons, new discoveries and model predictions clearly distinct.

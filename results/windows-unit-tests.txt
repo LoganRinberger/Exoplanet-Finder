@@ -1,0 +1,98 @@
+test_corrected_training_excludes_diagnostic (test_consistent.ConsistentTests.test_corrected_training_excludes_diagnostic) ... ok
+test_frozen_audit_subset (test_consistent.ConsistentTests.test_frozen_audit_subset) ... ok
+test_frozen_cohort_disjoint (test_consistent.ConsistentTests.test_frozen_cohort_disjoint) ... ok
+test_weight_and_preparation_hashes (test_consistent.ConsistentTests.test_weight_and_preparation_hashes) ... ok
+test_ambiguous_does_not_read_fits (test_dashboard.DashboardTests.test_ambiguous_does_not_read_fits) ... ok
+test_both_cached_observations_and_cache_miss_need_no_network (test_dashboard.DashboardTests.test_both_cached_observations_and_cache_miss_need_no_network) ... ok
+test_curves_are_opt_in_for_existing_cli (test_dashboard.DashboardTests.test_curves_are_opt_in_for_existing_cli) ... ok
+test_invalid_input (test_dashboard.DashboardTests.test_invalid_input) ... ok
+test_list_never_calls_vetter (test_dashboard.DashboardTests.test_list_never_calls_vetter) ... ok
+test_replay_export_has_saved_results (test_dashboard.DashboardTests.test_replay_export_has_saved_results) ... ERROR
+test_matches_and_aliases (test_final_benchmark.BenchmarkMatchTests.test_matches_and_aliases) ... ok
+test_no_short_baseline_claim (test_final_benchmark.BenchmarkMatchTests.test_no_short_baseline_claim) ... ok
+test_cohort_frozen_and_disjoint (test_multiquarter.MultiQuarterTests.test_cohort_frozen_and_disjoint) ... ok
+test_dashboard_multi_bypasses_catalog (test_multiquarter.MultiQuarterTests.test_dashboard_multi_bypasses_catalog) ... ok
+test_local_median_leaves_negative_dip_and_gap (test_multiquarter.MultiQuarterTests.test_local_median_leaves_negative_dip_and_gap) ... ok
+test_missing_cache (test_multiquarter.MultiQuarterTests.test_missing_cache) ... ok
+test_no_silent_single_quarter_fallback (test_multiquarter.MultiQuarterTests.test_no_silent_single_quarter_fallback) ... ERROR
+test_three_real_quarters_catalog_not_needed (test_multiquarter.MultiQuarterTests.test_three_real_quarters_catalog_not_needed) ... ERROR
+test_gradients (test_pipeline.CNNTests.test_gradients) ... ok
+test_binning_rejects_missing_coverage (test_pipeline.PipelineTests.test_binning_rejects_missing_coverage) ... ok
+test_fold_repeats_and_centers (test_pipeline.PipelineTests.test_fold_repeats_and_centers) ... ok
+test_reserve_and_dedupe_hosts (test_pipeline.PipelineTests.test_reserve_and_dedupe_hosts) ... ok
+test_windows_preserve_a_centered_dip (test_pipeline.PipelineTests.test_windows_preserve_a_centered_dip) ... ok
+test_all_missing_pixels_rejected (test_pixel_source.PixelTests.test_all_missing_pixels_rejected) ... ok
+test_bad_quality_excludes_entire_cadences (test_pixel_source.PixelTests.test_bad_quality_excludes_entire_cadences) ... ok
+test_dip_recovers_pixel_and_linear_baseline (test_pixel_source.PixelTests.test_dip_recovers_pixel_and_linear_baseline) ... ok
+test_fewer_than_five_events_do_not_render (test_pixel_source.PixelTests.test_fewer_than_five_events_do_not_render) ... ok
+test_overlap_and_nonfinite_rejected (test_pixel_source.PixelTests.test_overlap_and_nonfinite_rejected) ... ok
+test_real_archive_source_and_numeric_replay (test_pixel_source.PixelTests.test_real_archive_source_and_numeric_replay) ... ok
+test_snapshot_embedded_no_provider (test_pixel_source.PixelTests.test_snapshot_embedded_no_provider) ... ok
+test_cutoff_calibration_and_review (test_precision.PrecisionTests.test_cutoff_calibration_and_review) ... ok
+test_dashboard_precision_is_opt_in (test_precision.PrecisionTests.test_dashboard_precision_is_opt_in) ... ok
+test_depth_and_odd_even (test_precision.PrecisionTests.test_depth_and_odd_even) ... ok
+test_frozen_independent_hosts (test_precision.PrecisionTests.test_frozen_independent_hosts) ... ok
+test_missing_local_data_never_classified (test_precision.PrecisionTests.test_missing_local_data_never_classified) ... ok
+test_model_and_cutoffs_frozen_no_overlap (test_precision.PrecisionTests.test_model_and_cutoffs_frozen_no_overlap) ... ok
+test_real_demo_feature_contract (test_precision.PrecisionTests.test_real_demo_feature_contract) ... ok
+test_search_missing_cache (test_precision.PrecisionTests.test_search_missing_cache) ... ok
+test_dashboard_search_bypasses_catalog (test_search_transits.BlindSearchTests.test_dashboard_search_bypasses_catalog) ... ok
+test_detrend_constant_and_frequency_grid (test_search_transits.BlindSearchTests.test_detrend_constant_and_frequency_grid) ... ok
+test_frozen_targets_disjoint_and_real (test_search_transits.BlindSearchTests.test_frozen_targets_disjoint_and_real) ... [Windows user home]\transit-lab-windows\replay\test_search_transits.py:54: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/blind_frozen_targets.csv' mode='r' encoding='cp1252'>
+  chosen=[int(r["kepid"]) for r in csv.DictReader(open("results/blind_frozen_targets.csv"))]
+[Windows user home]\transit-lab-windows\replay\test_search_transits.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='results/split_manifest.csv' mode='r' encoding='cp1252'>
+  used={int(r["kepid"]) for r in csv.DictReader(open("results/split_manifest.csv"))}
+ok
+test_low_strength_has_no_cnn_score (test_search_transits.BlindSearchTests.test_low_strength_has_no_cnn_score) ... ok
+test_missing_cache_stops_without_download (test_search_transits.BlindSearchTests.test_missing_cache_stops_without_download) ... ok
+test_real_known_planet_without_catalog_timing (test_search_transits.BlindSearchTests.test_real_known_planet_without_catalog_timing) ... ok
+test_star_id_input (test_search_transits.BlindSearchTests.test_star_id_input) ... ok
+test_ambiguous_match_stops_before_analysis (test_vet_signal.WorkflowTests.test_ambiguous_match_stops_before_analysis) ... ok
+test_eclipse_catalog_label_is_separate (test_vet_signal.WorkflowTests.test_eclipse_catalog_label_is_separate) ... ok
+test_kepler10_alias_replays_known_signal (test_vet_signal.WorkflowTests.test_kepler10_alias_replays_known_signal) ... ok
+test_missing_weights_does_not_change_archive_disposition (test_vet_signal.WorkflowTests.test_missing_weights_does_not_change_archive_disposition) ... ok
+test_real_cache_miss_stops_before_scoring_without_network (test_vet_signal.WorkflowTests.test_real_cache_miss_stops_before_scoring_without_network) ... ok
+test_unknown_query_never_scores (test_vet_signal.WorkflowTests.test_unknown_query_never_scores) ... ok
+
+======================================================================
+ERROR: test_replay_export_has_saved_results (test_dashboard.DashboardTests.test_replay_export_has_saved_results)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[Windows user home]\transit-lab-windows\replay\test_dashboard.py", line 45, in test_replay_export_has_saved_results
+    content = path.read_text()
+  File "[Windows user home]\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 793, in read_text
+    return f.read()
+           ~~~~~~^^
+  File "[Windows user home]\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 137735: character maps to <undefined>
+
+======================================================================
+ERROR: test_no_silent_single_quarter_fallback (test_multiquarter.MultiQuarterTests.test_no_silent_single_quarter_fallback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[Windows user home]\transit-lab-windows\replay\test_multiquarter.py", line 33, in test_no_silent_single_quarter_fallback
+    p=ROOT/'cache/kplr011904151-2012277125453_llc.fits';(Path(tmp)/p.name).symlink_to(p)
+                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "[Windows user home]\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 1218, in symlink_to
+    os.symlink(target, self, target_is_directory)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 1314] A required privilege is not held by the client: '[Windows user home]\\transit-lab-windows\\replay\\cache\\kplr011904151-2012277125453_llc.fits' -> '[Windows user home]\\AppData\\Local\\Temp\\tmp8sq8tf13\\kplr011904151-2012277125453_llc.fits'
+
+======================================================================
+ERROR: test_three_real_quarters_catalog_not_needed (test_multiquarter.MultiQuarterTests.test_three_real_quarters_catalog_not_needed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[Windows user home]\transit-lab-windows\replay\test_multiquarter.py", line 21, in test_three_real_quarters_catalog_not_needed
+    (d/p.name).symlink_to(p)
+    ~~~~~~~~~~~~~~~~~~~~~^^^
+  File "[Windows user home]\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 1218, in symlink_to
+    os.symlink(target, self, target_is_directory)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 1314] A required privilege is not held by the client: '[Windows user home]\\transit-lab-windows\\replay\\cache\\kplr011904151-2012179063303_llc.fits' -> '[Windows user home]\\AppData\\Local\\Temp\\tmp44uommrf\\kplr011904151-2012179063303_llc.fits'
+
+----------------------------------------------------------------------
+Ran 51 tests in 4.299s
+
+FAILED (errors=3)

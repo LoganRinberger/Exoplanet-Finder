@@ -33,3 +33,11 @@
 - EXO-020 — Approved December 27: independently cross-check archives and test official PRF source localization with sampling uncertainty. Experimental diagnostic separate from the benchmark; no policy promotion.
 - EXO-021 — Approved December 27: conduct an independent timing-blind benchmark on a frozen cohort of previously unused observed Kepler hosts, keeping models and thresholds unchanged. Distinguish recovery, matched classification, aliases and unverified peaks.
 - EXO-022 — Logan signed off on the completed independent benchmark on December 27. Publish the measured benchmark, visual report, code and exact sealed predictions in a new private feature/final-blind-benchmark checkpoint, preserving feature/source-verification and main. This approves the benchmark checkpoint, not a policy promotion or the separate PRF implementation.
+
+
+## Windows release review
+EXO-023 — Logan connected the Windows laptop for final testing on December 27. Two isolated copies of approved 59b4117; preserve raw frozen bytes. Three Windows test portability failures fixed without altering science. Final README and architecture review proposed; no main merge or push before sign-off.
+
+
+## Approved release
+EXO-024 — Approved final Windows-tested v1.0 review on December 27, 2026 EST; publish all reviewed changes, merge the approved branch into main, and make the repository public. Keep earlier checkpoints and frozen methodology unchanged.

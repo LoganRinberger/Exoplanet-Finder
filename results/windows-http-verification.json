@@ -1,0 +1,21 @@
+{
+  "vet:Kepler-10 b": {
+    "status": "scored",
+    "seconds": 0.09826870000688359
+  },
+  "vet:K00831.01": {
+    "status": "missing_local_fits",
+    "seconds": 0.03414620002149604
+  },
+  "search:9715925": {
+    "status": "missing_local_fits",
+    "seconds": 0.0019982000230811536
+  },
+  "precision:11904151": {
+    "status": "searched",
+    "seconds": 54.20247960000415,
+    "period": 0.8374944540797806,
+    "hybrid_score": 0.7671721434753566,
+    "decision": "needs_review"
+  }
+}

@@ -37,3 +37,11 @@
 - 2026-12-27: Verified private evidence-only checkpoint 06e4462c. Implemented Source verification with actual before/during/after/difference camera pixels, explicit measured/missing states and explanations. Added retrieval/restoration, source calculation, replay, regression checks and comparison figure. Logan signed off December 27; preserve on private feature/source-verification checkpoint.
 
 - 2026-12-27: Completed and approved the 34-host independent timing-blind benchmark, including frozen method and cohort, hashed original predictions, reference scoring, observation manifest, tests, standalone visual report and exact archive restoration. 10/12 planet timings recovered; hybrid 9/10 matched positives and 1/13 matched negative false alerts. No production dashboard or scientific model changes. Separate review branch; preserve main.
+
+
+## Windows release review
+December 27 Windows verification: explicit UTF-8 test reader, copy FITS rather than symlink test fixture, byte-preserving Git attributes proposed. Exact original replay and genuine fresh Windows search reproduced approved results. Final README, architecture and verification evidence added in review copy; no science changes.
+
+
+## Approved release
+December 27 EST: approved v1.0 release and Windows compatibility fixes; update installation links for Main, retain exact science evidence. Redact private Windows home-directory prefixes from public test logs only.

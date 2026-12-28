@@ -57,3 +57,11 @@ Private feature/evidence-only commit 06e4462c verified 213 exact files and publi
 
 ## Independent benchmark (approved December 27)
 Source-verification checkpoint 42276d72 is the explicit base. The separate PRF localization experiment is diagnostic and does not affect these benchmark decisions. 34 fresh catalog-reference hosts attempted, 90/102 real Q13–15 FITS verified, 33 usable, 10/12 planet timings recovered at rank 1, 13/22 negative timings exact, one alias-only. Fixed hybrid .50 flagged 9/10 recovered planets and 1/13 exact negative references vs default CNN 8/10 and 7/13. 21/23 correct on exact matched signals only; 45 unmatched screened peaks are unverified. Strict hybrid advances zero planets and is not promoted. No new scientific parameters or model files. 51 Python tests and 9 explanation checks passed; standalone report filter code checked, actual browser not verified. Logan approved the new private feature/final-blind-benchmark checkpoint. See FINAL-BENCHMARK-RESULTS.md. Next: Windows end-to-end verification, portability and final README before v1.0 review.
+
+
+## Windows release review
+Windows release verification complete: exact saved replay reproduced all 34 records; fresh independent rerun downloaded and verified 90 FITS, all 34 new predictions sealed, 88 candidate rows compared, exact periods/epochs and matching decisions, max score delta 2.22e-16. All 51 Python tests pass after test-only portability corrections. Live browser discovery/known/source tabs and missing data tested, precision HTTP passed. Standalone report UI filter not verified on Windows; cloud Node filter previously passed. See WINDOWS-VERIFICATION.md. Review candidate documentation prepared; awaiting Logan's sign-off, no push/merge.
+
+
+## Approved release
+The final Windows-verified release and documentation were approved for publication on December 27 EST. Main is the intended v1.0 entry point. The prior benchmark and all diagnostic branches are retained. No classifier or PRF promotion.

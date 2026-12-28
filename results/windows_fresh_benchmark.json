@@ -1,0 +1,2471 @@
+{
+  "summary": {
+    "planet": {
+      "attempted": 12,
+      "available": 12,
+      "exact_top1": 10,
+      "exact_top3": 10,
+      "alias_only": 0,
+      "unmatched_screened": 14,
+      "default_cnn": {
+        "scored": 10,
+        "planet_like": 8
+      },
+      "corrected_cnn": {
+        "scored": 10,
+        "planet_like": 10
+      },
+      "hybrid": {
+        "scored": 10,
+        "planet_like": 9
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 0,
+        "needs_review": 10
+      }
+    },
+    "eclipse": {
+      "attempted": 8,
+      "available": 7,
+      "exact_top1": 5,
+      "exact_top3": 6,
+      "alias_only": 1,
+      "unmatched_screened": 10,
+      "default_cnn": {
+        "scored": 6,
+        "planet_like": 2
+      },
+      "corrected_cnn": {
+        "scored": 6,
+        "planet_like": 1
+      },
+      "hybrid": {
+        "scored": 6,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 6,
+        "needs_review": 0
+      }
+    },
+    "contamination": {
+      "attempted": 8,
+      "available": 8,
+      "exact_top1": 5,
+      "exact_top3": 5,
+      "alias_only": 0,
+      "unmatched_screened": 8,
+      "default_cnn": {
+        "scored": 5,
+        "planet_like": 5
+      },
+      "corrected_cnn": {
+        "scored": 5,
+        "planet_like": 4
+      },
+      "hybrid": {
+        "scored": 5,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 1,
+        "needs_review": 4
+      }
+    },
+    "not_transit_like": {
+      "attempted": 6,
+      "available": 6,
+      "exact_top1": 0,
+      "exact_top3": 2,
+      "alias_only": 0,
+      "unmatched_screened": 13,
+      "default_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "corrected_cnn": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "hybrid": {
+        "scored": 2,
+        "planet_like": 0
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 2,
+        "needs_review": 0
+      }
+    },
+    "negatives": {
+      "attempted": 22,
+      "available": 21,
+      "exact_top1": 10,
+      "exact_top3": 13,
+      "alias_only": 1,
+      "unmatched_screened": 31,
+      "default_cnn": {
+        "scored": 13,
+        "planet_like": 7
+      },
+      "corrected_cnn": {
+        "scored": 13,
+        "planet_like": 5
+      },
+      "hybrid": {
+        "scored": 13,
+        "planet_like": 1
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 4
+      }
+    },
+    "all": {
+      "attempted": 34,
+      "available": 33,
+      "exact_top1": 20,
+      "exact_top3": 23,
+      "alias_only": 1,
+      "unmatched_screened": 45,
+      "default_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "corrected_cnn": {
+        "scored": 23,
+        "planet_like": 15
+      },
+      "hybrid": {
+        "scored": 23,
+        "planet_like": 10
+      },
+      "strict": {
+        "promising_candidate": 0,
+        "likely_false_positive": 9,
+        "needs_review": 14
+      }
+    }
+  },
+  "hosts": [
+    {
+      "kepid": 10153855,
+      "group": "planet",
+      "koi": "K01981.01",
+      "name": "Kepler-1037 b",
+      "reference_period": 1.06378861,
+      "reference_epoch": 131.52465,
+      "reference_duration_hours": 1.072,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 11.077613462519123,
+          "epoch": 1182.882095917128,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7906139130701711,
+          "corrected_cnn": 0.6855960934679997,
+          "hybrid": 0.33943346378703954,
+          "strict": "needs_review",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 11.040391676866586,
+          "epoch": 1183.209040465299,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7550568811379696,
+          "corrected_cnn": 0.7555334421235987,
+          "hybrid": 0.6181286354832813,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 6.075210835316148,
+          "epoch": 1183.5526517406727,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7622432184866209,
+          "corrected_cnn": 0.6034510556305926,
+          "hybrid": 0.2967823506998053,
+          "strict": "needs_review",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 6129524,
+      "group": "planet",
+      "koi": "K02886.01",
+      "name": "Kepler-1379 b",
+      "reference_period": 0.88184263,
+      "reference_epoch": 131.68869,
+      "reference_duration_hours": 1.3117,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 0.8818857506901678,
+        "epoch": 1182.8382561017759,
+        "duration": 1.5,
+        "screen_status": "screened_in",
+        "default_cnn": 0.7778324360178495,
+        "corrected_cnn": 0.7068066600548948,
+        "hybrid": 0.4165609171326535,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 0.8818857506901678,
+          "epoch": 1182.8382561017759,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7778324360178495,
+          "corrected_cnn": 0.7068066600548948,
+          "hybrid": 0.4165609171326535,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 4.654025846671103,
+          "epoch": 1185.157006101776,
+          "duration": 6.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 9221517,
+      "group": "planet",
+      "koi": "K02281.01",
+      "name": "Kepler-1173 b",
+      "reference_period": 0.769854899,
+      "reference_epoch": 132.51944,
+      "reference_duration_hours": 1.0243,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 0.7698639279225835,
+        "epoch": 1183.365542886251,
+        "duration": 1.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8052687601164649,
+        "corrected_cnn": 0.7645404801393395,
+        "hybrid": 0.6915477701867255,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 0.7698639279225835,
+          "epoch": 1183.365542886251,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8052687601164649,
+          "corrected_cnn": 0.7645404801393395,
+          "hybrid": 0.6915477701867255,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 14.430997784631423,
+          "epoch": 1185.2238762195843,
+          "duration": 2.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 11670125,
+      "group": "planet",
+      "koi": "K02355.01",
+      "name": "Kepler-1206 b",
+      "reference_period": 1.217000383,
+      "reference_epoch": 132.03128,
+      "reference_duration_hours": 1.3285,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 1.2169262553297484,
+        "epoch": 1183.525978123024,
+        "duration": 1.5,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8211213976722108,
+        "corrected_cnn": 0.7781825477726565,
+        "hybrid": 0.6686350967776047,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 1.2169262553297484,
+          "epoch": 1183.525978123024,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8211213976722108,
+          "corrected_cnn": 0.7781825477726565,
+          "hybrid": 0.6686350967776047,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 4.234559324950449,
+          "epoch": 1186.3780614563575,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8893924941534564,
+          "corrected_cnn": 0.730086225687243,
+          "hybrid": 0.4104303374215967,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 12.437422784620567,
+          "epoch": 1194.9572281230242,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7947445077340647,
+          "corrected_cnn": 0.6950938177110993,
+          "hybrid": 0.5065899985422326,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 8885643,
+      "group": "planet",
+      "koi": "K02789.01",
+      "name": "Kepler-1346 b",
+      "reference_period": 3.40165617,
+      "reference_epoch": 132.06195,
+      "reference_duration_hours": 1.9617,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 3.401794126080367,
+        "epoch": 1183.1739277277763,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8544533033567966,
+        "corrected_cnn": 0.7559538599276676,
+        "hybrid": 0.668859221552904,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 3.401794126080367,
+          "epoch": 1183.1739277277763,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8544533033567966,
+          "corrected_cnn": 0.7559538599276676,
+          "hybrid": 0.668859221552904,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 8.954324298826098,
+          "epoch": 1187.1114277277763,
+          "duration": 1.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 6205228,
+      "group": "planet",
+      "koi": "K01882.01",
+      "name": "Kepler-996 b",
+      "reference_period": 3.770590654,
+      "reference_epoch": 133.39088,
+      "reference_duration_hours": 2.029,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 3.770639911016276,
+        "epoch": 1185.3862921169648,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.7716675583340262,
+        "corrected_cnn": 0.7960204046060715,
+        "hybrid": 0.8591796408107101,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 3.770639911016276,
+          "epoch": 1185.3862921169648,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7716675583340262,
+          "corrected_cnn": 0.7960204046060715,
+          "hybrid": 0.8591796408107101,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 13.786898512232067,
+          "epoch": 1194.723792116965,
+          "duration": 3.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 9702006,
+      "group": "planet",
+      "koi": "K04372.01",
+      "name": "Kepler-1953 b",
+      "reference_period": 6.24564633,
+      "reference_epoch": 137.16241,
+      "reference_duration_hours": 2.459,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 14.484794314490639,
+          "epoch": 1186.8450384350494,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8432351281810937,
+          "corrected_cnn": 0.7452521318021867,
+          "hybrid": 0.27247562383090784,
+          "strict": "needs_review",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 9.944949185014444,
+          "epoch": 1184.736705101716,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8620047235489915,
+          "corrected_cnn": 0.7182117771893821,
+          "hybrid": 0.4838941554806818,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 8.985489214957061,
+          "epoch": 1182.8825384350494,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8449294335348723,
+          "corrected_cnn": 0.6442398011938497,
+          "hybrid": 0.505268618948663,
+          "strict": "needs_review",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 9479273,
+      "group": "planet",
+      "koi": "K00940.01",
+      "name": "Kepler-734 b",
+      "reference_period": 6.104849417,
+      "reference_epoch": 169.573477,
+      "reference_duration_hours": 4.6912,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 6.104851967906474,
+        "epoch": 1182.9820020328275,
+        "duration": 4.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.34764276747102374,
+        "corrected_cnn": 0.5768807935647872,
+        "hybrid": 0.8574211017679606,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 6.104851967906474,
+          "epoch": 1182.9820020328275,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.34764276747102374,
+          "corrected_cnn": 0.5768807935647872,
+          "hybrid": 0.8574211017679606,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 11.234007343434866,
+          "epoch": 1186.1945020328276,
+          "duration": 1.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 7672097,
+      "group": "planet",
+      "koi": "K02255.01",
+      "name": "Kepler-1160 b",
+      "reference_period": 7.97033985,
+      "reference_epoch": 136.55775,
+      "reference_duration_hours": 2.6675,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 7.970442167894244,
+        "epoch": 1188.6366048834907,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8602402953214376,
+        "corrected_cnn": 0.8008137446439583,
+        "hybrid": 0.8708292375582608,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 7.970442167894244,
+          "epoch": 1188.6366048834907,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8602402953214376,
+          "corrected_cnn": 0.8008137446439583,
+          "hybrid": 0.8708292375582608,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 1.063744764783483,
+          "epoch": 1183.0991048834908,
+          "duration": 1.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 9729691,
+      "group": "planet",
+      "koi": "K01751.01",
+      "name": "Kepler-949 b",
+      "reference_period": 8.689301216,
+      "reference_epoch": 133.661284,
+      "reference_duration_hours": 2.563,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 8.688411158884112,
+        "epoch": 1185.0736005490335,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.6174214659259171,
+        "corrected_cnn": 0.751967712286243,
+        "hybrid": 0.893681245181069,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 8.688411158884112,
+          "epoch": 1185.0736005490335,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.6174214659259171,
+          "corrected_cnn": 0.751967712286243,
+          "hybrid": 0.893681245181069,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 10.500132924088263,
+          "epoch": 1192.4319338823668,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7783442222120813,
+          "corrected_cnn": 0.7824021033110967,
+          "hybrid": 0.5777471538541601,
+          "strict": "needs_review",
+          "warnings": [
+            "Large odd/even depth difference"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 12.98108697600765,
+          "epoch": 1183.4944338823668,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8848884566904074,
+          "corrected_cnn": 0.747937029528494,
+          "hybrid": 0.8157243016053047,
+          "strict": "needs_review",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 11565924,
+      "group": "planet",
+      "koi": "K02837.01",
+      "name": "Kepler-1364 b",
+      "reference_period": 13.32191461,
+      "reference_epoch": 142.7235,
+      "reference_duration_hours": 6.213,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 13.321677760846901,
+        "epoch": 1195.1614279964629,
+        "duration": 6.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.7480448592377721,
+        "corrected_cnn": 0.7241527794744376,
+        "hybrid": 0.834958221427497,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 13.321677760846901,
+          "epoch": 1195.1614279964629,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7480448592377721,
+          "corrected_cnn": 0.7241527794744376,
+          "hybrid": 0.834958221427497,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 6.580163406783857,
+          "epoch": 1186.5572613297961,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.869590293772716,
+          "corrected_cnn": 0.8086985788064984,
+          "hybrid": 0.5737588327858025,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.0272349478058675,
+          "epoch": 1183.5405946631295,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8673129504157565,
+          "corrected_cnn": 0.6542794268099724,
+          "hybrid": 0.5216431277726591,
+          "strict": "needs_review",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 10586004,
+      "group": "planet",
+      "koi": "K00275.01",
+      "name": "Kepler-129 b",
+      "reference_period": 15.79196594,
+      "reference_epoch": 176.81888,
+      "reference_duration_hours": 7.2772,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 15.794613354886254,
+        "epoch": 1187.486942490718,
+        "duration": 6.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.48939057167280575,
+        "corrected_cnn": 0.8328051898687171,
+        "hybrid": 0.8837814981119776,
+        "strict": "needs_review",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 15.794613354886254,
+          "epoch": 1187.486942490718,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.48939057167280575,
+          "corrected_cnn": 0.8328051898687171,
+          "hybrid": 0.8837814981119776,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 13.697369506060856,
+          "epoch": 1195.161942490718,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8456573330016675,
+          "corrected_cnn": 0.8578944520513062,
+          "hybrid": 0.7175115330977987,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 13.97744867048132,
+          "epoch": 1190.3702758240513,
+          "duration": 3.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8718486517120043,
+          "corrected_cnn": 0.8048034652495671,
+          "hybrid": 0.7406091686219934,
+          "strict": "needs_review",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 5018787,
+      "group": "eclipse",
+      "koi": "K06487.01",
+      "name": "",
+      "reference_period": 0.607191908,
+      "reference_epoch": 132.0195301,
+      "reference_duration_hours": 1.30166,
+      "status": "searched",
+      "quarters": [
+        13,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 0.6071966429312942,
+        "epoch": 1183.0652476933165,
+        "duration": 1.0,
+        "screen_status": "screened_in",
+        "default_cnn": 3.2481200538655786e-05,
+        "corrected_cnn": 2.7916136558707978e-08,
+        "hybrid": 0.03855609411553244,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Strong off-primary dip",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 0.6071966429312942,
+          "epoch": 1183.0652476933165,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 3.2481200538655786e-05,
+          "corrected_cnn": 2.7916136558707978e-08,
+          "hybrid": 0.03855609411553244,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 0.6071700099421019,
+          "epoch": 1182.7705776833743,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 2.538704256661842e-10,
+          "corrected_cnn": 4.043613586161046e-20,
+          "hybrid": 0.023970000064631847,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 0.6070060528085617,
+          "epoch": 1183.1432171215304,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.008260140882511527,
+          "corrected_cnn": 0.005960275784329762,
+          "hybrid": 0.17311879524448,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 12418816,
+      "group": "eclipse",
+      "koi": "K07533.01",
+      "name": "",
+      "reference_period": 0.760935268,
+      "reference_epoch": 131.6357605,
+      "reference_duration_hours": 2.77023,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 0.7609344938158498,
+        "epoch": 1183.2468543796178,
+        "duration": 1.5,
+        "screen_status": "screened_in",
+        "default_cnn": 0.06024127292362466,
+        "corrected_cnn": 0.38000601036267895,
+        "hybrid": 0.01374655393577321,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large odd/even depth difference",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 0.7609344938158498,
+          "epoch": 1183.2468543796178,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 0.06024127292362466,
+          "corrected_cnn": 0.38000601036267895,
+          "hybrid": 0.01374655393577321,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large odd/even depth difference",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.5121071987765355,
+          "epoch": 1183.0447710462845,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.2097289086267835,
+          "corrected_cnn": 0.006658003428863369,
+          "hybrid": 0.21820365730722963,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.5121071987765355,
+          "epoch": 1183.265604379618,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.15954274927954037,
+          "corrected_cnn": 0.0028314752678202325,
+          "hybrid": 1.510810928285039e-05,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters",
+            "Strong off-primary dip"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 5738698,
+      "group": "eclipse",
+      "koi": "K06134.01",
+      "name": "",
+      "reference_period": 2.404386969,
+      "reference_epoch": 133.2105484,
+      "reference_duration_hours": 7.40348,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 2.404401331982047,
+        "epoch": 1183.9303937579505,
+        "duration": 4.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.0071379048010126464,
+        "corrected_cnn": 0.0943812143331031,
+        "hybrid": 0.03334502722201693,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 2.404401331982047,
+          "epoch": 1183.9303937579505,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.0071379048010126464,
+          "corrected_cnn": 0.0943812143331031,
+          "hybrid": 0.03334502722201693,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "exact",
+          "period": 2.404401331982047,
+          "epoch": 1183.809560424617,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.08111640832543648,
+          "corrected_cnn": 2.598271794666365e-09,
+          "hybrid": 0.0032644457475885917,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "exact",
+          "period": 2.404401331982047,
+          "epoch": 1184.0470604246173,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 2.0354637829627104e-12,
+          "corrected_cnn": 0.004139399670783103,
+          "hybrid": 0.005439109655578934,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 7830321,
+      "group": "eclipse",
+      "koi": "K06044.01",
+      "name": "",
+      "reference_period": 2.027383251,
+      "reference_epoch": 131.686117,
+      "reference_duration_hours": 1.5528,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": {
+        "rank": 1,
+        "match": "half_period",
+        "period": 1.0136757248256207,
+        "epoch": 1182.8861813650155,
+        "duration": 1.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.0753753269652821,
+        "corrected_cnn": 0.008781117070392449,
+        "hybrid": 0.0063780952915675005,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large odd/even depth difference"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "half_period",
+          "period": 1.0136757248256207,
+          "epoch": 1182.8861813650155,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.0753753269652821,
+          "corrected_cnn": 0.008781117070392449,
+          "hybrid": 0.0063780952915675005,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large odd/even depth difference"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 2.0265228689594594,
+          "epoch": 1184.6986813650155,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.10724128958284126,
+          "corrected_cnn": 0.022229219817384658,
+          "hybrid": 0.241355678335068,
+          "strict": "needs_review",
+          "warnings": [
+            "Strong off-primary dip"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 2.0266751272132666,
+          "epoch": 1184.485383009538,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8522966599510865,
+          "corrected_cnn": 0.006951196810598624,
+          "hybrid": 0.11827963159236965,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 4049124,
+      "group": "eclipse",
+      "koi": "K05994.01",
+      "name": "",
+      "reference_period": 4.804469712,
+      "reference_epoch": 136.0047256,
+      "reference_duration_hours": 3.51946,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 4.804454246357425,
+        "epoch": 1183.3780389453595,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.5099975084462491,
+        "corrected_cnn": 0.7159252643726721,
+        "hybrid": 0.1270792242469681,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": {
+        "rank": 2,
+        "match": "half_period",
+        "period": 2.402209752993579,
+        "epoch": 1183.3905389453596,
+        "duration": 3.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.025616757629860966,
+        "corrected_cnn": 0.01810896173546742,
+        "hybrid": 1.96241488500027e-08,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large odd/even depth difference",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 4.804454246357425,
+          "epoch": 1183.3780389453595,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.5099975084462491,
+          "corrected_cnn": 0.7159252643726721,
+          "hybrid": 0.1270792242469681,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "half_period",
+          "period": 2.402209752993579,
+          "epoch": 1183.3905389453596,
+          "duration": 3.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.025616757629860966,
+          "corrected_cnn": 0.01810896173546742,
+          "hybrid": 1.96241488500027e-08,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large odd/even depth difference",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 5.72110524639004,
+          "epoch": 1188.1030389453595,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.6037913971478281,
+          "corrected_cnn": 0.5732824267182551,
+          "hybrid": 0.1910709700988664,
+          "strict": "needs_review",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 9715925,
+      "group": "eclipse",
+      "koi": "K03599.01",
+      "name": "",
+      "reference_period": 6.30828538,
+      "reference_epoch": 134.379945,
+      "reference_duration_hours": 2.48633,
+      "status": "insufficient_quarters",
+      "quarters": [
+        14
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": []
+    },
+    {
+      "kepid": 11817750,
+      "group": "eclipse",
+      "koi": "K07482.01",
+      "name": "",
+      "reference_period": 9.762550001,
+      "reference_epoch": 131.671965,
+      "reference_duration_hours": 4.87531,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 2,
+        "match": "exact",
+        "period": 9.762313388973787,
+        "epoch": 1185.9656902503532,
+        "duration": 1.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.9991758277426744,
+        "corrected_cnn": 1.5961381988747182e-11,
+        "hybrid": 0.0038591331574678693,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "No positive median primary depth",
+          "Primary dip not consistently supported in at least two quarters",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": {
+        "rank": 1,
+        "match": "half_period",
+        "period": 4.8813001440032915,
+        "epoch": 1186.0448569170198,
+        "duration": 3.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.4969111898773078,
+        "corrected_cnn": 0.7054833547575865,
+        "hybrid": 0.2375531141210499,
+        "strict": "needs_review",
+        "warnings": [
+          "Large odd/even depth difference",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "half_period",
+          "period": 4.8813001440032915,
+          "epoch": 1186.0448569170198,
+          "duration": 3.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.4969111898773078,
+          "corrected_cnn": 0.7054833547575865,
+          "hybrid": 0.2375531141210499,
+          "strict": "needs_review",
+          "warnings": [
+            "Large odd/even depth difference",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "exact",
+          "period": 9.762313388973787,
+          "epoch": 1185.9656902503532,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.9991758277426744,
+          "corrected_cnn": 1.5961381988747182e-11,
+          "hybrid": 0.0038591331574678693,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 9.762313388973787,
+          "epoch": 1191.0156902503534,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 6.570709053948232e-09,
+          "corrected_cnn": 8.209778644790046e-10,
+          "hybrid": 0.007054326547536319,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 7846730,
+      "group": "eclipse",
+      "koi": "K06923.01",
+      "name": "",
+      "reference_period": 11.02822674,
+      "reference_epoch": 136.96732,
+      "reference_duration_hours": 8.275,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 11.027367931887209,
+        "epoch": 1184.665091479787,
+        "duration": 6.0,
+        "screen_status": "screened_in",
+        "default_cnn": 3.5089638419239607e-06,
+        "corrected_cnn": 1.4178669285866892e-17,
+        "hybrid": 0.07919402138074834,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 11.027367931887209,
+          "epoch": 1184.665091479787,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 3.5089638419239607e-06,
+          "corrected_cnn": 1.4178669285866892e-17,
+          "hybrid": 0.07919402138074834,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 11.027367931887209,
+          "epoch": 1190.027591479787,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 3.706811846476316e-05,
+          "corrected_cnn": 2.3421966558394225e-12,
+          "hybrid": 0.0351805403651516,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 15.445441443116836,
+          "epoch": 1182.840091479787,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8919404627545208,
+          "corrected_cnn": 0.42127242008218707,
+          "hybrid": 0.021350294514674805,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 10676923,
+      "group": "contamination",
+      "koi": "K01297.01",
+      "name": "",
+      "reference_period": 1.031096352,
+      "reference_epoch": 133.93938,
+      "reference_duration_hours": 2.781,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 1.0310112103579532,
+        "epoch": 1183.6029760112365,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.5059549270084142,
+        "corrected_cnn": 0.42685826583786846,
+        "hybrid": 0.07251386694106604,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 1.0310112103579532,
+          "epoch": 1183.6029760112365,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.5059549270084142,
+          "corrected_cnn": 0.42685826583786846,
+          "hybrid": 0.07251386694106604,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.033217914082417,
+          "epoch": 1183.0238093445698,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7657903149831927,
+          "corrected_cnn": 0.16594458971017068,
+          "hybrid": 0.06500837818392739,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.0331884292332132,
+          "epoch": 1183.1946426779032,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.9270619352983719,
+          "corrected_cnn": 0.3518985747746561,
+          "hybrid": 0.0008670831539388486,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 10470993,
+      "group": "contamination",
+      "koi": "K08015.01",
+      "name": "",
+      "reference_period": 0.93374417,
+      "reference_epoch": 132.44559,
+      "reference_duration_hours": 3.385,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "below_screen",
+          "period": 1.640605246523388,
+          "epoch": 1183.8490063961285,
+          "duration": 4.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 6525209,
+      "group": "contamination",
+      "koi": "K03479.02",
+      "name": "",
+      "reference_period": 1.71029474,
+      "reference_epoch": 131.61307,
+      "reference_duration_hours": 2.946,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 15.035459708990519,
+          "epoch": 1191.0862540393757,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8868256531835231,
+          "corrected_cnn": 0.6579466409239986,
+          "hybrid": 0.052692025615781554,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 15.031377960771891,
+          "epoch": 1191.3862540393757,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8589290576222468,
+          "corrected_cnn": 0.737801823842523,
+          "hybrid": 0.09836595035376662,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 15.014055226646178,
+          "epoch": 1191.1987540393757,
+          "duration": 3.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.9076248467726216,
+          "corrected_cnn": 0.577118116171955,
+          "hybrid": 0.017112471708050022,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 7203194,
+      "group": "contamination",
+      "koi": "K06846.01",
+      "name": "",
+      "reference_period": 2.24572117,
+      "reference_epoch": 133.26678,
+      "reference_duration_hours": 3.88,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 2.2454613044947616,
+        "epoch": 1184.2821235364304,
+        "duration": 4.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8308042372775728,
+        "corrected_cnn": 0.6578772186396536,
+        "hybrid": 0.36112183809593645,
+        "strict": "needs_review",
+        "warnings": []
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 2.2454613044947616,
+          "epoch": 1184.2821235364304,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8308042372775728,
+          "corrected_cnn": 0.6578772186396536,
+          "hybrid": 0.36112183809593645,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 15.673893043334672,
+          "epoch": 1183.0029568697637,
+          "duration": 3.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 8746295,
+      "group": "contamination",
+      "koi": "K02475.01",
+      "name": "",
+      "reference_period": 6.85567248,
+      "reference_epoch": 136.01953,
+      "reference_duration_hours": 2.268,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 6.855326963950393,
+        "epoch": 1184.94910525276,
+        "duration": 2.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.8220452855512314,
+        "corrected_cnn": 0.7973356865755269,
+        "hybrid": 0.32844667475826395,
+        "strict": "needs_review",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 6.855326963950393,
+          "epoch": 1184.94910525276,
+          "duration": 2.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8220452855512314,
+          "corrected_cnn": 0.7973356865755269,
+          "hybrid": 0.32844667475826395,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 1.142664529576457,
+          "epoch": 1183.0261885860934,
+          "duration": 1.5,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 9842906,
+      "group": "contamination",
+      "koi": "K01493.01",
+      "name": "",
+      "reference_period": 4.9883873,
+      "reference_epoch": 358.23526,
+      "reference_duration_hours": 9.059,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 4.987590260478251,
+        "epoch": 1186.3278975878222,
+        "duration": 6.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.6070548427821021,
+        "corrected_cnn": 0.7010074177511807,
+        "hybrid": 0.8087491806561725,
+        "strict": "needs_review",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 4.987590260478251,
+          "epoch": 1186.3278975878222,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.6070548427821021,
+          "corrected_cnn": 0.7010074177511807,
+          "hybrid": 0.8087491806561725,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "below_screen",
+          "period": 7.556027061340197,
+          "epoch": 1189.4862309211555,
+          "duration": 1.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 9850966,
+      "group": "contamination",
+      "koi": "K04879.01",
+      "name": "",
+      "reference_period": 8.480305,
+      "reference_epoch": 135.8796,
+      "reference_duration_hours": 6.19,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 8.492548406023861,
+          "epoch": 1187.36743819577,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8405392742461409,
+          "corrected_cnn": 0.7204350105658611,
+          "hybrid": 0.8021762760136726,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.9803345677435833,
+          "epoch": 1183.1132715291033,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7906899751408154,
+          "corrected_cnn": 0.5400001495119539,
+          "hybrid": 0.4221757034566541,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 3,
+          "match": "below_screen",
+          "period": 1.9879738945515877,
+          "epoch": 1184.79243819577,
+          "duration": 4.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 5738496,
+      "group": "contamination",
+      "koi": "K00556.01",
+      "name": "",
+      "reference_period": 9.50150926,
+      "reference_epoch": 175.67002,
+      "reference_duration_hours": 6.852,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 1,
+        "match": "exact",
+        "period": 9.500286008465851,
+        "epoch": 1182.8399299111527,
+        "duration": 4.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.7109860122845008,
+        "corrected_cnn": 0.7719695134804115,
+        "hybrid": 0.26029078266817335,
+        "strict": "needs_review",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "exact",
+          "period": 9.500286008465851,
+          "epoch": 1182.8399299111527,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7109860122845008,
+          "corrected_cnn": 0.7719695134804115,
+          "hybrid": 0.26029078266817335,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 9.50179637290125,
+          "epoch": 1186.6397055095372,
+          "duration": 3.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8527892151788391,
+          "corrected_cnn": 0.6994063664105448,
+          "hybrid": 0.22755763284423103,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "below_screen",
+          "period": 3.514155637903653,
+          "epoch": 1183.8022055095373,
+          "duration": 3.0,
+          "screen_status": "below_screen",
+          "default_cnn": null,
+          "corrected_cnn": null,
+          "hybrid": null,
+          "strict": "needs_review",
+          "warnings": [
+            "Below exploratory transit search screen"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 10427700,
+      "group": "not_transit_like",
+      "koi": "K04394.01",
+      "name": "",
+      "reference_period": 0.616386349,
+      "reference_epoch": 131.64315,
+      "reference_duration_hours": 0.8136,
+      "status": "searched",
+      "quarters": [
+        13,
+        14
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 1.2379866873347316,
+          "epoch": 1182.869444200024,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7669858601838635,
+          "corrected_cnn": 0.34331403109943703,
+          "hybrid": 0.1472448114980347,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.2381126304015342,
+          "epoch": 1183.8854852076931,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.897052336895976,
+          "corrected_cnn": 0.27820948868318157,
+          "hybrid": 0.07562933734951126,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.2390884687874808,
+          "epoch": 1184.1938185410263,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.6799269986727169,
+          "corrected_cnn": 0.20877319534603356,
+          "hybrid": 0.0752185695018568,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 5126627,
+      "group": "not_transit_like",
+      "koi": "K06529.01",
+      "name": "",
+      "reference_period": 1.0094779,
+      "reference_epoch": 131.6463,
+      "reference_duration_hours": 3.72,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 1.0099592630874932,
+          "epoch": 1182.9024766528357,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.4186140305671241,
+          "corrected_cnn": 0.11861947986244806,
+          "hybrid": 0.36985902380075153,
+          "strict": "needs_review",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.0101803763211987,
+          "epoch": 1183.7108099861691,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8945998615336106,
+          "corrected_cnn": 0.025922178211707215,
+          "hybrid": 0.0691455913600738,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.009803265321025,
+          "epoch": 1183.126055246995,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.653513899812799,
+          "corrected_cnn": 0.01576956447339156,
+          "hybrid": 0.04213741321673914,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Strong off-primary dip"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 8167938,
+      "group": "not_transit_like",
+      "koi": "K06052.01",
+      "name": "",
+      "reference_period": 2.565717939,
+      "reference_epoch": 133.22148,
+      "reference_duration_hours": 1.7084,
+      "status": "searched",
+      "quarters": [
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 1.2055335968379446,
+          "epoch": 1274.9809624799839,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.20255350994583657,
+          "corrected_cnn": 0.01530595102926179,
+          "hybrid": 0.16758199384263675,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.2053799082100969,
+          "epoch": 1274.7809624799838,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.8524412286253853,
+          "corrected_cnn": 0.005142387052382431,
+          "hybrid": 0.06284055696073393,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 1.2052908366533865,
+          "epoch": 1275.2017958133172,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.38841658797217665,
+          "corrected_cnn": 0.002492089482378964,
+          "hybrid": 0.03904383875760845,
+          "strict": "likely_false_positive",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "kepid": 8565900,
+      "group": "not_transit_like",
+      "koi": "K07060.01",
+      "name": "",
+      "reference_period": 1.64125844,
+      "reference_epoch": 131.9294,
+      "reference_duration_hours": 4.51,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": null,
+      "alias": null,
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "no_match",
+          "period": 1.6433807889035092,
+          "epoch": 1183.744605524186,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.7602313171444733,
+          "corrected_cnn": 0.43893819175563487,
+          "hybrid": 0.392541273884866,
+          "strict": "needs_review",
+          "warnings": []
+        },
+        {
+          "rank": 2,
+          "match": "no_match",
+          "period": 1.6435271302489414,
+          "epoch": 1183.5154388575195,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.9077716160917284,
+          "corrected_cnn": 0.412955897853629,
+          "hybrid": 0.07665505204642208,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 12.633389134073962,
+          "epoch": 1190.8654388575194,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.802814694483895,
+          "corrected_cnn": 0.7056538635219437,
+          "hybrid": 0.530204363560222,
+          "strict": "needs_review",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 4073707,
+      "group": "not_transit_like",
+      "koi": "K03525.01",
+      "name": "",
+      "reference_period": 6.282033445,
+      "reference_epoch": 131.590793,
+      "reference_duration_hours": 8.3777,
+      "status": "searched",
+      "quarters": [
+        13,
+        15
+      ],
+      "matched": {
+        "rank": 2,
+        "match": "exact",
+        "period": 6.28227262842393,
+        "epoch": 1186.8671846641848,
+        "duration": 1.5,
+        "screen_status": "screened_in",
+        "default_cnn": 2.5604565657671965e-06,
+        "corrected_cnn": 1.928749847963918e-22,
+        "hybrid": 0.024326814348140283,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Primary dip not consistently supported in at least two quarters",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": {
+        "rank": 1,
+        "match": "half_period",
+        "period": 3.1411066147271285,
+        "epoch": 1183.8817679975182,
+        "duration": 4.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.11905539071866121,
+        "corrected_cnn": 0.4285113646448424,
+        "hybrid": 0.08712741416635386,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "half_period",
+          "period": 3.1411066147271285,
+          "epoch": 1183.8817679975182,
+          "duration": 4.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.11905539071866121,
+          "corrected_cnn": 0.4285113646448424,
+          "hybrid": 0.08712741416635386,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "exact",
+          "period": 6.28227262842393,
+          "epoch": 1186.8671846641848,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 2.5604565657671965e-06,
+          "corrected_cnn": 1.928749847963918e-22,
+          "hybrid": 0.024326814348140283,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "no_match",
+          "period": 6.281916251453639,
+          "epoch": 1184.0213513308515,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 1.025938566070852e-18,
+          "corrected_cnn": 1.928749847963918e-22,
+          "hybrid": 0.006182582499077864,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters"
+          ]
+        }
+      ]
+    },
+    {
+      "kepid": 5955321,
+      "group": "not_transit_like",
+      "koi": "K06140.01",
+      "name": "",
+      "reference_period": 11.637858887,
+      "reference_epoch": 136.885517,
+      "reference_duration_hours": 11.8851,
+      "status": "searched",
+      "quarters": [
+        13,
+        14,
+        15
+      ],
+      "matched": {
+        "rank": 2,
+        "match": "exact",
+        "period": 11.638121595347778,
+        "epoch": 1184.100971066393,
+        "duration": 1.5,
+        "screen_status": "screened_in",
+        "default_cnn": 0.3866424434335421,
+        "corrected_cnn": 7.769884915483513e-14,
+        "hybrid": 0.0011851626617861656,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "No positive median primary depth",
+          "Primary dip not consistently supported in at least two quarters",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "alias": {
+        "rank": 1,
+        "match": "half_period",
+        "period": 5.8185002583345735,
+        "epoch": 1184.3113877330595,
+        "duration": 6.0,
+        "screen_status": "screened_in",
+        "default_cnn": 0.24037788644021485,
+        "corrected_cnn": 0.549472549741595,
+        "hybrid": 0.002817030985177593,
+        "strict": "likely_false_positive",
+        "warnings": [
+          "Large odd/even depth difference",
+          "Large flux-weighted centroid shift proxy"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "match": "half_period",
+          "period": 5.8185002583345735,
+          "epoch": 1184.3113877330595,
+          "duration": 6.0,
+          "screen_status": "screened_in",
+          "default_cnn": 0.24037788644021485,
+          "corrected_cnn": 0.549472549741595,
+          "hybrid": 0.002817030985177593,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "Large odd/even depth difference",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 2,
+          "match": "exact",
+          "period": 11.638121595347778,
+          "epoch": 1184.100971066393,
+          "duration": 1.5,
+          "screen_status": "screened_in",
+          "default_cnn": 0.3866424434335421,
+          "corrected_cnn": 7.769884915483513e-14,
+          "hybrid": 0.0011851626617861656,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        },
+        {
+          "rank": 3,
+          "match": "exact",
+          "period": 11.6375100711108,
+          "epoch": 1184.5030543997264,
+          "duration": 1.0,
+          "screen_status": "screened_in",
+          "default_cnn": 1.1488257311559034e-08,
+          "corrected_cnn": 0.00019616000208074627,
+          "hybrid": 0.003113957576179387,
+          "strict": "likely_false_positive",
+          "warnings": [
+            "No positive median primary depth",
+            "Primary dip not consistently supported in at least two quarters",
+            "Large flux-weighted centroid shift proxy"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Recovered catalog timings only; unmatched candidates unverified. Not a prevalence estimate."
+}
